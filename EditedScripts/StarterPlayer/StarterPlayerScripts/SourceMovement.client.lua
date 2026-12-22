@@ -7,6 +7,7 @@ local Source = ReplicatedStorage:WaitForChild("Source")
 local cvars = require(Source:WaitForChild("ConVars"))
 local GameMovement = require(Source:WaitForChild("GameMovement"))
 local Trace = require(Source:WaitForChild("Trace"))
+local Footsteps = require(Source:WaitForChild("Footsteps"))
 local touch = require(Source:WaitForChild("MobileControls"))
 
 local player = Players.LocalPlayer
@@ -67,6 +68,7 @@ local function start(character)
 		while accumulator >= cvars.tickinterval do
 			previous = movement.origin
 			movement:PlayerMove(createMove(), cvars.tickinterval)
+			Footsteps.update(movement, cvars.tickinterval)
 			accumulator -= cvars.tickinterval
 		end
 		local position = previous:Lerp(movement.origin, accumulator / cvars.tickinterval) / scale
@@ -79,6 +81,10 @@ local function start(character)
 		root.CFrame = CFrame.lookAt(rootPosition, rootPosition + facing)
 		root.AssemblyLinearVelocity = Vector3.zero
 		root.AssemblyAngularVelocity = Vector3.zero
+		local running = root:FindFirstChild("Running")
+		if running then
+			running.Volume = 0
+		end
 		humanoid.CameraOffset = Vector3.new(0, movement.ducked and -28 / scale or 0, 0)
 	end)
 end

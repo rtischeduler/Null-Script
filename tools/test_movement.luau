@@ -38,4 +38,13 @@ assert(peak > 19 and peak < 23, "jump height " .. peak)
 assert(movement.onGround, "landed")
 local clipped = GameMovement.ClipVelocity(V(10, -10, 0), V(0, 1, 0), 1)
 assert(clipped.X == 10 and clipped.Y == 0, "clip")
+local function ice(from, to)
+	local result = floor(from, to)
+	result.surface = { friction = 0.1, jump = 1 }
+	return result
+end
+movement = GameMovement.new(cvars, ice)
+run(20, 450, false)
+assert(movement.surfaceFriction == 0.125, "ice friction")
+assert(movement.velocity.Magnitude < 100, "ice accelerates slowly")
 print("ok, jump peak", peak)

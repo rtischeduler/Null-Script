@@ -1,0 +1,52 @@
+name: Upload Assets
+
+on:
+  workflow_dispatch:
+    inputs:
+      creator_id:
+        description: "User or group ID that owns the experience"
+        required: true
+        type: string
+      creator_type:
+        type: choice
+        options: [user, group]
+        default: user
+      dry_run:
+        description: "List what would upload, upload nothing"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            Assets
+            tools
+            EditedScripts
+
+      - name: Upload new or changed assets
+        env:
+          ROBLOX_API_KEY: ${{ secrets.ROBLOX_API_KEY }}
+          CREATOR_ID: ${{ inputs.creator_id }}
+          CREATOR_TYPE: ${{ inputs.creator_type }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: python3 tools/upload_assets.py
+
+      - name: Commit asset IDs
+        if: ${{ always() && !inputs.dry_run }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for f in Assets/manifest.json EditedScripts/ReplicatedStorage/Source/AssetIds.lua; do
+            if [ -f "$f" ]; then git add "$f"; fi
+          done
+          git diff --cached --quiet && exit 0
+          git commit -qm "Update asset IDs"
+          git pull -q --rebase origin "$GITHUB_REF_NAME"
+          git push -q origin "HEAD:$GITHUB_REF_NAME"

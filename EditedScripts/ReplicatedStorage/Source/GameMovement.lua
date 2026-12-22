@@ -235,6 +235,12 @@ function GameMovement:CategorizePosition()
 	end
 	local pm = self:TraceHull(self.origin, self.origin - UP * 2)
 	self.onGround = pm.fraction < 1 and pm.normal.Y >= 0.7
+	if self.onGround then
+		self.surface = pm.surface
+		if pm.surface then
+			self.surfaceFriction = math.min(pm.surface.friction * 1.25, 1)
+		end
+	end
 	if not self.onGround and self.velocity.Y > 0 then
 		self.surfaceFriction = 0.25
 	end
@@ -245,7 +251,7 @@ function GameMovement:CheckJumpButton(cmd, dt)
 		return
 	end
 	self.onGround = false
-	local impulse = self.cvars.sv_jump_impulse
+	local impulse = self.cvars.sv_jump_impulse * (self.surface and self.surface.jump or 1)
 	if self.ducked then
 		self.velocity = withY(self.velocity, impulse)
 	else

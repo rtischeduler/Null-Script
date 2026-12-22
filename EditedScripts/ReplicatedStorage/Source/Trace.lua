@@ -1,3 +1,5 @@
+local Surfaces = require(script.Parent:WaitForChild("Surfaces"))
+
 local HULL_WIDTH = 32
 local DIST_EPSILON = 0.03125
 
@@ -33,6 +35,7 @@ return function(unitsPerStud, ignore)
 			result.fraction = distance / length
 			result.endpos = from + direction * distance
 			result.normal = hit.Normal
+			result.surface = Surfaces.fromHit(hit.Instance, hit.Material)
 		end
 		return result
 	end
