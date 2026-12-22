@@ -1,0 +1,3247 @@
+<roblox version="4">
+  <Item class="Workspace" referent="0">
+    <Properties>
+      <string name="Name">Workspace</string>
+      <float name="AirDensity">0.0012</float>
+      <float name="AirTurbulenceIntensity">0</float>
+      <bool name="AllowThirdPartySales">false</bool>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <token name="AuthorityMode">1</token>
+      <bool name="AutoSimulate">true</bool>
+      <token name="AvatarUnificationMode">0</token>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <token name="ClientAnimatorThrottling">0</token>
+      <BinaryString name="CollisionGroupData"><![CDATA[AQEABP////8HRGVmYXVsdA==]]></BinaryString>
+      <Ref name="CurrentCamera">1</Ref>
+      <double name="DistributedGameTime">0</double>
+      <token name="EnableSLIMAvatars">0</token>
+      <token name="ExpandedTerrain">0</token>
+      <bool name="ExplicitAutoJoints">true</bool>
+      <Content name="ExplorerIconContent">
+        <null>
+        </null>
+      </Content>
+      <bool name="FallHeightEnabled">true</bool>
+      <float name="FallenPartsDestroyHeight">-500</float>
+      <token name="FluidForces">0</token>
+      <Vector3 name="GlobalWind">
+        <X>0</X>
+        <Y>0</Y>
+        <Z>0</Z>
+      </Vector3>
+      <float name="Gravity">196.2</float>
+      <Vector3 name="GravityDirection">
+        <X>0</X>
+        <Y>-1</Y>
+        <Z>0</Z>
+      </Vector3>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <token name="IKControlConstraintSupport">0</token>
+      <token name="ImprovedPhysicsReplication">0</token>
+      <token name="InputSinkEnabled">0</token>
+      <token name="LayeredClothingCacheOptimizations">0</token>
+      <token name="LevelOfDetail">0</token>
+      <token name="LuauTypeCheckMode">0</token>
+      <token name="MapTVRemoteToGamepadKeycodes">0</token>
+      <token name="MeshPartHeadsAndAccessories">0</token>
+      <token name="MeshStreamingAndImprovedLods">0</token>
+      <CoordinateFrame name="ModelMeshCFrame">
+        <X>0</X>
+        <Y>0</Y>
+        <Z>0</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <SharedString name="ModelMeshData">rxNJufX5oaagQE3qNtzJSQ==</SharedString>
+      <Vector3 name="ModelMeshSize">
+        <X>0</X>
+        <Y>0</Y>
+        <Z>0</Z>
+      </Vector3>
+      <token name="ModelStreamingBehavior">0</token>
+      <token name="ModelStreamingMode">0</token>
+      <bool name="NeedsPivotMigration">false</bool>
+      <token name="NextGenerationPhysicsSolver">0</token>
+      <token name="NextGenerationReplication">0</token>
+      <token name="ParticlesUseDynamicWind">0</token>
+      <token name="PathfindingUseImprovedSearch">0</token>
+      <token name="PhysicsSteppingMethod">0</token>
+      <token name="PlayerCharacterDestroyBehavior">0</token>
+      <token name="PlayerScriptsUseInputActionSystem">0</token>
+      <token name="PredictiveStreamingMode">0</token>
+      <Ref name="PrimaryPart">null</Ref>
+      <token name="RejectCharacterDeletions">0</token>
+      <token name="RenderingCacheOptimizations">0</token>
+      <token name="ReplicationFrequency">0</token>
+      <token name="ReplicationThroughput">0</token>
+      <token name="Retargeting">0</token>
+      <bool name="DefinesCapabilities">false</bool>
+      <token name="SandboxedInstanceMode">0</token>
+      <float name="ScaleFactor">1</float>
+      <BinaryString name="SerializedOverrides">
+      </BinaryString>
+      <token name="SignalBehavior2">2</token>
+      <float name="SimulationRate">1</float>
+      <SharedString name="SlimHash">rxNJufX5oaagQE3qNtzJSQ==</SharedString>
+      <SharedString name="SlimNormalizationData">rxNJufX5oaagQE3qNtzJSQ==</SharedString>
+      <int64 name="SourceAssetId">-1</int64>
+      <token name="StreamOutBehavior">2</token>
+      <bool name="StreamingAdaptiveRadius">false</bool>
+      <bool name="StreamingEnabled">true</bool>
+      <token name="StreamingIntegrityMode">3</token>
+      <int name="StreamingMinRadius">64</int>
+      <int name="StreamingTargetRadius">1024</int>
+      <BinaryString name="Tags"></BinaryString>
+      <bool name="TerrainWeldsFixed">true</bool>
+      <token name="TouchEventsUseCollisionGroups">0</token>
+      <bool name="TouchesUseCollisionGroups">false</bool>
+      <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e2500000002</UniqueId>
+      <token name="UseFixedSimulation">0</token>
+      <token name="UseNewLuauTypeSolver">2</token>
+      <token name="ValidateEnabledProximityPrompt">0</token>
+      <float name="Wind">0</float>
+      <Vector3 name="WindDirection">
+        <X>0</X>
+        <Y>0</Y>
+        <Z>0</Z>
+      </Vector3>
+      <OptionalCoordinateFrame name="WorldPivotData">
+        <CFrame>
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+          <R00>1</R00>
+          <R01>0</R01>
+          <R02>0</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>0</R20>
+          <R21>0</R21>
+          <R22>1</R22>
+        </CFrame>
+      </OptionalCoordinateFrame>
+    </Properties>
+    <Item class="Camera" referent="1">
+      <Properties>
+        <string name="Name">Camera</string>
+        <BinaryString name="AttributesSerialize"></BinaryString>
+        <CoordinateFrame name="CFrame">
+          <X>-19.696095</X>
+          <Y>14.091624</Y>
+          <Z>-19.303886</Z>
+          <R00>-0.7061509</R00>
+          <R01>0.31296578</R01>
+          <R02>-0.6351404</R02>
+          <R10>0.000000014901163</R10>
+          <R11>0.8970132</R11>
+          <R12>0.44200373</R12>
+          <R20>0.7080614</R20>
+          <R21>0.31212133</R21>
+          <R22>-0.63342667</R22>
+        </CoordinateFrame>
+        <Ref name="CameraSubject">null</Ref>
+        <token name="CameraType">0</token>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <float name="FieldOfView">70</float>
+        <token name="FieldOfViewMode">0</token>
+        <CoordinateFrame name="Focus">
+          <X>-18.425814</X>
+          <Y>13.207617</Y>
+          <Z>-18.037033</Z>
+          <R00>1</R00>
+          <R01>0</R01>
+          <R02>0</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>0</R20>
+          <R21>0</R21>
+          <R22>1</R22>
+        </CoordinateFrame>
+        <bool name="HeadLocked">true</bool>
+        <float name="HeadScale">1</float>
+        <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+        <token name="OrthographicMode">0</token>
+        <float name="OrthographicSize">35</float>
+        <token name="ProjectionType">0</token>
+        <bool name="DefinesCapabilities">false</bool>
+        <BinaryString name="SerializedOverrides">
+        </BinaryString>
+        <int64 name="SourceAssetId">-1</int64>
+        <BinaryString name="Tags"></BinaryString>
+        <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003c5</UniqueId>
+        <bool name="VRTiltAndRollEnabled">false</bool>
+        <float name="ViewStretch">1</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="2">
+      <Properties>
+        <string name="Name">Baseplate</string>
+        <bool name="Anchored">true</bool>
+        <BinaryString name="AttributesSerialize">AQAAAAQAAABSb2xlAgkAAABCYXNlcGxhdGU=</BinaryString>
+        <bool name="AudioCanCollide">true</bool>
+        <float name="BackParamA">-0.5</float>
+        <float name="BackParamB">0.5</float>
+        <token name="BackSurface">0</token>
+        <token name="BackSurfaceInput">0</token>
+        <float name="BottomParamA">-0.5</float>
+        <float name="BottomParamB">0.5</float>
+        <token name="BottomSurface">0</token>
+        <token name="BottomSurfaceInput">0</token>
+        <CoordinateFrame name="CFrame">
+          <X>0</X>
+          <Y>-8</Y>
+          <Z>0</Z>
+          <R00>1</R00>
+          <R01>0</R01>
+          <R02>0</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>0</R20>
+          <R21>0</R21>
+          <R22>1</R22>
+        </CoordinateFrame>
+        <bool name="CanCollide">true</bool>
+        <bool name="CanQuery">true</bool>
+        <bool name="CanTouch">true</bool>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <bool name="CastShadow">true</bool>
+        <string name="CollisionGroup">Default</string>
+        <int name="CollisionGroupId">0</int>
+        <Color3uint8 name="Color3uint8">5987163</Color3uint8>
+        <PhysicalProperties name="CustomPhysicalProperties">
+          <CustomPhysics>false</CustomPhysics>
+        </PhysicalProperties>
+        <bool name="EnableFluidForces">true</bool>
+        <token name="formFactorRaw">0</token>
+        <float name="FrontParamA">-0.5</float>
+        <float name="FrontParamB">0.5</float>
+        <token name="FrontSurface">0</token>
+        <token name="FrontSurfaceInput">0</token>
+        <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+        <float name="LeftParamA">-0.5</float>
+        <float name="LeftParamB">0.5</float>
+        <token name="LeftSurface">0</token>
+        <token name="LeftSurfaceInput">0</token>
+        <bool name="Locked">true</bool>
+        <bool name="Massless">false</bool>
+        <token name="Material">256</token>
+        <string name="MaterialVariantSerialized"></string>
+        <CoordinateFrame name="PivotOffset">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+          <R00>1</R00>
+          <R01>0</R01>
+          <R02>0</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>0</R20>
+          <R21>0</R21>
+          <R22>1</R22>
+        </CoordinateFrame>
+        <float name="Reflectance">0</float>
+        <float name="RightParamA">-0.5</float>
+        <float name="RightParamB">0.5</float>
+        <token name="RightSurface">0</token>
+        <token name="RightSurfaceInput">0</token>
+        <int name="RootPriority">0</int>
+        <Vector3 name="RotVelocity">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+        </Vector3>
+        <bool name="DefinesCapabilities">false</bool>
+        <BinaryString name="SerializedOverrides">
+        </BinaryString>
+        <token name="shape">1</token>
+        <Vector3 name="size">
+          <X>2048</X>
+          <Y>16</Y>
+          <Z>2048</Z>
+        </Vector3>
+        <int64 name="SourceAssetId">-1</int64>
+        <BinaryString name="Tags"></BinaryString>
+        <float name="TopParamA">-0.5</float>
+        <float name="TopParamB">0.5</float>
+        <token name="TopSurface">0</token>
+        <token name="TopSurfaceInput">0</token>
+        <float name="Transparency">0</float>
+        <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003c6</UniqueId>
+        <Vector3 name="Velocity">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+        </Vector3>
+      </Properties>
+      <Item class="Texture" referent="3">
+        <Properties>
+          <string name="Name">Texture</string>
+          <BinaryString name="AttributesSerialize"></BinaryString>
+          <bool name="AutoLocalize">true</bool>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <Color3 name="Color3">
+            <R>1</R>
+            <G>0</G>
+            <B>0</B>
+          </Color3>
+          <Content name="EmissiveMaskContent">
+            <null>
+            </null>
+          </Content>
+          <float name="EmissiveStrength">1</float>
+          <Color3 name="EmissiveTint">
+            <R>1</R>
+            <G>1</G>
+            <B>1</B>
+          </Color3>
+          <token name="Face">1</token>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <Content name="MetalnessMapContent">
+            <null>
+            </null>
+          </Content>
+          <Content name="NormalMapContent">
+            <null>
+            </null>
+          </Content>
+          <float name="OffsetStudsU">0</float>
+          <float name="OffsetStudsV">0</float>
+          <token name="ResampleMode">0</token>
+          <float name="Rotation">0</float>
+          <Content name="RoughnessMapContent">
+            <null>
+            </null>
+          </Content>
+          <bool name="DefinesCapabilities">false</bool>
+          <BinaryString name="SerializedOverrides">
+          </BinaryString>
+          <int64 name="SourceAssetId">-1</int64>
+          <float name="StudsPerTileU">8</float>
+          <float name="StudsPerTileV">8</float>
+          <BinaryString name="Tags"></BinaryString>
+          <Content name="TextureContent">
+            <uri>rbxassetid://6372755229</uri>
+          </Content>
+          <Content name="TexturePackContent">
+            <null>
+            </null>
+          </Content>
+          <string name="TexturePackMetadata"></string>
+          <float name="Transparency">0.8</float>
+          <Vector2 name="UVOffset">
+            <X>0</X>
+            <Y>0</Y>
+          </Vector2>
+          <Vector2 name="UVScale">
+            <X>1</X>
+            <Y>1</Y>
+          </Vector2>
+          <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003c7</UniqueId>
+          <int name="ZIndex">1</int>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Terrain" referent="4">
+      <Properties>
+        <string name="Name">Terrain</string>
+        <token name="AcquisitionMethod">0</token>
+        <bool name="Anchored">true</bool>
+        <BinaryString name="AttributesSerialize"></BinaryString>
+        <bool name="AudioCanCollide">true</bool>
+        <float name="BackParamA">-0.5</float>
+        <float name="BackParamB">0.5</float>
+        <token name="BackSurface">0</token>
+        <token name="BackSurfaceInput">0</token>
+        <float name="BottomParamA">-0.5</float>
+        <float name="BottomParamB">0.5</float>
+        <token name="BottomSurface">4</token>
+        <token name="BottomSurfaceInput">0</token>
+        <CoordinateFrame name="CFrame">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+          <R00>1</R00>
+          <R01>0</R01>
+          <R02>0</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>0</R20>
+          <R21>0</R21>
+          <R22>1</R22>
+        </CoordinateFrame>
+        <bool name="CanCollide">true</bool>
+        <bool name="CanQuery">true</bool>
+        <bool name="CanTouch">true</bool>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <bool name="CastShadow">true</bool>
+        <string name="CollisionGroup">Default</string>
+        <int name="CollisionGroupId">0</int>
+        <Color3uint8 name="Color3uint8">10724005</Color3uint8>
+        <PhysicalProperties name="CustomPhysicalProperties">
+          <CustomPhysics>false</CustomPhysics>
+        </PhysicalProperties>
+        <bool name="Decoration">true</bool>
+        <bool name="EnableFluidForces">true</bool>
+        <float name="FrontParamA">-0.5</float>
+        <float name="FrontParamB">0.5</float>
+        <token name="FrontSurface">0</token>
+        <token name="FrontSurfaceInput">0</token>
+        <float name="GrassLength">0.7</float>
+        <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+        <float name="LeftParamA">-0.5</float>
+        <float name="LeftParamB">0.5</float>
+        <token name="LeftSurface">0</token>
+        <token name="LeftSurfaceInput">0</token>
+        <bool name="Locked">true</bool>
+        <bool name="Massless">false</bool>
+        <token name="Material">256</token>
+        <BinaryString name="MaterialColors">AAAAAAAAb34+WFlWmJiYimFJz8unrJRsY2Rm3eTl6/3/lHxfeXBiS0pKjIJo/xhDUFRUhoZ2zNLfaoZA///+//PAj5CH</BinaryString>
+        <string name="MaterialVariantSerialized"></string>
+        <SharedString name="Materials">koD8ZJ3rS5Wu9spwt5QYWQ==</SharedString>
+        <BinaryString name="PhysicsGrid"><![CDATA[AgMAAAAAAAAAAAAAAAA=]]></BinaryString>
+        <CoordinateFrame name="PivotOffset">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+          <R00>1</R00>
+          <R01>0</R01>
+          <R02>0</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>0</R20>
+          <R21>0</R21>
+          <R22>1</R22>
+        </CoordinateFrame>
+        <float name="Reflectance">0</float>
+        <float name="RightParamA">-0.5</float>
+        <float name="RightParamB">0.5</float>
+        <token name="RightSurface">0</token>
+        <token name="RightSurfaceInput">0</token>
+        <int name="RootPriority">0</int>
+        <Vector3 name="RotVelocity">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+        </Vector3>
+        <bool name="DefinesCapabilities">false</bool>
+        <BinaryString name="SerializedOverrides">
+        </BinaryString>
+        <Vector3 name="size">
+          <X>2044</X>
+          <Y>252</Y>
+          <Z>2044</Z>
+        </Vector3>
+        <BinaryString name="SmoothGrid"><![CDATA[AQU=]]></BinaryString>
+        <bool name="SmoothVoxelsUpgraded">false</bool>
+        <int64 name="SourceAssetId">-1</int64>
+        <BinaryString name="Tags"></BinaryString>
+        <float name="TopParamA">-0.5</float>
+        <float name="TopParamB">0.5</float>
+        <token name="TopSurface">3</token>
+        <token name="TopSurfaceInput">0</token>
+        <float name="Transparency">0</float>
+        <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003c8</UniqueId>
+        <Vector3 name="Velocity">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+        </Vector3>
+        <Color3 name="WaterColor">
+          <R>0.04705883</R>
+          <G>0.32941177</G>
+          <B>0.36078432</B>
+        </Color3>
+        <float name="WaterReflectance">1</float>
+        <float name="WaterTransparency">0.3</float>
+        <float name="WaterWaveSize">0.15</float>
+        <float name="WaterWaveSpeed">10</float>
+      </Properties>
+    </Item>
+    <Item class="SpawnLocation" referent="5">
+      <Properties>
+        <string name="Name">SpawnLocation</string>
+        <bool name="AllowTeamChangeOnTouch">false</bool>
+        <bool name="Anchored">true</bool>
+        <BinaryString name="AttributesSerialize">AQAAAAQAAABSb2xlAgsAAABQbGF5ZXJTcGF3bg==</BinaryString>
+        <bool name="AudioCanCollide">true</bool>
+        <float name="BackParamA">-0.5</float>
+        <float name="BackParamB">0.5</float>
+        <token name="BackSurface">0</token>
+        <token name="BackSurfaceInput">0</token>
+        <float name="BottomParamA">-0.5</float>
+        <float name="BottomParamB">0.5</float>
+        <token name="BottomSurface">0</token>
+        <token name="BottomSurfaceInput">0</token>
+        <CoordinateFrame name="CFrame">
+          <X>0</X>
+          <Y>0.5</Y>
+          <Z>0</Z>
+          <R00>1</R00>
+          <R01>0</R01>
+          <R02>0</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>0</R20>
+          <R21>0</R21>
+          <R22>1</R22>
+        </CoordinateFrame>
+        <bool name="CanCollide">true</bool>
+        <bool name="CanQuery">true</bool>
+        <bool name="CanTouch">true</bool>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <bool name="CastShadow">true</bool>
+        <string name="CollisionGroup">Default</string>
+        <int name="CollisionGroupId">0</int>
+        <Color3uint8 name="Color3uint8">10724005</Color3uint8>
+        <PhysicalProperties name="CustomPhysicalProperties">
+          <CustomPhysics>false</CustomPhysics>
+        </PhysicalProperties>
+        <int name="Duration">0</int>
+        <bool name="EnableFluidForces">true</bool>
+        <bool name="Enabled">true</bool>
+        <token name="formFactorRaw">1</token>
+        <float name="FrontParamA">-0.5</float>
+        <float name="FrontParamB">0.5</float>
+        <token name="FrontSurface">0</token>
+        <token name="FrontSurfaceInput">0</token>
+        <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+        <float name="LeftParamA">-0.5</float>
+        <float name="LeftParamB">0.5</float>
+        <token name="LeftSurface">0</token>
+        <token name="LeftSurfaceInput">0</token>
+        <bool name="Locked">false</bool>
+        <bool name="Massless">false</bool>
+        <token name="Material">256</token>
+        <string name="MaterialVariantSerialized"></string>
+        <bool name="Neutral">true</bool>
+        <CoordinateFrame name="PivotOffset">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+          <R00>1</R00>
+          <R01>0</R01>
+          <R02>0</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>0</R20>
+          <R21>0</R21>
+          <R22>1</R22>
+        </CoordinateFrame>
+        <float name="Reflectance">0</float>
+        <float name="RightParamA">-0.5</float>
+        <float name="RightParamB">0.5</float>
+        <token name="RightSurface">0</token>
+        <token name="RightSurfaceInput">0</token>
+        <int name="RootPriority">0</int>
+        <Vector3 name="RotVelocity">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+        </Vector3>
+        <bool name="DefinesCapabilities">false</bool>
+        <BinaryString name="SerializedOverrides">
+        </BinaryString>
+        <token name="shape">1</token>
+        <Vector3 name="size">
+          <X>12</X>
+          <Y>1</Y>
+          <Z>12</Z>
+        </Vector3>
+        <int64 name="SourceAssetId">-1</int64>
+        <BinaryString name="Tags"></BinaryString>
+        <int name="TeamColor">194</int>
+        <float name="TopParamA">-0.5</float>
+        <float name="TopParamB">0.5</float>
+        <token name="TopSurface">0</token>
+        <token name="TopSurfaceInput">0</token>
+        <float name="Transparency">1</float>
+        <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003c9</UniqueId>
+        <Vector3 name="Velocity">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+        </Vector3>
+      </Properties>
+      <Item class="Decal" referent="6">
+        <Properties>
+          <string name="Name">Decal</string>
+          <BinaryString name="AttributesSerialize"></BinaryString>
+          <bool name="AutoLocalize">true</bool>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <Color3 name="Color3">
+            <R>1</R>
+            <G>1</G>
+            <B>1</B>
+          </Color3>
+          <Content name="EmissiveMaskContent">
+            <null>
+            </null>
+          </Content>
+          <float name="EmissiveStrength">1</float>
+          <Color3 name="EmissiveTint">
+            <R>1</R>
+            <G>1</G>
+            <B>1</B>
+          </Color3>
+          <token name="Face">1</token>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <Content name="MetalnessMapContent">
+            <null>
+            </null>
+          </Content>
+          <Content name="NormalMapContent">
+            <null>
+            </null>
+          </Content>
+          <token name="ResampleMode">0</token>
+          <float name="Rotation">0</float>
+          <Content name="RoughnessMapContent">
+            <null>
+            </null>
+          </Content>
+          <bool name="DefinesCapabilities">false</bool>
+          <BinaryString name="SerializedOverrides">
+          </BinaryString>
+          <int64 name="SourceAssetId">-1</int64>
+          <BinaryString name="Tags"></BinaryString>
+          <Content name="TextureContent">
+            <uri>rbxasset://textures/SpawnLocation.png</uri>
+          </Content>
+          <Content name="TexturePackContent">
+            <null>
+            </null>
+          </Content>
+          <string name="TexturePackMetadata"></string>
+          <float name="Transparency">1</float>
+          <Vector2 name="UVOffset">
+            <X>0</X>
+            <Y>0</Y>
+          </Vector2>
+          <Vector2 name="UVScale">
+            <X>1</X>
+            <Y>1</Y>
+          </Vector2>
+          <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003ca</UniqueId>
+          <int name="ZIndex">1</int>
+        </Properties>
+      </Item>
+    </Item>
+  </Item>
+  <Item class="TimerService" referent="7">
+    <Properties>
+      <string name="Name">Instance</string>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <bool name="DefinesCapabilities">false</bool>
+      <BinaryString name="SerializedOverrides">
+      </BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <BinaryString name="Tags"></BinaryString>
+      <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e2500000345</UniqueId>
+    </Properties>
+  </Item>
+  <Item class="SoundService" referent="8">
+    <Properties>
+      <string name="Name">SoundService</string>
+      <bool name="AcousticSimulationEnabled">false</bool>
+      <token name="AmbientReverb">0</token>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <token name="AudioApiByDefault">0</token>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <token name="CharacterSoundsUseNewApi">2</token>
+      <token name="DefaultListenerLocation">3</token>
+      <bool name="DiffractionEnabled">true</bool>
+      <float name="DistanceFactor">3.33</float>
+      <float name="DopplerScale">1</float>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <bool name="IsNewExpForAudioApiByDefault">false</bool>
+      <CoordinateFrame name="ListenerCFrame">
+        <X>0</X>
+        <Y>0</Y>
+        <Z>0</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Ref name="ListenerObject">null</Ref>
+      <token name="ListenerType">0</token>
+      <bool name="OcclusionEnabled">true</bool>
+      <bool name="RespectFilteringEnabled">true</bool>
+      <bool name="ReverbEnabled">true</bool>
+      <float name="RolloffScale">1</float>
+      <bool name="DefinesCapabilities">false</bool>
+      <BinaryString name="SerializedOverrides">
+      </BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <BinaryString name="Tags"></BinaryString>
+      <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e2500000347</UniqueId>
+      <token name="VolumetricAudio">1</token>
+    </Properties>
+  </Item>
+  <Item class="VideoCaptureService" referent="9">
+    <Properties>
+      <string name="Name">VideoCaptureService</string>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <bool name="DefinesCapabilities">false</bool>
+      <BinaryString name="SerializedOverrides">
+      </BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <BinaryString name="Tags"></BinaryString>
+      <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e2500000353</UniqueId>
+    </Properties>
+  </Item>
+  <Item class="NonReplicatedCSGDictionaryService" referent="10">
+    <Properties>
+      <string name="Name">NonReplicatedCSGDictionaryService</string>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <bool name="DefinesCapabilities">false</bool>
+      <BinaryString name="SerializedOverrides">
+      </BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <BinaryString name="Tags"></BinaryString>
+      <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e2500000354</UniqueId>
+    </Properties>
+  </Item>
+  <Item class="CSGDictionaryService" referent="11">
+    <Properties>
+      <string name="Name">CSGDictionaryService</string>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <bool name="DefinesCapabilities">false</bool>
+      <BinaryString name="SerializedOverrides">
+      </BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <BinaryString name="Tags"></BinaryString>
+      <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e2500000355</UniqueId>
+    </Properties>
+  </Item>
+  <Item class="Chat" referent="12">
+    <Properties>
+      <string name="Name">Chat</string>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <bool name="BubbleChatEnabled">true</bool>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <bool name="IsAutoMigrated">true</bool>
+      <bool name="LoadDefaultChat">true</bool>
+      <bool name="DefinesCapabilities">false</bool>
+      <BinaryString name="SerializedOverrides">
+      </BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <BinaryString name="Tags"></BinaryString>
+      <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e250000035b</UniqueId>
+    </Properties>
+  </Item>
+  <Item class="Players" referent="13">
+    <Properties>
+      <string name="Name">Players</string>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <bool name="BanningEnabled">true</bool>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <bool name="CharacterAutoLoads">true</bool>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <int name="MaxPlayersInternal">60</int>
+      <int name="PreferredPlayersInternal">60</int>
+      <float name="RespawnTime">3</float>
+      <bool name="DefinesCapabilities">false</bool>
+      <BinaryString name="SerializedOverrides">
+      </BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <BinaryString name="Tags"></BinaryString>
+      <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e250000035d</UniqueId>
+      <bool name="UseStrafingAnimations">false</bool>
+    </Properties>
+  </Item>
+  <Item class="ReplicatedFirst" referent="14">
+    <Properties>
+      <string name="Name">ReplicatedFirst</string>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <bool name="DefinesCapabilities">false</bool>
+      <BinaryString name="SerializedOverrides">
+      </BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <BinaryString name="Tags"></BinaryString>
+      <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e2500000360</UniqueId>
+    </Properties>
+  </Item>
+  <Item class="TweenService" referent="15">
+    <Properties>
+      <string name="Name">TweenService</string>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <bool name="DefinesCapabilities">false</bool>
+      <BinaryString name="SerializedOverrides">
+      </BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <BinaryString name="Tags"></BinaryString>
+      <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e2500000362</UniqueId>
+    </Properties>
+  </Item>
+  <Item class="MaterialService" referent="16">
+    <Properties>
+      <string name="Name">MaterialService</string>
+      <string name="AsphaltName">Asphalt</string>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <string name="BasaltName">Basalt</string>
+      <string name="BrickName">Brick</string>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <string name="CardboardName">Cardboard</string>
+      <string name="CarpetName">Carpet</string>
+      <string name="CeramicTilesName">CeramicTiles</string>
+      <string name="ClayRoofTilesName">ClayRoofTiles</string>
+      <string name="CobblestoneName">Cobblestone</string>
+      <string name="ConcreteName">Concrete</string>
+      <string name="CorrodedMetalName">CorrodedMetal</string>
+      <string name="CrackedLavaName">CrackedLava</string>
+      <string name="DiamondPlateName">DiamondPlate</string>
+      <string name="FabricName">Fabric</string>
+      <string name="FoilName">Foil</string>
+      <string name="GlacierName">Glacier</string>
+      <string name="GraniteName">Granite</string>
+      <string name="GrassName">Grass</string>
+      <string name="GroundName">Ground</string>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <string name="IceName">Ice</string>
+      <string name="LeafyGrassName">LeafyGrass</string>
+      <string name="LeatherName">Leather</string>
+      <string name="LimestoneName">Limestone</string>
+      <string name="MarbleName">Marble</string>
+      <string name="MetalName">Metal</string>
+      <string name="MudName">Mud</string>
+      <string name="PavementName">Pavement</string>
+      <string name="PebbleName">Pebble</string>
+      <string name="PlasterName">Plaster</string>
+      <string name="PlasticName">Plastic</string>
+      <string name="RockName">Rock</string>
+      <string name="RoofShinglesName">RoofShingles</string>
+      <string name="RubberName">Rubber</string>
+      <string name="SaltName">Salt</string>
+      <string name="SandName">Sand</string>
+      <bool name="DefinesCapabilities">false</bool>
+      <string name="SandstoneName">Sandstone</string>
+      <BinaryString name="SerializedOverrides">
+      </BinaryString>
+      <string name="SlateName">Slate</string>
+      <string name="SmoothPlasticName">SmoothPlastic</string>
+      <string name="SnowName">Snow</string>
+      <int64 name="SourceAssetId">-1</int64>
+      <BinaryString name="Tags"></BinaryString>
+      <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e2500000363</UniqueId>
+      <bool name="Use2022MaterialsXml">true</bool>
+      <string name="WoodName">Wood</string>
+      <string name="WoodPlanksName">WoodPlanks</string>
+    </Properties>
+  </Item>
+  <Item class="TextChatService" referent="17">
+    <Properties>
+      <string name="Name">TextChatService</string>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <bool name="ChatTranslationFTUXShown">true</bool>
+      <bool name="ChatTranslationToggleEnabled">false</bool>
+      <token name="ChatVersion">1</token>
+      <bool name="CreateDefaultCommands">true</bool>
+      <bool name="CreateDefaultTextChannels">true</bool>
+      <bool name="HasSeenDeprecationDialog">false</bool>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <bool name="IsLegacyChatDisabled">true</bool>
+      <token name="PlatformIntegratedChat">0</token>
+      <bool name="DefinesCapabilities">false</bool>
+      <BinaryString name="SerializedOverrides">
+      </BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <BinaryString name="Tags"></BinaryString>
+      <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e2500000364</UniqueId>
+    </Properties>
+    <Item class="ChatWindowConfiguration" referent="18">
+      <Properties>
+        <string name="Name">ChatWindowConfiguration</string>
+        <BinaryString name="AttributesSerialize"></BinaryString>
+        <Color3 name="BackgroundColor3">
+          <R>0.09803922</R>
+          <G>0.105882354</G>
+          <B>0.11372549</B>
+        </Color3>
+        <double name="BackgroundTransparency">0.3</double>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <bool name="Enabled">true</bool>
+        <Font name="FontFace">
+          <Family>
+            <url>rbxasset://fonts/families/BuilderSans.json</url>
+          </Family>
+          <Weight>500</Weight>
+          <Style>Normal</Style>
+          <CachedFaceId>
+            <url>rbxasset://fonts/BuilderSans-Medium.otf</url>
+          </CachedFaceId>
+        </Font>
+        <float name="HeightScale">1</float>
+        <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+        <token name="HorizontalAlignment">1</token>
+        <bool name="DefinesCapabilities">false</bool>
+        <BinaryString name="SerializedOverrides">
+        </BinaryString>
+        <int64 name="SourceAssetId">-1</int64>
+        <BinaryString name="Tags"></BinaryString>
+        <token name="TextChannelDisplayMode">0</token>
+        <Color3 name="TextColor3">
+          <R>1</R>
+          <G>1</G>
+          <B>1</B>
+        </Color3>
+        <int64 name="TextSize">18</int64>
+        <Color3 name="TextStrokeColor3">
+          <R>0</R>
+          <G>0</G>
+          <B>0</B>
+        </Color3>
+        <double name="TextStrokeTransparency">0.5</double>
+        <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003d4</UniqueId>
+        <token name="VerticalAlignment">1</token>
+        <float name="WidthScale">1</float>
+      </Properties>
+    </Item>
+    <Item class="ChatInputBarConfiguration" referent="19">
+      <Properties>
+        <string name="Name">ChatInputBarConfiguration</string>
+        <BinaryString name="AttributesSerialize"></BinaryString>
+        <bool name="AutocompleteEnabled">true</bool>
+        <Color3 name="BackgroundColor3">
+          <R>0.09803922</R>
+          <G>0.105882354</G>
+          <B>0.11372549</B>
+        </Color3>
+        <double name="BackgroundTransparency">0.2</double>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <bool name="Enabled">true</bool>
+        <Font name="FontFace">
+          <Family>
+            <url>rbxasset://fonts/families/BuilderSans.json</url>
+          </Family>
+          <Weight>500</Weight>
+          <Style>Normal</Style>
+          <CachedFaceId>
+            <url>rbxasset://fonts/BuilderSans-Medium.otf</url>
+          </CachedFaceId>
+        </Font>
+        <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+        <token name="KeyboardKeyCode">47</token>
+        <Color3 name="PlaceholderColor3">
+          <R>0.69803923</R>
+          <G>0.69803923</G>
+          <B>0.69803923</B>
+        </Color3>
+        <bool name="DefinesCapabilities">false</bool>
+        <BinaryString name="SerializedOverrides">
+        </BinaryString>
+        <int64 name="SourceAssetId">-1</int64>
+        <BinaryString name="Tags"></BinaryString>
+        <Ref name="TargetTextChannel">null</Ref>
+        <Color3 name="TextColor3">
+          <R>1</R>
+          <G>1</G>
+          <B>1</B>
+        </Color3>
+        <int64 name="TextSize">18</int64>
+        <Color3 name="TextStrokeColor3">
+          <R>0</R>
+          <G>0</G>
+          <B>0</B>
+        </Color3>
+        <double name="TextStrokeTransparency">0.5</double>
+        <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003d5</UniqueId>
+      </Properties>
+    </Item>
+    <Item class="BubbleChatConfiguration" referent="20">
+      <Properties>
+        <string name="Name">BubbleChatConfiguration</string>
+        <string name="AdorneeName">HumanoidRootPart</string>
+        <BinaryString name="AttributesSerialize"></BinaryString>
+        <Color3 name="BackgroundColor3">
+          <R>0.98039216</R>
+          <G>0.98039216</G>
+          <B>0.98039216</B>
+        </Color3>
+        <double name="BackgroundTransparency">0.1</double>
+        <float name="BubbleDuration">15</float>
+        <float name="BubblesSpacing">6</float>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <bool name="Enabled">true</bool>
+        <token name="Font">47</token>
+        <Font name="FontFace">
+          <Family>
+            <url>rbxasset://fonts/families/BuilderSans.json</url>
+          </Family>
+          <Weight>500</Weight>
+          <Style>Normal</Style>
+          <CachedFaceId>
+            <url>rbxasset://fonts/BuilderSans-Medium.otf</url>
+          </CachedFaceId>
+        </Font>
+        <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+        <Vector3 name="LocalPlayerStudsOffset">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+        </Vector3>
+        <float name="MaxBubbles">3</float>
+        <float name="MaxDistance">100</float>
+        <float name="MinimizeDistance">40</float>
+        <bool name="DefinesCapabilities">false</bool>
+        <BinaryString name="SerializedOverrides">
+        </BinaryString>
+        <int64 name="SourceAssetId">-1</int64>
+        <BinaryString name="Tags"></BinaryString>
+        <bool name="TailVisible">true</bool>
+        <Color3 name="TextColor3">
+          <R>0.22352941</R>
+          <G>0.23137255</G>
+          <B>0.23921569</B>
+        </Color3>
+        <int64 name="TextSize">20</int64>
+        <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003d6</UniqueId>
+        <float name="VerticalStudsOffset">0</float>
+      </Properties>
+      <Item class="UIGradient" referent="21">
+        <Properties>
+          <string name="Name">UIGradient</string>
+          <BinaryString name="AttributesSerialize"></BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <ColorSequence name="Color">0 1 1 1 0 1 1 1 1 0 </ColorSequence>
+          <bool name="Enabled">false</bool>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <Vector2 name="Offset">
+            <X>0</X>
+            <Y>0</Y>
+          </Vector2>
+          <float name="Rotation">0</float>
+          <bool name="DefinesCapabilities">false</bool>
+          <float name="Scale">1</float>
+          <BinaryString name="SerializedOverrides">
+          </BinaryString>
+          <int64 name="SourceAssetId">-1</int64>
+          <BinaryString name="Tags"></BinaryString>
+          <token name="TileMode">0</token>
+          <NumberSequence name="Transparency">0 0 0 1 0 0 </NumberSequence>
+          <token name="Type">0</token>
+          <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003d7</UniqueId>
+        </Properties>
+      </Item>
+      <Item class="ImageLabel" referent="22">
+        <Properties>
+          <string name="Name">ImageLabel</string>
+          <bool name="Active">false</bool>
+          <Vector2 name="AnchorPoint">
+            <X>0</X>
+            <Y>0</Y>
+          </Vector2>
+          <BinaryString name="AttributesSerialize"></BinaryString>
+          <bool name="AutoLocalize">true</bool>
+          <token name="AutomaticSize">0</token>
+          <Color3 name="BackgroundColor3">
+            <R>1</R>
+            <G>1</G>
+            <B>1</B>
+          </Color3>
+          <float name="BackgroundTransparency">0</float>
+          <Color3 name="BorderColor3">
+            <R>0.10588236</R>
+            <G>0.16470589</G>
+            <B>0.20784315</B>
+          </Color3>
+          <token name="BorderMode">0</token>
+          <int name="BorderSizePixel">1</int>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="ClipsDescendants">false</bool>
+          <bool name="Draggable">false</bool>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <Color3 name="ImageColor3">
+            <R>1</R>
+            <G>1</G>
+            <B>1</B>
+          </Color3>
+          <Content name="ImageContent">
+            <null>
+            </null>
+          </Content>
+          <Vector2 name="ImageRectOffset">
+            <X>0</X>
+            <Y>0</Y>
+          </Vector2>
+          <Vector2 name="ImageRectSize">
+            <X>0</X>
+            <Y>0</Y>
+          </Vector2>
+          <float name="ImageTransparency">0</float>
+          <bool name="Interactable">true</bool>
+          <int name="LayoutOrder">0</int>
+          <Ref name="NextSelectionDown">null</Ref>
+          <Ref name="NextSelectionLeft">null</Ref>
+          <Ref name="NextSelectionRight">null</Ref>
+          <Ref name="NextSelectionUp">null</Ref>
+          <UDim2 name="Position">
+            <XS>0</XS>
+            <XO>0</XO>
+            <YS>0</YS>
+            <YO>0</YO>
+          </UDim2>
+          <token name="ResampleMode">0</token>
+          <Ref name="RootLocalizationTable">null</Ref>
+          <float name="Rotation">0</float>
+          <bool name="DefinesCapabilities">false</bool>
+          <token name="ScaleType">0</token>
+          <bool name="Selectable">false</bool>
+          <token name="SelectionBehaviorDown">0</token>
+          <token name="SelectionBehaviorLeft">0</token>
+          <token name="SelectionBehaviorRight">0</token>
+          <token name="SelectionBehaviorUp">0</token>
+          <bool name="SelectionGroup">false</bool>
+          <Ref name="SelectionImageObject">null</Ref>
+          <int name="SelectionOrder">0</int>
+          <BinaryString name="SerializedOverrides">
+          </BinaryString>
+          <token name="Sink">0</token>
+          <UDim2 name="Size">
+            <XS>0</XS>
+            <XO>100</XO>
+            <YS>0</YS>
+            <YO>100</YO>
+          </UDim2>
+          <token name="SizeConstraint">0</token>
+          <Rect2D name="SliceCenter">
+            <min>
+              <X>0</X>
+              <Y>0</Y>
+            </min>
+            <max>
+              <X>0</X>
+              <Y>0</Y>
+            </max>
+          </Rect2D>
+          <float name="SliceScale">1</float>
+          <int64 name="SourceAssetId">-1</int64>
+          <BinaryString name="Tags"></BinaryString>
+          <UDim2 name="TileSize">
+            <XS>1</XS>
+            <XO>0</XO>
+            <YS>1</YS>
+            <YO>0</YO>
+          </UDim2>
+          <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003d8</UniqueId>
+          <bool name="Visible">true</bool>
+          <int name="ZIndex">1</int>
+        </Properties>
+      </Item>
+      <Item class="UICorner" referent="23">
+        <Properties>
+          <string name="Name">UICorner</string>
+          <BinaryString name="AttributesSerialize"></BinaryString>
+          <UDim name="BottomLeftRadius">
+            <S>0</S>
+            <O>12</O>
+          </UDim>
+          <UDim name="BottomRightRadius">
+            <S>0</S>
+            <O>12</O>
+          </UDim>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <bool name="DefinesCapabilities">false</bool>
+          <BinaryString name="SerializedOverrides">
+          </BinaryString>
+          <int64 name="SourceAssetId">-1</int64>
+          <BinaryString name="Tags"></BinaryString>
+          <UDim name="TopLeftRadius">
+            <S>0</S>
+            <O>12</O>
+          </UDim>
+          <UDim name="TopRightRadius">
+            <S>0</S>
+            <O>12</O>
+          </UDim>
+          <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003d9</UniqueId>
+        </Properties>
+      </Item>
+      <Item class="UIPadding" referent="24">
+        <Properties>
+          <string name="Name">UIPadding</string>
+          <BinaryString name="AttributesSerialize"></BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <UDim name="PaddingBottom">
+            <S>0</S>
+            <O>8</O>
+          </UDim>
+          <UDim name="PaddingLeft">
+            <S>0</S>
+            <O>8</O>
+          </UDim>
+          <UDim name="PaddingRight">
+            <S>0</S>
+            <O>8</O>
+          </UDim>
+          <UDim name="PaddingTop">
+            <S>0</S>
+            <O>8</O>
+          </UDim>
+          <bool name="DefinesCapabilities">false</bool>
+          <BinaryString name="SerializedOverrides">
+          </BinaryString>
+          <int64 name="SourceAssetId">-1</int64>
+          <BinaryString name="Tags"></BinaryString>
+          <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003da</UniqueId>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="ChannelTabsConfiguration" referent="25">
+      <Properties>
+        <string name="Name">ChannelTabsConfiguration</string>
+        <BinaryString name="AttributesSerialize"></BinaryString>
+        <Color3 name="BackgroundColor3">
+          <R>0.09803922</R>
+          <G>0.105882354</G>
+          <B>0.11372549</B>
+        </Color3>
+        <double name="BackgroundTransparency">0</double>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <bool name="Enabled">false</bool>
+        <Font name="FontFace">
+          <Family>
+            <url>rbxasset://fonts/families/BuilderSans.json</url>
+          </Family>
+          <Weight>700</Weight>
+          <Style>Normal</Style>
+          <CachedFaceId>
+            <url>rbxasset://fonts/BuilderSans-Bold.otf</url>
+          </CachedFaceId>
+        </Font>
+        <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+        <Color3 name="HoverBackgroundColor3">
+          <R>0.49019608</R>
+          <G>0.49019608</G>
+          <B>0.49019608</B>
+        </Color3>
+        <bool name="DefinesCapabilities">false</bool>
+        <Color3 name="SelectedTabTextColor3">
+          <R>1</R>
+          <G>1</G>
+          <B>1</B>
+        </Color3>
+        <BinaryString name="SerializedOverrides">
+        </BinaryString>
+        <int64 name="SourceAssetId">-1</int64>
+        <BinaryString name="Tags"></BinaryString>
+        <Color3 name="TextColor3">
+          <R>0.6862745</R>
+          <G>0.6862745</G>
+          <B>0.6862745</B>
+        </Color3>
+        <int64 name="TextSize">18</int64>
+        <Color3 name="TextStrokeColor3">
+          <R>0</R>
+          <G>0</G>
+          <B>0</B>
+        </Color3>
+        <double name="TextStrokeTransparency">1</double>
+        <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003db</UniqueId>
+      </Properties>
+    </Item>
+  </Item>
+  <Item class="PlayerEmulatorService" referent="26">
+    <Properties>
+      <string name="Name">PlayerEmulatorService</string>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <bool name="CustomPoliciesEnabled">false</bool>
+      <string name="EmulatedCountryCode"></string>
+      <string name="EmulatedGameLocale"></string>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <bool name="PlayerEmulationEnabled">false</bool>
+      <bool name="PrerollAdEnabled">false</bool>
+      <bool name="PseudolocalizationEnabled">false</bool>
+      <bool name="DefinesCapabilities">false</bool>
+      <BinaryString name="SerializedEmulatedPolicyInfo">
+      </BinaryString>
+      <BinaryString name="SerializedOverrides">
+      </BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <BinaryString name="Tags"></BinaryString>
+      <int name="TextElongationFactor">0</int>
+      <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e2500000367</UniqueId>
+    </Properties>
+  </Item>
+  <Item class="StudioData" referent="27">
+    <Properties>
+      <string name="Name">StudioData</string>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <bool name="EnableScriptCollabByDefaultOnLoad">false</bool>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <bool name="DefinesCapabilities">false</bool>
+      <BinaryString name="SerializedOverrides">
+      </BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <BinaryString name="Tags"></BinaryString>
+      <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e250000036a</UniqueId>
+    </Properties>
+  </Item>
+  <Item class="StarterPlayer" referent="28">
+    <Properties>
+      <string name="Name">StarterPlayer</string>
+      <bool name="AllowCustomAnimations">true</bool>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <bool name="AutoJumpEnabled">true</bool>
+      <token name="AvatarJointUpgrade_SerializedRollout">2</token>
+      <float name="CameraMaxZoomDistance">128</float>
+      <float name="CameraMinZoomDistance">0.5</float>
+      <token name="CameraMode">0</token>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <bool name="CharacterBreakJointsOnDeath">false</bool>
+      <float name="CharacterJumpHeight">7.2</float>
+      <float name="CharacterJumpPower">50</float>
+      <float name="CharacterMaxSlopeAngle">89</float>
+      <bool name="CharacterUseJumpPower">false</bool>
+      <float name="CharacterWalkSpeed">16</float>
+      <bool name="ClassicDeath">true</bool>
+      <bool name="CreateDefaultPlayerModule">true</bool>
+      <token name="DevCameraOcclusionMode">0</token>
+      <token name="DevComputerCameraMovementMode">0</token>
+      <token name="DevComputerMovementMode">0</token>
+      <token name="DevTouchCameraMovementMode">0</token>
+      <token name="DevTouchMovementMode">0</token>
+      <token name="EnableDynamicHeads">0</token>
+      <bool name="EnableMouseLockOption">true</bool>
+      <token name="GameSettingsAvatar">1</token>
+      <token name="GameSettingsR15Collision">0</token>
+      <float name="HealthDisplayDistance">100</float>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <bool name="LoadCharacterAppearance">true</bool>
+      <token name="LoadCharacterLayeredClothing">0</token>
+      <token name="LuaCharacterController">0</token>
+      <float name="NameDisplayDistance">100</float>
+      <Ref name="PlaceAvatarRules">null</Ref>
+      <int name="PlayerModuleStatus">0</int>
+      <bool name="DefinesCapabilities">false</bool>
+      <BinaryString name="SerializedOverrides">
+      </BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <BinaryString name="Tags"></BinaryString>
+      <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e250000036c</UniqueId>
+      <token name="UseImprovedCharacterEvents">0</token>
+      <bool name="UserEmotesEnabled">true</bool>
+    </Properties>
+    <Item class="StarterPlayerScripts" referent="29">
+      <Properties>
+        <string name="Name">StarterPlayerScripts</string>
+        <BinaryString name="AttributesSerialize"></BinaryString>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+        <bool name="DefinesCapabilities">false</bool>
+        <BinaryString name="SerializedOverrides">
+        </BinaryString>
+        <int64 name="SourceAssetId">-1</int64>
+        <BinaryString name="Tags"></BinaryString>
+        <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003cc</UniqueId>
+      </Properties>
+      <Item class="LocalScript" referent="30">
+        <Properties>
+          <string name="Name">GameAudioClient</string>
+          <BinaryString name="AttributesSerialize">AQAAAAwAAABTa2lsbExpYnJhcnkCFAAAAGdhbWUtYXVkaW8vR2FtZUF1ZGlv</BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="Disabled">false</bool>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <ContentId name="LinkedSource">
+            <null>
+            </null>
+          </ContentId>
+          <token name="RunContext">0</token>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="ScriptGuid">{e3d77e58-0ef9-44b1-b5e7-992b10267480}</string>
+          <BinaryString name="SerializedOverrides">
+          </BinaryString>
+          <string name="Source"><![CDATA[-- Installed by Build: builds this player's audio mixer.
+require(game:GetService("ReplicatedStorage"):WaitForChild("GameAudio", 10))
+]]></string>
+          <int64 name="SourceAssetId">-1</int64>
+          <BinaryString name="Tags"></BinaryString>
+          <UniqueId name="UniqueId">022f35136637bd4b0b2e49e100000f04</UniqueId>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="StarterCharacterScripts" referent="31">
+      <Properties>
+        <string name="Name">StarterCharacterScripts</string>
+        <BinaryString name="AttributesSerialize"></BinaryString>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+        <bool name="DefinesCapabilities">false</bool>
+        <BinaryString name="SerializedOverrides">
+        </BinaryString>
+        <int64 name="SourceAssetId">-1</int64>
+        <BinaryString name="Tags"></BinaryString>
+        <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003cd</UniqueId>
+      </Properties>
+    </Item>
+  </Item>
+  <Item class="StarterPack" referent="32">
+    <Properties>
+      <string name="Name">StarterPack</string>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <bool name="DefinesCapabilities">false</bool>
+      <BinaryString name="SerializedOverrides">
+      </BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <BinaryString name="Tags"></BinaryString>
+      <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e250000036d</UniqueId>
+    </Properties>
+  </Item>
+  <Item class="StarterGui" referent="33">
+    <Properties>
+      <string name="Name">StarterGui</string>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <token name="ClipsDescendantsSupportsRotation">0</token>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <token name="InteractionMode">0</token>
+      <bool name="ResetPlayerGuiOnSpawn">true</bool>
+      <token name="RtlTextSupport">0</token>
+      <bool name="DefinesCapabilities">false</bool>
+      <token name="ScreenOrientation">4</token>
+      <BinaryString name="SerializedOverrides">
+      </BinaryString>
+      <bool name="ShowDevelopmentGui">true</bool>
+      <int64 name="SourceAssetId">-1</int64>
+      <Ref name="StudioDefaultStyleSheet">null</Ref>
+      <Ref name="StudioInsertWidgetLayerCollectorAutoLinkStyleSheet">null</Ref>
+      <BinaryString name="Tags"></BinaryString>
+      <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e250000036e</UniqueId>
+      <token name="VirtualCursorMode">0</token>
+    </Properties>
+  </Item>
+  <Item class="LocalizationService" referent="34">
+    <Properties>
+      <string name="Name">LocalizationService</string>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <bool name="DefinesCapabilities">false</bool>
+      <BinaryString name="SerializedOverrides">
+      </BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <BinaryString name="Tags"></BinaryString>
+      <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e2500000370</UniqueId>
+    </Properties>
+  </Item>
+  <Item class="TeleportService" referent="35">
+    <Properties>
+      <string name="Name">Teleport Service</string>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <bool name="DefinesCapabilities">false</bool>
+      <BinaryString name="SerializedOverrides">
+      </BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <BinaryString name="Tags"></BinaryString>
+      <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e2500000374</UniqueId>
+    </Properties>
+  </Item>
+  <Item class="CollectionService" referent="36">
+    <Properties>
+      <string name="Name">CollectionService</string>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <bool name="DefinesCapabilities">false</bool>
+      <BinaryString name="SerializedOverrides">
+      </BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <BinaryString name="Tags"></BinaryString>
+      <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e2500000346</UniqueId>
+    </Properties>
+  </Item>
+  <Item class="PhysicsService" referent="37">
+    <Properties>
+      <string name="Name">PhysicsService</string>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <bool name="DefinesCapabilities">false</bool>
+      <BinaryString name="SerializedOverrides">
+      </BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <BinaryString name="Tags"></BinaryString>
+      <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e2500000376</UniqueId>
+    </Properties>
+  </Item>
+  <Item class="InsertService" referent="38">
+    <Properties>
+      <string name="Name">InsertService</string>
+      <bool name="AllowInsertFreeModels">false</bool>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <bool name="DefinesCapabilities">false</bool>
+      <BinaryString name="SerializedOverrides">
+      </BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <BinaryString name="Tags"></BinaryString>
+      <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e2500000379</UniqueId>
+    </Properties>
+    <Item class="StringValue" referent="39">
+      <Properties>
+        <string name="Name">InsertionHash</string>
+        <BinaryString name="AttributesSerialize"></BinaryString>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+        <bool name="DefinesCapabilities">false</bool>
+        <BinaryString name="SerializedOverrides">
+        </BinaryString>
+        <int64 name="SourceAssetId">-1</int64>
+        <BinaryString name="Tags"></BinaryString>
+        <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003ce</UniqueId>
+        <string name="Value">{59ce5b79-f146-440b-baf6-731eeb618319}</string>
+      </Properties>
+    </Item>
+  </Item>
+  <Item class="GamePassService" referent="40">
+    <Properties>
+      <string name="Name">GamePassService</string>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <bool name="DefinesCapabilities">false</bool>
+      <BinaryString name="SerializedOverrides">
+      </BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <BinaryString name="Tags"></BinaryString>
+      <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e250000037a</UniqueId>
+    </Properties>
+  </Item>
+  <Item class="Debris" referent="41">
+    <Properties>
+      <string name="Name">Debris</string>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <int name="MaxItems">1000</int>
+      <bool name="DefinesCapabilities">false</bool>
+      <BinaryString name="SerializedOverrides">
+      </BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <BinaryString name="Tags"></BinaryString>
+      <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e250000037b</UniqueId>
+    </Properties>
+  </Item>
+  <Item class="CookiesService" referent="42">
+    <Properties>
+      <string name="Name">CookiesService</string>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <bool name="DefinesCapabilities">false</bool>
+      <BinaryString name="SerializedOverrides">
+      </BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <BinaryString name="Tags"></BinaryString>
+      <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e250000037c</UniqueId>
+    </Properties>
+  </Item>
+  <Item class="Selection" referent="43">
+    <Properties>
+      <string name="Name">Selection</string>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <bool name="DefinesCapabilities">false</bool>
+      <BinaryString name="SerializedOverrides">
+      </BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <BinaryString name="Tags"></BinaryString>
+      <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e250000037d</UniqueId>
+    </Properties>
+  </Item>
+  <Item class="VRService" referent="44">
+    <Properties>
+      <string name="Name">VRService</string>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <token name="AutomaticScaling">0</token>
+      <bool name="AvatarGestures">false</bool>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <token name="ControllerModels">1</token>
+      <bool name="FadeOutViewOnCollision">true</bool>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <token name="LaserPointer">1</token>
+      <bool name="DefinesCapabilities">false</bool>
+      <BinaryString name="SerializedOverrides">
+      </BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <BinaryString name="Tags"></BinaryString>
+      <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e2500000381</UniqueId>
+    </Properties>
+  </Item>
+  <Item class="ContextActionService" referent="45">
+    <Properties>
+      <string name="Name">ContextActionService</string>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <bool name="DefinesCapabilities">false</bool>
+      <BinaryString name="SerializedOverrides">
+      </BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <BinaryString name="Tags"></BinaryString>
+      <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e2500000382</UniqueId>
+    </Properties>
+  </Item>
+  <Item class="ScriptService" referent="46">
+    <Properties>
+      <string name="Name">Instance</string>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <bool name="DefinesCapabilities">false</bool>
+      <BinaryString name="SerializedOverrides">
+      </BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <BinaryString name="Tags"></BinaryString>
+      <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e2500000383</UniqueId>
+    </Properties>
+  </Item>
+  <Item class="AssetService" referent="47">
+    <Properties>
+      <string name="Name">AssetService</string>
+      <bool name="AllowInsertFreeAssets">true</bool>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <bool name="DefinesCapabilities">false</bool>
+      <BinaryString name="SerializedOverrides">
+      </BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <BinaryString name="Tags"></BinaryString>
+      <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e2500000384</UniqueId>
+    </Properties>
+  </Item>
+  <Item class="TouchInputService" referent="48">
+    <Properties>
+      <string name="Name">TouchInputService</string>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <bool name="DefinesCapabilities">false</bool>
+      <BinaryString name="SerializedOverrides">
+      </BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <BinaryString name="Tags"></BinaryString>
+      <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e2500000386</UniqueId>
+    </Properties>
+  </Item>
+  <Item class="AvatarSettings" referent="49">
+    <Properties>
+      <string name="Name">AvatarSettings</string>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <int name="RulesSchemaVersion">3</int>
+      <bool name="DefinesCapabilities">false</bool>
+      <BinaryString name="SerializedOverrides">
+      </BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <BinaryString name="Tags"></BinaryString>
+      <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e250000038c</UniqueId>
+    </Properties>
+    <Item class="AvatarRules" referent="50">
+      <Properties>
+        <string name="Name">DefaultAvatarRules</string>
+        <BinaryString name="AttributesSerialize"></BinaryString>
+        <token name="AvatarType">1</token>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+        <bool name="DefinesCapabilities">false</bool>
+        <BinaryString name="SerializedOverrides">
+        </BinaryString>
+        <int64 name="SourceAssetId">-1</int64>
+        <BinaryString name="Tags"></BinaryString>
+        <UniqueId name="UniqueId">1df422e167c9ece40b3b7e7500000ee7</UniqueId>
+      </Properties>
+      <Item class="AvatarBodyRules" referent="51">
+        <Properties>
+          <string name="Name">AvatarBodyRules</string>
+          <token name="AppearanceMode">0</token>
+          <BinaryString name="AttributesSerialize"></BinaryString>
+          <token name="AvatarType">1</token>
+          <token name="BuildMode">0</token>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <int64 name="CustomBodyBundleId">0</int64>
+          <token name="CustomBodyType">0</token>
+          <NumberRange name="CustomBodyTypeScale">0 1 </NumberRange>
+          <NumberRange name="CustomBuildBodyType">0 1 </NumberRange>
+          <NumberRange name="CustomBuildHead">0.95 1 </NumberRange>
+          <NumberRange name="CustomBuildHeight">0.9 1.05 </NumberRange>
+          <NumberRange name="CustomBuildProportions">0 1 </NumberRange>
+          <NumberRange name="CustomBuildWidth">0.7 1 </NumberRange>
+          <bool name="CustomEyebrowEnabled">false</bool>
+          <int64 name="CustomEyebrowId">0</int64>
+          <bool name="CustomEyelashEnabled">false</bool>
+          <int64 name="CustomEyelashId">0</int64>
+          <bool name="CustomFaceEnabled">false</bool>
+          <int64 name="CustomFaceId">0</int64>
+          <bool name="CustomHeadEnabled">false</bool>
+          <int64 name="CustomHeadId">0</int64>
+          <NumberRange name="CustomHeadScale">0.95 1 </NumberRange>
+          <NumberRange name="CustomHeight">5.5 5.5 </NumberRange>
+          <NumberRange name="CustomHeightScale">0.9 1.05 </NumberRange>
+          <bool name="CustomLeftArmEnabled">false</bool>
+          <int64 name="CustomLeftArmId">0</int64>
+          <bool name="CustomLeftLegEnabled">false</bool>
+          <int64 name="CustomLeftLegId">0</int64>
+          <bool name="CustomMoodEnabled">false</bool>
+          <int64 name="CustomMoodId">0</int64>
+          <NumberRange name="CustomProportionsScale">0 1 </NumberRange>
+          <bool name="CustomRightArmEnabled">false</bool>
+          <int64 name="CustomRightArmId">0</int64>
+          <bool name="CustomRightLegEnabled">false</bool>
+          <int64 name="CustomRightLegId">0</int64>
+          <bool name="CustomTorsoEnabled">false</bool>
+          <int64 name="CustomTorsoId">0</int64>
+          <NumberRange name="CustomWidthScale">0.7 1 </NumberRange>
+          <NumberRange name="CustomWorldHeight">5.5 5.5 </NumberRange>
+          <int64 name="HeadOverrideStorage">-1</int64>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <bool name="KeepPlayerHead">true</bool>
+          <int64 name="LeftArmOverrideStorage">-1</int64>
+          <int64 name="LeftLegOverrideStorage">-1</int64>
+          <int64 name="RightArmOverrideStorage">-1</int64>
+          <int64 name="RightLegOverrideStorage">-1</int64>
+          <bool name="DefinesCapabilities">false</bool>
+          <token name="ScaleMode">0</token>
+          <BinaryString name="SerializedOverrides">
+          </BinaryString>
+          <int64 name="SourceAssetId">-1</int64>
+          <BinaryString name="Tags"></BinaryString>
+          <int64 name="TorsoOverrideStorage">-1</int64>
+          <UniqueId name="UniqueId">1df422e167c9ece40b3b7e7500000ee8</UniqueId>
+        </Properties>
+      </Item>
+      <Item class="AvatarCollisionRules" referent="52">
+        <Properties>
+          <string name="Name">AvatarCollisionRules</string>
+          <BinaryString name="AttributesSerialize"></BinaryString>
+          <bool name="BodyPartsCollidableOnDeath">true</bool>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <token name="CollisionMode">0</token>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <Vector3 name="HitboxSize">
+            <X>2</X>
+            <Y>5.5</Y>
+            <Z>1</Z>
+          </Vector3>
+          <token name="LegacyCollisionMode">1</token>
+          <bool name="DefinesCapabilities">false</bool>
+          <BinaryString name="SerializedOverrides">
+          </BinaryString>
+          <Vector3 name="SingleColliderSize">
+            <X>2</X>
+            <Y>3</Y>
+            <Z>1</Z>
+          </Vector3>
+          <int64 name="SourceAssetId">-1</int64>
+          <BinaryString name="Tags"></BinaryString>
+          <token name="TouchAndQueryDetectionMode">0</token>
+          <UniqueId name="UniqueId">1df422e167c9ece40b3b7e7500000ee9</UniqueId>
+        </Properties>
+      </Item>
+      <Item class="AvatarAbilityRules" referent="53">
+        <Properties>
+          <string name="Name">AvatarAbilityRules</string>
+          <BinaryString name="AttributesSerialize"></BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <token name="CharacterControllerMode">0</token>
+          <bool name="EnableClimbing">true</bool>
+          <bool name="EnableCrouching">true</bool>
+          <bool name="EnableFallingDown">true</bool>
+          <bool name="EnableGettingUp">true</bool>
+          <bool name="EnableHolding">true</bool>
+          <bool name="EnableJumping">true</bool>
+          <bool name="EnableReaching">true</bool>
+          <bool name="EnableRunning">true</bool>
+          <bool name="EnableSitting">true</bool>
+          <bool name="EnableSprinting">true</bool>
+          <bool name="EnableSwimming">true</bool>
+          <bool name="EnableTurning">true</bool>
+          <bool name="HighFidelityMotionEnabled">false</bool>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <bool name="DefinesCapabilities">false</bool>
+          <BinaryString name="SerializedOverrides">
+          </BinaryString>
+          <int64 name="SourceAssetId">-1</int64>
+          <BinaryString name="Tags"></BinaryString>
+          <UniqueId name="UniqueId">1df422e167c9ece40b3b7e7500000eea</UniqueId>
+        </Properties>
+      </Item>
+      <Item class="AvatarAnimationRules" referent="54">
+        <Properties>
+          <string name="Name">AvatarAnimationRules</string>
+          <token name="AnimationClipsMode">0</token>
+          <token name="AnimationPacksMode">0</token>
+          <BinaryString name="AttributesSerialize"></BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <int64 name="CheerEmoteOverride">-1</int64>
+          <int64 name="ClimbAnimationOverrideStorage">-1</int64>
+          <bool name="CustomClimbAnimationEnabled">false</bool>
+          <int64 name="CustomClimbAnimationId">0</int64>
+          <bool name="CustomFallAnimationEnabled">false</bool>
+          <int64 name="CustomFallAnimationId">0</int64>
+          <bool name="CustomIdleAlt1AnimationEnabled">false</bool>
+          <int64 name="CustomIdleAlt1AnimationId">0</int64>
+          <bool name="CustomIdleAlt2AnimationEnabled">false</bool>
+          <int64 name="CustomIdleAlt2AnimationId">0</int64>
+          <bool name="CustomIdleAnimationEnabled">false</bool>
+          <int64 name="CustomIdleAnimationId">0</int64>
+          <bool name="CustomJumpAnimationEnabled">false</bool>
+          <int64 name="CustomJumpAnimationId">0</int64>
+          <bool name="CustomRunAnimationEnabled">false</bool>
+          <int64 name="CustomRunAnimationId">0</int64>
+          <bool name="CustomSwimAnimationEnabled">false</bool>
+          <int64 name="CustomSwimAnimationId">0</int64>
+          <bool name="CustomSwimIdleAnimationEnabled">false</bool>
+          <int64 name="CustomSwimIdleAnimationId">0</int64>
+          <bool name="CustomWalkAnimationEnabled">false</bool>
+          <int64 name="CustomWalkAnimationId">0</int64>
+          <int64 name="Dance2EmoteOverride">-1</int64>
+          <int64 name="Dance3EmoteOverride">-1</int64>
+          <int64 name="DanceEmoteOverride">-1</int64>
+          <int64 name="FallAnimationOverrideStorage">-1</int64>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <int64 name="IdleAltAnimationOverrideStorage">-1</int64>
+          <int64 name="IdleAnimationOverrideStorage">-1</int64>
+          <int64 name="JumpAnimationOverrideStorage">-1</int64>
+          <int64 name="LaughEmoteOverride">-1</int64>
+          <int64 name="MoodAnimationOverrideStorage">-1</int64>
+          <int64 name="PointEmoteOverride">-1</int64>
+          <int64 name="RunAnimationOverrideStorage">-1</int64>
+          <bool name="DefinesCapabilities">false</bool>
+          <BinaryString name="SerializedOverrides">
+          </BinaryString>
+          <int64 name="SourceAssetId">-1</int64>
+          <int64 name="SwimAnimationOverrideStorage">-1</int64>
+          <int64 name="SwimIdleAnimationOverrideStorage">-1</int64>
+          <BinaryString name="Tags"></BinaryString>
+          <UniqueId name="UniqueId">1df422e167c9ece40b3b7e7500000eeb</UniqueId>
+          <int64 name="WalkAnimationOverrideStorage">-1</int64>
+          <int64 name="WaveEmoteOverride">-1</int64>
+        </Properties>
+      </Item>
+      <Item class="AvatarAccessoryRules" referent="55">
+        <Properties>
+          <string name="Name">AvatarAccessoryRules</string>
+          <token name="AccessoryMode">0</token>
+          <BinaryString name="AttributesSerialize"></BinaryString>
+          <int64 name="BackAccessoryOverrideStorage">-1</int64>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <token name="CustomAccessoryMode">0</token>
+          <bool name="CustomBackAccessoryEnabled">false</bool>
+          <int64 name="CustomBackAccessoryId">0</int64>
+          <bool name="CustomFaceAccessoryEnabled">false</bool>
+          <int64 name="CustomFaceAccessoryId">0</int64>
+          <bool name="CustomFrontAccessoryEnabled">false</bool>
+          <int64 name="CustomFrontAccessoryId">0</int64>
+          <bool name="CustomHairAccessoryEnabled">false</bool>
+          <int64 name="CustomHairAccessoryId">0</int64>
+          <bool name="CustomHeadAccessoryEnabled">false</bool>
+          <int64 name="CustomHeadAccessoryId">0</int64>
+          <bool name="CustomNeckAccessoryEnabled">false</bool>
+          <int64 name="CustomNeckAccessoryId">0</int64>
+          <bool name="CustomShoulderAccessoryEnabled">false</bool>
+          <int64 name="CustomShoulderAccessoryId">0</int64>
+          <bool name="CustomWaistAccessoryEnabled">false</bool>
+          <int64 name="CustomWaistAccessoryId">0</int64>
+          <bool name="EnableEmissives">true</bool>
+          <bool name="EnableSound">true</bool>
+          <bool name="EnableSpawnEffects">true</bool>
+          <bool name="EnableVFX">true</bool>
+          <int64 name="FaceAccessoryOverrideStorage">-1</int64>
+          <int64 name="FrontAccessoryOverrideStorage">-1</int64>
+          <int64 name="HairAccessoryOverrideStorage">-1</int64>
+          <int64 name="HeadAccessoryOverrideStorage">-1</int64>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <Vector3 name="LimitBounds">
+            <X>0</X>
+            <Y>0</Y>
+            <Z>0</Z>
+          </Vector3>
+          <token name="LimitMethod">1</token>
+          <int64 name="NeckAccessoryOverrideStorage">-1</int64>
+          <bool name="DefinesCapabilities">false</bool>
+          <BinaryString name="SerializedOverrides">
+          </BinaryString>
+          <int64 name="ShoulderAccessoryOverrideStorage">-1</int64>
+          <int64 name="SourceAssetId">-1</int64>
+          <BinaryString name="Tags"></BinaryString>
+          <UniqueId name="UniqueId">1df422e167c9ece40b3b7e7500000eec</UniqueId>
+          <int64 name="WaistAccessoryOverrideStorage">-1</int64>
+        </Properties>
+      </Item>
+      <Item class="AvatarClothingRules" referent="56">
+        <Properties>
+          <string name="Name">AvatarClothingRules</string>
+          <BinaryString name="AttributesSerialize"></BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <int64 name="ClassicPantsOverrideStorage">-1</int64>
+          <int64 name="ClassicShirtOverrideStorage">-1</int64>
+          <int64 name="ClassicTShirtOverrideStorage">-1</int64>
+          <token name="ClothingMode">0</token>
+          <bool name="CustomClassicPantsAccessoryEnabled">false</bool>
+          <int64 name="CustomClassicPantsAccessoryId">0</int64>
+          <bool name="CustomClassicShirtsAccessoryEnabled">false</bool>
+          <int64 name="CustomClassicShirtsAccessoryId">0</int64>
+          <bool name="CustomClassicTShirtsAccessoryEnabled">false</bool>
+          <int64 name="CustomClassicTShirtsAccessoryId">0</int64>
+          <token name="CustomClothingMode">0</token>
+          <bool name="CustomDressSkirtAccessoryEnabled">false</bool>
+          <int64 name="CustomDressSkirtAccessoryId">0</int64>
+          <bool name="CustomJacketAccessoryEnabled">false</bool>
+          <int64 name="CustomJacketAccessoryId">0</int64>
+          <bool name="CustomLeftShoesAccessoryEnabled">false</bool>
+          <int64 name="CustomLeftShoesAccessoryId">0</int64>
+          <bool name="CustomPantsAccessoryEnabled">false</bool>
+          <int64 name="CustomPantsAccessoryId">0</int64>
+          <bool name="CustomRightShoesAccessoryEnabled">false</bool>
+          <int64 name="CustomRightShoesAccessoryId">0</int64>
+          <bool name="CustomShirtAccessoryEnabled">false</bool>
+          <int64 name="CustomShirtAccessoryId">0</int64>
+          <bool name="CustomShortsAccessoryEnabled">false</bool>
+          <int64 name="CustomShortsAccessoryId">0</int64>
+          <bool name="CustomSweaterAccessoryEnabled">false</bool>
+          <int64 name="CustomSweaterAccessoryId">0</int64>
+          <bool name="CustomTShirtAccessoryEnabled">false</bool>
+          <int64 name="CustomTShirtAccessoryId">0</int64>
+          <int64 name="DressSkirtAccessoryOverrideStorage">-1</int64>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <int64 name="JacketAccessoryOverrideStorage">-1</int64>
+          <int64 name="LeftShoeAccessoryOverrideStorage">-1</int64>
+          <Vector3 name="LimitBounds">
+            <X>0</X>
+            <Y>0</Y>
+            <Z>0</Z>
+          </Vector3>
+          <int64 name="PantsAccessoryOverrideStorage">-1</int64>
+          <int64 name="RightShoeAccessoryOverrideStorage">-1</int64>
+          <bool name="DefinesCapabilities">false</bool>
+          <BinaryString name="SerializedOverrides">
+          </BinaryString>
+          <int64 name="ShirtAccessoryOverrideStorage">-1</int64>
+          <int64 name="ShortsAccessoryOverrideStorage">-1</int64>
+          <int64 name="SourceAssetId">-1</int64>
+          <int64 name="SweaterAccessoryOverrideStorage">-1</int64>
+          <int64 name="TShirtAccessoryOverrideStorage">-1</int64>
+          <BinaryString name="Tags"></BinaryString>
+          <UniqueId name="UniqueId">1df422e167c9ece40b3b7e7500000eed</UniqueId>
+        </Properties>
+      </Item>
+    </Item>
+  </Item>
+  <Item class="LodDataService" referent="57">
+    <Properties>
+      <string name="Name">Instance</string>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <bool name="DefinesCapabilities">false</bool>
+      <BinaryString name="SerializedOverrides">
+      </BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <BinaryString name="Tags"></BinaryString>
+      <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003be</UniqueId>
+    </Properties>
+  </Item>
+  <Item class="Packages" referent="58">
+    <Properties>
+      <string name="Name">Packages</string>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <bool name="IsDehydrated">false</bool>
+      <bool name="OverridesRecalculated">false</bool>
+      <bool name="DefinesCapabilities">false</bool>
+      <BinaryString name="SerializedOverrides">
+      </BinaryString>
+      <int name="ShellPackagesCount">0</int>
+      <int name="SkippedInstancesCount">0</int>
+      <int64 name="SourceAssetId">-1</int64>
+      <BinaryString name="Tags"></BinaryString>
+      <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e2500000390</UniqueId>
+    </Properties>
+  </Item>
+  <Item class="GuidRegistryService" referent="59">
+    <Properties>
+      <string name="Name">GuidRegistryService</string>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <bool name="DefinesCapabilities">false</bool>
+      <BinaryString name="SerializedOverrides">
+      </BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <BinaryString name="Tags"></BinaryString>
+      <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e2500000391</UniqueId>
+    </Properties>
+  </Item>
+  <Item class="ConfigureServerService" referent="60">
+    <Properties>
+      <string name="Name">ConfigureServerService</string>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <bool name="DefinesCapabilities">false</bool>
+      <BinaryString name="SerializedOverrides">
+      </BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <BinaryString name="Tags"></BinaryString>
+      <UniqueId name="UniqueId">5c146097571060f00a7981d000000398</UniqueId>
+    </Properties>
+  </Item>
+  <Item class="DataStoreService" referent="61">
+    <Properties>
+      <string name="Name">DataStoreService</string>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <bool name="AutomaticRetry">true</bool>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <bool name="LegacyNamingScheme">false</bool>
+      <bool name="DefinesCapabilities">false</bool>
+      <BinaryString name="SerializedOverrides">
+      </BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <BinaryString name="Tags"></BinaryString>
+      <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003bc</UniqueId>
+    </Properties>
+  </Item>
+  <Item class="HttpService" referent="62">
+    <Properties>
+      <string name="Name">HttpService</string>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <bool name="HttpEnabled">false</bool>
+      <bool name="DefinesCapabilities">false</bool>
+      <BinaryString name="SerializedOverrides">
+      </BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <BinaryString name="Tags"></BinaryString>
+      <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003b0</UniqueId>
+    </Properties>
+  </Item>
+  <Item class="Lighting" referent="63">
+    <Properties>
+      <string name="Name">Lighting</string>
+      <Color3 name="Ambient">
+        <R>0.27450982</R>
+        <G>0.27450982</G>
+        <B>0.27450982</B>
+      </Color3>
+      <float name="AmbientOcclusionIntensity">1</float>
+      <BinaryString name="AttributesSerialize">AQAAACYAAABSQlhfTGlnaHRpbmdUZWNobm9sb2d5VW5pZmllZE1pZ3JhdGlvbgMB</BinaryString>
+      <float name="Brightness">3</float>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <Color3 name="ColorShift_Bottom">
+        <R>0</R>
+        <G>0</G>
+        <B>0</B>
+      </Color3>
+      <Color3 name="ColorShift_Top">
+        <R>0</R>
+        <G>0</G>
+        <B>0</B>
+      </Color3>
+      <float name="EnvironmentDiffuseScale">1</float>
+      <float name="EnvironmentSpecularScale">1</float>
+      <float name="ExposureCompensation">0</float>
+      <token name="ExtendLightRangeTo120">0</token>
+      <Color3 name="FogColor">
+        <R>0.75294125</R>
+        <G>0.75294125</G>
+        <B>0.75294125</B>
+      </Color3>
+      <float name="FogEnd">100000</float>
+      <float name="FogStart">0</float>
+      <float name="GeographicLatitude">0</float>
+      <bool name="GlobalShadows">true</bool>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <token name="LightAttenuationMode">0</token>
+      <token name="LightingStyle">1</token>
+      <Color3 name="OutdoorAmbient">
+        <R>0.27450982</R>
+        <G>0.27450982</G>
+        <B>0.27450982</B>
+      </Color3>
+      <bool name="Outlines">false</bool>
+      <bool name="PrioritizeLightingQuality">true</bool>
+      <bool name="DefinesCapabilities">false</bool>
+      <BinaryString name="SerializedOverrides">
+      </BinaryString>
+      <float name="ShadowSoftness">0.2</float>
+      <int64 name="SourceAssetId">-1</int64>
+      <BinaryString name="Tags"></BinaryString>
+      <token name="Technology">3</token>
+      <string name="TimeOfDay">14:30:00</string>
+      <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003bd</UniqueId>
+    </Properties>
+    <Item class="Sky" referent="64">
+      <Properties>
+        <string name="Name">Sky</string>
+        <BinaryString name="AttributesSerialize"></BinaryString>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <bool name="CelestialBodiesShown">true</bool>
+        <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+        <float name="MoonAngularSize">11</float>
+        <Content name="MoonTextureContent">
+          <uri>rbxassetid://6444320592</uri>
+        </Content>
+        <bool name="DefinesCapabilities">false</bool>
+        <BinaryString name="SerializedOverrides">
+        </BinaryString>
+        <Content name="SkyboxBackContent">
+          <uri>rbxassetid://6444884337</uri>
+        </Content>
+        <Content name="SkyboxDownContent">
+          <uri>rbxassetid://6444884785</uri>
+        </Content>
+        <Content name="SkyboxFrontContent">
+          <uri>rbxassetid://6444884337</uri>
+        </Content>
+        <Content name="SkyboxLeftContent">
+          <uri>rbxassetid://6444884337</uri>
+        </Content>
+        <Vector3 name="SkyboxOrientation">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+        </Vector3>
+        <Content name="SkyboxRightContent">
+          <uri>rbxassetid://6444884337</uri>
+        </Content>
+        <Content name="SkyboxUpContent">
+          <uri>rbxassetid://6412503613</uri>
+        </Content>
+        <int64 name="SourceAssetId">332039975</int64>
+        <int name="StarCount">3000</int>
+        <float name="SunAngularSize">11</float>
+        <Content name="SunTextureContent">
+          <uri>rbxassetid://6196665106</uri>
+        </Content>
+        <BinaryString name="Tags"></BinaryString>
+        <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003cf</UniqueId>
+      </Properties>
+    </Item>
+    <Item class="SunRaysEffect" referent="65">
+      <Properties>
+        <string name="Name">SunRays</string>
+        <BinaryString name="AttributesSerialize"></BinaryString>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <bool name="Enabled">true</bool>
+        <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+        <float name="Intensity">0.01</float>
+        <bool name="DefinesCapabilities">false</bool>
+        <BinaryString name="SerializedOverrides">
+        </BinaryString>
+        <int64 name="SourceAssetId">-1</int64>
+        <float name="Spread">0.1</float>
+        <BinaryString name="Tags"></BinaryString>
+        <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003d0</UniqueId>
+      </Properties>
+    </Item>
+    <Item class="Atmosphere" referent="66">
+      <Properties>
+        <string name="Name">Atmosphere</string>
+        <BinaryString name="AttributesSerialize"></BinaryString>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <Color3 name="Color">
+          <R>0.78039217</R>
+          <G>0.78039217</G>
+          <B>0.78039217</B>
+        </Color3>
+        <Color3 name="Decay">
+          <R>0.41568628</R>
+          <G>0.4392157</G>
+          <B>0.49019608</B>
+        </Color3>
+        <float name="Density">0.3</float>
+        <float name="Glare">0</float>
+        <float name="Haze">0</float>
+        <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+        <float name="Offset">0.25</float>
+        <bool name="DefinesCapabilities">false</bool>
+        <BinaryString name="SerializedOverrides">
+        </BinaryString>
+        <int64 name="SourceAssetId">-1</int64>
+        <float name="StartDistance">0</float>
+        <BinaryString name="Tags"></BinaryString>
+        <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003d1</UniqueId>
+      </Properties>
+    </Item>
+    <Item class="BloomEffect" referent="67">
+      <Properties>
+        <string name="Name">Bloom</string>
+        <BinaryString name="AttributesSerialize"></BinaryString>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <bool name="Enabled">true</bool>
+        <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+        <float name="Intensity">1</float>
+        <bool name="DefinesCapabilities">false</bool>
+        <BinaryString name="SerializedOverrides">
+        </BinaryString>
+        <float name="Size">24</float>
+        <int64 name="SourceAssetId">-1</int64>
+        <BinaryString name="Tags"></BinaryString>
+        <float name="Threshold">2</float>
+        <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003d2</UniqueId>
+      </Properties>
+    </Item>
+    <Item class="DepthOfFieldEffect" referent="68">
+      <Properties>
+        <string name="Name">DepthOfField</string>
+        <BinaryString name="AttributesSerialize"></BinaryString>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <bool name="Enabled">false</bool>
+        <float name="FarIntensity">0.1</float>
+        <float name="FocusDistance">0.05</float>
+        <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+        <float name="InFocusRadius">30</float>
+        <float name="NearIntensity">0.75</float>
+        <bool name="DefinesCapabilities">false</bool>
+        <BinaryString name="SerializedOverrides">
+        </BinaryString>
+        <int64 name="SourceAssetId">-1</int64>
+        <BinaryString name="Tags"></BinaryString>
+        <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003d3</UniqueId>
+      </Properties>
+    </Item>
+  </Item>
+  <Item class="ProximityPromptService" referent="69">
+    <Properties>
+      <string name="Name">ProximityPromptService</string>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <bool name="Enabled">true</bool>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <int name="MaxIndicatorsVisible">16</int>
+      <int name="MaxPromptsVisible">16</int>
+      <bool name="DefinesCapabilities">false</bool>
+      <BinaryString name="SerializedOverrides">
+      </BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <BinaryString name="Tags"></BinaryString>
+      <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003bf</UniqueId>
+    </Properties>
+  </Item>
+  <Item class="ReplicatedStorage" referent="70">
+    <Properties>
+      <string name="Name">ReplicatedStorage</string>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <bool name="DefinesCapabilities">false</bool>
+      <BinaryString name="SerializedOverrides">
+      </BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <BinaryString name="Tags"></BinaryString>
+      <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e250000039a</UniqueId>
+    </Properties>
+    <Item class="ModuleScript" referent="71">
+      <Properties>
+        <string name="Name">GameAudio</string>
+        <BinaryString name="AttributesSerialize">AgAAABAAAABHYW1lQXVkaW9WZXJzaW9uBgAAAAAAABRADAAAAFNraWxsTGlicmFyeQIUAAAAZ2FtZS1hdWRpby9HYW1lQXVkaW8=</BinaryString>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+        <ContentId name="LinkedSource">
+          <null>
+          </null>
+        </ContentId>
+        <bool name="DefinesCapabilities">false</bool>
+        <string name="ScriptGuid">{e163edef-df37-4c11-85f5-7626b6114ecf}</string>
+        <BinaryString name="SerializedOverrides">
+        </BinaryString>
+        <string name="Source"><![CDATA[-- GameAudio v2: plays a game's sound templates through a mixer on the new Audio API.
+-- Installed as ReplicatedStorage.GameAudio; game code uses
+-- `local GameAudio = require(ReplicatedStorage:WaitForChild("GameAudio", 10))`.
+-- Reinstalling replaces this source, so call the API rather than editing it.
+--
+-- It keeps every promise GameAudio v1 made:
+-- the same five calls, no setup call, no call yields, safe to require on a server
+-- with no client, and `Sound` templates under GameAudio.Sounds keep playing.
+-- What changes is the engine. Each client builds one mixer the first time the module
+-- is required there:
+--
+--   SFX ───────┬─ highpass ─────────────┐
+--   UI ────────┼─ highpass ─────────────┤
+--   Character ─┼─ highpass ─────────────┤
+--              └─> Sidechain (key only) ├─> Master ─> limiter ─> device output
+--   Music ─ highpass ─ compressor <─────┤   (Music 5 dB under the rest)
+--   Environmental ─ highpass ─ compressor   (Environmental 3 dB under the rest)
+--
+-- The settings are Sean Varah's, chosen by ear (2026-10-14, 2026-11-08, 2026-11-09 and 2026-11-21) and
+-- asserted by scripts/test_game_audio_runtime.py, so a change is deliberate.
+--
+-- GameAudio and Sounds are filled in by whatever installs this file. VERSION is
+-- an integer the installers compare: they write this source only over a lower one.
+-- The test fails when this file changes and VERSION does not.
+--
+-- Source: services/creator-agents-service/lib/audio/game_audio.luau. lib/ holds the Luau
+-- libraries Build installs into games, one folder per area; none is a skill or seen by
+-- the model. Each installer embeds a byte-identical copy (scripts/test_game_audio_install.py
+-- checks it), so change it here and copy it into each installer. Owner: Sean Varah.
+
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local RunService = game:GetService("RunService")
+local SoundService = game:GetService("SoundService")
+local TweenService = game:GetService("TweenService")
+
+local VERSION = 5
+
+-- Buses and the duck (D-4, revision 5). SFX, UI and Character key the duck; Music and
+-- Environmental dip. Character carries Roblox's own character sounds (jump, land, run...).
+local BUSES = { "SFX", "UI", "Character", "Music", "Environmental" }
+local KEYS = { SFX = true, UI = true, Character = true }
+local DUCKED = { Music = true, Environmental = true }
+local HIGHPASS_HZ = { SFX = 30, UI = 120, Character = 30, Music = 30, Environmental = 80 }
+local DUCK = { Threshold = -20, Ratio = 3, Attack = 0.010, Release = 0.150, MakeupGain = 0 }
+local LIMITER = { MaxLevel = -1, Release = 0.100 }
+-- Music sits 5 dB under the other buses (0.5623 is -5 dB) and Environmental 3 dB (0.7079 is
+-- -3 dB), so ambience stays about 2 dB over the music rather than 5; every other bus is 0 dB.
+local BUS_GAIN = { Music = 0.5623, Environmental = 0.7079 }
+
+local DEFAULT_COOLDOWN = 0.05
+-- 1 s for state changes and sudden breaks; game code passes {fade = 4} to mix a playlist.
+local DEFAULT_FADE = 1
+local LATE_TEMPLATE_WAIT = 5
+local MAX_ONE_SHOT_SECONDS = 30
+
+local RIG_NAME = "GameAudioMixer"
+-- Sounds the server starts live here so every client can find and route them.
+local LIVE_NAME = "GameAudioLive"
+local GROUP_PREFIX = "GameAudio:"
+-- Attributes on the live folder that carry the server's setEnabled state to clients.
+local ENABLED_PREFIX = "Enabled_"
+-- Roblox's character sounds (SoundService.CharacterSoundsUseNewApi, which the install
+-- turns on) play through this emitter in each character. No listener hears LOCAL_GROUP.
+local CHARACTER_EMITTER = "RbxCharacterSoundsEmitter"
+local LOCAL_GROUP = GROUP_PREFIX .. "Local"
+
+local GameAudio = { VERSION = VERSION }
+
+local isClient = RunService:IsClient()
+local enabled = { SFX = true, UI = true, Character = true, Music = true, Environmental = true }
+local lastPlayed = {}
+local active = {}
+local warned = {}
+local bed = nil
+-- Bumped by every music() and stop() call, so a bed whose template arrives late starts
+-- only for the newest request, with that request's options.
+local musicRequest = 0
+local rig = nil
+
+local function warnOnce(key, message)
+	if warned[key] then
+		return
+	end
+	warned[key] = true
+	warn("[GameAudio] " .. message)
+end
+
+-- Every node this module creates is runtime-only. A mixer saved with the place
+-- would come back on every client, next to the one it builds.
+local function make(className, name, parent, props)
+	local instance = Instance.new(className)
+	instance.Name = name
+	instance.Archivable = false
+	for key, value in props or {} do
+		instance[key] = value
+	end
+	instance.Parent = parent
+	return instance
+end
+
+local function child(parent, className, name, props)
+	local existing = parent:FindFirstChild(name)
+	if existing and existing:IsA(className) then
+		for key, value in props or {} do
+			existing[key] = value
+		end
+		return existing
+	end
+	return make(className, name, parent, props)
+end
+
+local function wire(source, target, targetName, parent)
+	local name = "To" .. target.Name .. (targetName or "")
+	local host = parent or source
+	local existing = host:FindFirstChild(name)
+	if existing and existing:IsA("Wire") and existing.SourceInstance == source and existing.TargetInstance == target then
+		return existing
+	end
+	local props = { SourceInstance = source, TargetInstance = target }
+	if targetName then
+		props.TargetName = targetName
+	end
+	return make("Wire", name, host, props)
+end
+
+-- Finds or builds this client's mixer and resets every setting, so a re-require
+-- after an update can't leave a stale value, such as a bypassed compressor.
+local function buildRig()
+	local folder = child(SoundService, "Folder", RIG_NAME)
+	local master = child(folder, "AudioFader", "Master", { Volume = 1, Bypass = false })
+	local limiter = child(folder, "AudioLimiter", "MasterLimiter", {
+		MaxLevel = LIMITER.MaxLevel,
+		Release = LIMITER.Release,
+		Bypass = false,
+	})
+	local output = child(folder, "AudioDeviceOutput", "Output")
+	wire(master, limiter)
+	wire(limiter, output)
+	local key = child(folder, "AudioFader", "Sidechain", { Volume = 1, Bypass = false })
+
+	local faders = {}
+	local compressors = {}
+	for _, bus in BUSES do
+		local fader = child(folder, "AudioFader", bus, { Volume = if enabled[bus] then BUS_GAIN[bus] or 1 else 0, Bypass = false })
+		local highpass = child(folder, "AudioFilter", bus .. "Highpass", {
+			FilterType = Enum.AudioFilterType.Highpass12dB,
+			Frequency = HIGHPASS_HZ[bus],
+			Q = 0.707,
+			Bypass = false,
+		})
+		wire(fader, highpass)
+		local tail = highpass
+		if DUCKED[bus] then
+			local props = table.clone(DUCK)
+			props.Bypass = false
+			local compressor = child(folder, "AudioCompressor", bus .. "Duck", props)
+			wire(highpass, compressor)
+			wire(key, compressor, "Sidechain")
+			compressors[bus] = compressor
+			tail = compressor
+		end
+		if KEYS[bus] then
+			wire(highpass, key)
+		end
+		wire(tail, master)
+		faders[bus] = fader
+	end
+	return { folder = folder, faders = faders, compressors = compressors, listeners = {} }
+end
+
+-- Spatial sounds reach a bus through a listener on the camera that hears only
+-- this module's emitters for that bus. Other audio (FourD vehicles, the default
+-- listener) uses other interaction groups, so it is never routed twice.
+local function listenerFor(bus)
+	local listener = rig.listeners[bus]
+	local camera = workspace.CurrentCamera
+	if listener and listener.Parent then
+		if camera and listener.Parent ~= camera then
+			listener.Parent = camera
+		end
+		return listener
+	end
+	listener = make("AudioListener", RIG_NAME .. bus, camera or rig.folder, {
+		AudioInteractionGroup = GROUP_PREFIX .. bus,
+	})
+	wire(listener, rig.faders[bus], nil, rig.folder)
+	rig.listeners[bus] = listener
+	return listener
+end
+
+local function templateFolder()
+	-- Found by path, not through `script`: Rebar's playtest harness runs modules
+	-- with a stand-in `script` that answers every index with another stand-in.
+	local module = ReplicatedStorage:FindFirstChild("GameAudio")
+	return module and module:FindFirstChild("Sounds")
+end
+
+local function isTemplate(instance)
+	return typeof(instance) == "Instance" and (instance:IsA("Sound") or instance:IsA("AudioPlayer"))
+end
+
+local function template(name)
+	if isTemplate(name) then
+		return name
+	end
+	if type(name) ~= "string" then
+		return nil
+	end
+	local folder = templateFolder()
+	local found = folder and folder:FindFirstChild(name)
+	return if isTemplate(found) then found else nil
+end
+
+local function kindOf(source)
+	return if source:GetAttribute("Kind") == "music" then "music" else "sfx"
+end
+
+local function busFor(source, kind, opts)
+	local named = opts.bus or source:GetAttribute("Bus")
+	if type(named) == "string" and enabled[named] ~= nil then
+		return named
+	end
+	return if kind == "music" then "Music" else "SFX"
+end
+
+-- A legacy Sound has no audio pins, so it can't be wired into the mixer. A
+-- Sound template plays as an AudioPlayer of the same clip, at the same level.
+local function newPlayer(source, parent)
+	local player
+	if source:IsA("AudioPlayer") then
+		player = source:Clone()
+		player.Archivable = false
+	else
+		player = make("AudioPlayer", source.Name, nil, {
+			Asset = source.SoundId,
+			Volume = source.Volume,
+			PlaybackSpeed = source.PlaybackSpeed,
+			Looping = source.Looped,
+		})
+	end
+	-- StartMs skips the clip's leading silence, measured with its level (curated cards).
+	local startMs = source:GetAttribute("StartMs")
+	if type(startMs) == "number" and startMs > 0 then
+		player.TimePosition = startMs / 1000
+		-- A looping clip wraps to its loop start, so start the loop past the silence too.
+		-- LoopRegion is a range, so it needs an end too. The clip's length isn't known yet (it loads after this), so use 3600 s, longer than any Roblox audio clip; the loop then ends where the clip does.
+		player.LoopRegion = NumberRange.new(startMs / 1000, 3600)
+	end
+	player.Parent = parent
+	return player
+end
+
+local function anchorFor(at)
+	local kind = typeof(at)
+	if kind == "Instance" then
+		if at:IsA("BasePart") or at:IsA("Attachment") then
+			return at, nil
+		end
+		if at:IsA("Model") then
+			local part = at.PrimaryPart or at:FindFirstChildWhichIsA("BasePart", true)
+			if part then
+				return part, nil
+			end
+		end
+		return nil, nil
+	end
+	local position = if kind == "Vector3" then at elseif kind == "CFrame" then at.Position else nil
+	local terrain = workspace:FindFirstChildOfClass("Terrain")
+	if not position or not terrain then
+		return nil, nil
+	end
+	local anchor = make("Attachment", "GameAudioAt", terrain)
+	anchor.WorldPosition = position
+	return anchor, anchor
+end
+
+local function liveFolder()
+	return child(workspace, "Folder", LIVE_NAME)
+end
+
+-- Connects a player to its bus. On a client, straight into the bus or through an
+-- emitter this client's listener hears. On the server there is no mixer and no
+-- output: every client routes the sound into its own buses, so it is mixed and
+-- ducked like a client sound and heard once. Every client has a mixer
+-- because the install seeds a LocalScript that requires this module.
+local function route(player, bus, anchor)
+	local emitter = nil
+	if anchor then
+		-- The old Sound API's fall-off (Inverse, full volume to 10 studs). Left unset, the
+		-- engine's default curve fades from about 4 studs: 7.5 to 10 dB quieter past 10.
+		emitter = make("AudioEmitter", "GameAudioEmitter", anchor, {
+			AudioInteractionGroup = GROUP_PREFIX .. bus,
+			DistanceAttenuationMode = Enum.DistanceAttenuationMode.Inverse,
+			DistanceAttenuationBounds = NumberRange.new(10, 10000),
+		})
+		wire(player, emitter)
+		if isClient then
+			listenerFor(bus)
+		end
+	elseif isClient then
+		wire(player, rig.faders[bus])
+	end
+	return emitter
+end
+
+-- A client routes a sound the server started. Its children can replicate after
+-- it, in any order, so each one is handled as it arrives. Deciding once, when the
+-- player appears, misses a late Wire and plays a spatial sound twice.
+local function adopt(player)
+	if not player:IsA("AudioPlayer") then
+		return
+	end
+	local function take(node)
+		if not node:IsA("Wire") then
+			return
+		end
+		-- The emitter sits under a part elsewhere in Workspace and can replicate after
+		-- the Wire (StreamingEnabled), so the Wire's target can arrive later.
+		local function check()
+			local bus = player:GetAttribute("Bus")
+			if bus and rig.faders[bus] and node.TargetInstance and node.TargetInstance:IsA("AudioEmitter") then
+				listenerFor(bus)
+			end
+		end
+		check()
+		if not node.TargetInstance then
+			node:GetPropertyChangedSignal("TargetInstance"):Connect(check)
+		end
+	end
+	local function claim()
+		local bus = player:GetAttribute("Bus")
+		if not bus or not rig.faders[bus] then
+			return
+		end
+		for _, node in player:GetChildren() do
+			take(node)
+		end
+		if player:GetAttribute("Spatial") ~= true then
+			-- A client-made Wire under a replicated player stays on this client.
+			wire(player, rig.faders[bus])
+		end
+	end
+	player.ChildAdded:Connect(take)
+	player:GetAttributeChangedSignal("Bus"):Connect(claim)
+	claim()
+end
+
+-- Sets a bus on or off on this client: Music fades over 0.2 s, the rest switch at once.
+local function applyEnabled(bus, on)
+	enabled[bus] = on
+	if rig then
+		TweenService:Create(rig.faders[bus], TweenInfo.new(if bus == "Music" then 0.2 else 0), {
+			Volume = if on then BUS_GAIN[bus] or 1 else 0,
+		}):Play()
+	end
+end
+
+local function watchLive()
+	local function watch(folder)
+		for _, player in folder:GetChildren() do
+			adopt(player)
+		end
+		folder.ChildAdded:Connect(adopt)
+		-- setEnabled on the server reaches every client through these attributes,
+		-- as v1's replicated SoundGroups did.
+		for _, bus in BUSES do
+			local function follow()
+				local on = folder:GetAttribute(ENABLED_PREFIX .. bus)
+				if type(on) == "boolean" then
+					applyEnabled(bus, on)
+				end
+			end
+			follow()
+			folder:GetAttributeChangedSignal(ENABLED_PREFIX .. bus):Connect(follow)
+		end
+	end
+	local folder = workspace:FindFirstChild(LIVE_NAME)
+	if folder then
+		watch(folder)
+		return
+	end
+	local connection
+	connection = workspace.ChildAdded:Connect(function(added)
+		if added.Name == LIVE_NAME and added:IsA("Folder") then
+			connection:Disconnect()
+			watch(added)
+		end
+	end)
+end
+
+-- Another character's sounds reach Character through the camera listener, from where it
+-- stands. The local character's emitter goes to a group nothing hears and each of its
+-- players is wired straight into Character, so it is heard once and at full level (from the
+-- camera it would sit under the duck's threshold). Other clients hear it as another
+-- character. Each Wire lives under its player, so a respawn takes it away.
+local function takeCharacterNode(node, own)
+	if node:IsA("AudioEmitter") and node.Name == CHARACTER_EMITTER then
+		node.AudioInteractionGroup = if own then LOCAL_GROUP else GROUP_PREFIX .. "Character"
+		if not own then
+			listenerFor("Character")
+		end
+	elseif own and node:IsA("Wire") then
+		local function flat()
+			local source, target = node.SourceInstance, node.TargetInstance
+			if source and source:IsA("AudioPlayer") and target and target:IsA("AudioEmitter")
+				and target.Name == CHARACTER_EMITTER then
+				wire(source, rig.faders.Character)
+			end
+		end
+		flat()
+		node:GetPropertyChangedSignal("TargetInstance"):Connect(flat)
+	end
+end
+
+local function watchCharacter(character, own)
+	for _, node in character:GetDescendants() do
+		takeCharacterNode(node, own)
+	end
+	character.DescendantAdded:Connect(function(node)
+		takeCharacterNode(node, own)
+	end)
+end
+
+local function watchPlayer(player)
+	local own = player == Players.LocalPlayer
+	if player.Character then
+		watchCharacter(player.Character, own)
+	end
+	player.CharacterAdded:Connect(function(character)
+		watchCharacter(character, own)
+	end)
+end
+
+local function ensureRig()
+	if rig or not isClient then
+		return
+	end
+	rig = buildRig()
+	watchLive()
+	-- Listeners live on the camera; a game that replaces it moves them along, and a
+	-- listener lost with a destroyed camera is rebuilt on the new one.
+	workspace:GetPropertyChangedSignal("CurrentCamera"):Connect(function()
+		local buses = {}
+		for bus in rig.listeners do
+			table.insert(buses, bus)
+		end
+		for _, bus in buses do
+			local listener = rig.listeners[bus]
+			if listener.Parent then
+				if workspace.CurrentCamera then
+					listener.Parent = workspace.CurrentCamera
+				end
+			else
+				rig.listeners[bus] = nil
+				listenerFor(bus)
+			end
+		end
+	end)
+	for _, player in Players:GetPlayers() do
+		watchPlayer(player)
+	end
+	Players.PlayerAdded:Connect(watchPlayer)
+end
+
+local function parentFor()
+	return if isClient then rig.folder else liveFolder()
+end
+
+-- play(name, {at?, volume?, pitch?, cooldown?, bus?}) -> AudioPlayer?
+function GameAudio.play(name, opts, extra)
+	if name == GameAudio then
+		name, opts = opts, extra
+	end
+	opts = if type(opts) == "table" then opts else {}
+	ensureRig()
+	local source = template(name)
+	if not source then
+		warnOnce("missing:" .. tostring(name), `no sound named "{tostring(name)}"; add it with the game-audio install script`)
+		return nil
+	end
+	local kind = kindOf(source)
+	local bus = busFor(source, kind, opts)
+	if not enabled[bus] then
+		return nil
+	end
+	local key = if type(name) == "string" then name else source
+	local now = os.clock()
+	local cooldown = if type(opts.cooldown) == "number" then opts.cooldown else DEFAULT_COOLDOWN
+	local last = lastPlayed[key]
+	if last and now - last < cooldown then
+		return nil
+	end
+	lastPlayed[key] = now
+
+	local player = newPlayer(source, nil)
+	if type(opts.volume) == "number" then
+		-- AudioPlayer and Sound both take 0-10 and cap anything else without an error.
+		player.Volume = math.clamp(opts.volume, 0, 10)
+	end
+	if type(opts.pitch) == "number" and opts.pitch > 0 then
+		player.PlaybackSpeed = opts.pitch
+	end
+	local anchor, ownedAnchor = nil, nil
+	if opts.at ~= nil then
+		anchor, ownedAnchor = anchorFor(opts.at)
+	end
+	-- Set before parenting, so they replicate with the player.
+	player:SetAttribute("Bus", bus)
+	player:SetAttribute("Spatial", anchor ~= nil)
+	player.Parent = parentFor()
+	local emitter = route(player, bus, anchor)
+
+	local finished = false
+	local function forget()
+		if finished then
+			return
+		end
+		finished = true
+		active[player] = nil
+		if emitter then
+			emitter:Destroy()
+		end
+		if ownedAnchor then
+			ownedAnchor:Destroy()
+		end
+	end
+	local function cleanup()
+		if not finished then
+			forget()
+			player:Destroy()
+		end
+	end
+	player.Destroying:Once(forget)
+	-- A spatial sound goes with the part it plays at, as v1's Sound under its anchor did.
+	if emitter then
+		emitter.Destroying:Once(cleanup)
+	end
+	-- A looped player lives until game code destroys it. Stopping it is a pause,
+	-- and Play resumes it on the same route.
+	if not player.Looping then
+		player.Ended:Once(cleanup)
+		local length = player.TimeLength
+		local lifetime = if length > 0 then length / player.PlaybackSpeed + 1 else MAX_ONE_SHOT_SECONDS
+		task.delay(lifetime, cleanup)
+	end
+
+	active[player] = true
+	-- Starts by itself once the clip loads, without yielding.
+	player:Play()
+	return player
+end
+
+local function fadeOutBed(fade)
+	local old = bed
+	bed = nil
+	if not old then
+		return
+	end
+	local player = old.player
+	if fade <= 0 or not player.Parent then
+		player:Destroy()
+		return
+	end
+	local tween = TweenService:Create(player, TweenInfo.new(fade), { Volume = 0 })
+	tween.Completed:Once(function()
+		player:Destroy()
+	end)
+	tween:Play()
+end
+
+local function startBed(name, source, fade, loop)
+	local player = newPlayer(source, nil)
+	-- A bed loops even when its template doesn't, so a clip inserted unlooped still loops.
+	-- A playlist plays each track with {loop = false} and starts the next on Ended.
+	player.Looping = loop
+	local bus = busFor(source, "music", {})
+	player:SetAttribute("Bus", bus)
+	player:SetAttribute("Spatial", false)
+	local target = player.Volume
+	player.Volume = if fade > 0 then 0 else target
+	player.Parent = parentFor()
+	route(player, bus, nil)
+	player:Play()
+	if fade > 0 then
+		TweenService:Create(player, TweenInfo.new(fade), { Volume = target }):Play()
+	end
+	bed = { name = name, player = player }
+	return player
+end
+
+-- music(name?, {fade?, loop?}) -> AudioPlayer?; one bed at a time, crossfaded, looping
+-- unless loop is false. music(nil) fades it out.
+function GameAudio.music(name, opts, extra)
+	if name == GameAudio then
+		name, opts = opts, extra
+	end
+	opts = if type(opts) == "table" then opts else {}
+	ensureRig()
+	local fade = if type(opts.fade) == "number" and opts.fade >= 0 then opts.fade else DEFAULT_FADE
+	local loop = opts.loop ~= false
+	if bed and bed.name == name and bed.player.Parent and (bed.player.Looping or bed.player.IsPlaying) then
+		-- Same bed: keep it playing, but take this call's loop setting.
+		bed.player.Looping = loop
+		return bed.player
+	end
+	musicRequest += 1
+	local request = musicRequest
+	fadeOutBed(fade)
+	if name == nil then
+		return nil
+	end
+	local source = template(name)
+	if source then
+		return startBed(name, source, fade, loop)
+	end
+	-- A client can start before the templates replicate; pick the bed up when
+	-- it arrives, in the background and for a bounded time.
+	task.spawn(function()
+		local deadline = os.clock() + LATE_TEMPLATE_WAIT
+		while os.clock() < deadline and musicRequest == request and bed == nil do
+			task.wait(0.25)
+			local late = template(name)
+			if late and musicRequest == request and bed == nil then
+				startBed(name, late, fade, loop)
+				return
+			end
+		end
+		if musicRequest == request and bed == nil then
+			warnOnce("missing:" .. tostring(name), `no sound named "{tostring(name)}"; add it with the game-audio install script`)
+		end
+	end)
+	return nil
+end
+
+-- stop({fade?}): the bed and every playing sound from play().
+function GameAudio.stop(opts, extra)
+	if opts == GameAudio then
+		opts = extra
+	end
+	opts = if type(opts) == "table" then opts else {}
+	musicRequest += 1
+	fadeOutBed(if type(opts.fade) == "number" then opts.fade else 0)
+	local playing = {}
+	for player in active do
+		table.insert(playing, player)
+	end
+	for _, player in playing do
+		player:Destroy()
+	end
+end
+
+-- setEnabled("music" | "sfx" | bus name, on). "sfx" covers every bus but Music, as
+-- v1's SFX group covered every sound that wasn't music; that now includes Roblox's
+-- character sounds.
+function GameAudio.setEnabled(kind, on, extra)
+	if kind == GameAudio then
+		kind, on = on, extra
+	end
+	local buses = if kind == "music"
+		then { "Music" }
+		elseif kind == "sfx" then { "SFX", "UI", "Character", "Environmental" }
+		elseif type(kind) == "string" and enabled[kind] ~= nil then { kind }
+		else nil
+	if not buses then
+		warnOnce("kind:" .. tostring(kind), `setEnabled expects "music", "sfx" or a bus name, got {tostring(kind)}`)
+		return
+	end
+	ensureRig()
+	for _, bus in buses do
+		applyEnabled(bus, on ~= false)
+		if not isClient then
+			liveFolder():SetAttribute(ENABLED_PREFIX .. bus, on ~= false)
+		end
+	end
+end
+
+-- The client's mixer is built here, on first require, so game code that only plays
+-- from the server still has a client to route its sounds.
+if isClient and RunService:IsRunning() and Players.LocalPlayer then
+	ensureRig()
+end
+
+return GameAudio
+]]></string>
+        <int64 name="SourceAssetId">-1</int64>
+        <BinaryString name="Tags"></BinaryString>
+        <UniqueId name="UniqueId">022f35136637bd4b0b2e49e100000f02</UniqueId>
+      </Properties>
+      <Item class="Folder" referent="72">
+        <Properties>
+          <string name="Name">Sounds</string>
+          <BinaryString name="AttributesSerialize">AQAAAAwAAABTa2lsbExpYnJhcnkCFAAAAGdhbWUtYXVkaW8vR2FtZUF1ZGlv</BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <Content name="ExplorerIconContent">
+            <null>
+            </null>
+          </Content>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <Color3 name="IconTint">
+            <R>0</R>
+            <G>0</G>
+            <B>0</B>
+          </Color3>
+          <bool name="DefinesCapabilities">false</bool>
+          <BinaryString name="SerializedOverrides">
+          </BinaryString>
+          <int64 name="SourceAssetId">-1</int64>
+          <BinaryString name="Tags"></BinaryString>
+          <UniqueId name="UniqueId">022f35136637bd4b0b2e49e100000f03</UniqueId>
+        </Properties>
+      </Item>
+    </Item>
+  </Item>
+  <Item class="ServerScriptService" referent="73">
+    <Properties>
+      <string name="Name">ServerScriptService</string>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <bool name="LoadStringEnabled">false</bool>
+      <bool name="DefinesCapabilities">false</bool>
+      <BinaryString name="SerializedOverrides">
+      </BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <BinaryString name="Tags"></BinaryString>
+      <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e250000039b</UniqueId>
+    </Properties>
+  </Item>
+  <Item class="ServerStorage" referent="74">
+    <Properties>
+      <string name="Name">ServerStorage</string>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <bool name="DefinesCapabilities">false</bool>
+      <BinaryString name="SerializedOverrides">
+      </BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <BinaryString name="Tags"></BinaryString>
+      <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e250000039c</UniqueId>
+    </Properties>
+    <Item class="Folder" referent="75">
+      <Properties>
+        <string name="Name">.build</string>
+        <BinaryString name="AttributesSerialize"></BinaryString>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <Content name="ExplorerIconContent">
+          <null>
+          </null>
+        </Content>
+        <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+        <Color3 name="IconTint">
+          <R>0</R>
+          <G>0</G>
+          <B>0</B>
+        </Color3>
+        <bool name="DefinesCapabilities">false</bool>
+        <BinaryString name="SerializedOverrides">
+        </BinaryString>
+        <int64 name="SourceAssetId">-1</int64>
+        <BinaryString name="Tags"></BinaryString>
+        <UniqueId name="UniqueId">022f35136637bd4b0b2e49e100000eff</UniqueId>
+      </Properties>
+      <Item class="Script" referent="76">
+        <Properties>
+          <string name="Name">notes</string>
+          <BinaryString name="AttributesSerialize"></BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="Disabled">false</bool>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <ContentId name="LinkedSource">
+            <null>
+            </null>
+          </ContentId>
+          <token name="RunContext">0</token>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="ScriptGuid">{a1b96d7b-8fca-45b0-bbf0-b804ef31720d}</string>
+          <BinaryString name="SerializedOverrides">
+          </BinaryString>
+          <string name="Source">A simple Roblox baseplate place with a red grid pattern and a hidden, functional spawn point.
+
+## Backlog</string>
+          <int64 name="SourceAssetId">-1</int64>
+          <BinaryString name="Tags"></BinaryString>
+          <UniqueId name="UniqueId">022f35136637bd4b0b2e49e100000f00</UniqueId>
+        </Properties>
+      </Item>
+      <Item class="Script" referent="77">
+        <Properties>
+          <string name="Name">task</string>
+          <BinaryString name="AttributesSerialize"></BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="Disabled">false</bool>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <ContentId name="LinkedSource">
+            <null>
+            </null>
+          </ContentId>
+          <token name="RunContext">0</token>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="ScriptGuid">{d4bd3713-2e63-46b6-8afb-2da1e3eeb4ab}</string>
+          <BinaryString name="SerializedOverrides">
+          </BinaryString>
+          <string name="Source">Dimension: 3D. A plain Roblox baseplate template with a red grid pattern; players have an empty place to stand and start from.
+
+The user asks: “remove the spawn point just make it invisible and recolor the baeplate grid”. They chose to keep the spawn point functional but invisible, and chose red for the grid. Keep the plain baseplate and the rest of its simplicity unchanged.
+
+**Scene:** Change only the baseplate grid color to red and hide the visible spawn point while keeping players able to spawn there. Acceptance: start the game and see a red grid baseplate with no visible spawn pad, while still spawning normally.</string>
+          <int64 name="SourceAssetId">-1</int64>
+          <BinaryString name="Tags"></BinaryString>
+          <UniqueId name="UniqueId">022f35136637bd4b0b2e49e100000f01</UniqueId>
+        </Properties>
+      </Item>
+    </Item>
+  </Item>
+  <Item class="ServiceVisibilityService" referent="78">
+    <Properties>
+      <string name="Name">ServiceVisibilityService</string>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <BinaryString name="HiddenServices"><![CDATA[AAAAAA==]]></BinaryString>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <bool name="DefinesCapabilities">false</bool>
+      <BinaryString name="SerializedOverrides">
+      </BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <BinaryString name="Tags"></BinaryString>
+      <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003ac</UniqueId>
+      <BinaryString name="VisibleServices"><![CDATA[AQAAAAIQAAAAVm9pY2VDaGF0U2VydmljZQ==]]></BinaryString>
+    </Properties>
+  </Item>
+  <Item class="Teams" referent="79">
+    <Properties>
+      <string name="Name">Teams</string>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <bool name="DefinesCapabilities">false</bool>
+      <BinaryString name="SerializedOverrides">
+      </BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <BinaryString name="Tags"></BinaryString>
+      <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003c0</UniqueId>
+    </Properties>
+  </Item>
+  <Item class="TestService" referent="80">
+    <Properties>
+      <string name="Name">TestService</string>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <bool name="AutoRuns">true</bool>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <string name="Description"></string>
+      <bool name="ExecuteWithStudioRun">false</bool>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <bool name="IsPhysicsEnvironmentalThrottled">true</bool>
+      <bool name="IsSleepAllowed">true</bool>
+      <int name="NumberOfPlayers">0</int>
+      <bool name="DefinesCapabilities">false</bool>
+      <BinaryString name="SerializedOverrides">
+      </BinaryString>
+      <double name="SimulateSecondsLag">0</double>
+      <int64 name="SourceAssetId">-1</int64>
+      <BinaryString name="Tags"></BinaryString>
+      <bool name="ThrottlePhysicsToRealtime">true</bool>
+      <double name="Timeout">10</double>
+      <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003c1</UniqueId>
+    </Properties>
+  </Item>
+  <Item class="UGCAvatarService" referent="81">
+    <Properties>
+      <string name="Name">UGCAvatarService</string>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <bool name="DefinesCapabilities">false</bool>
+      <BinaryString name="SerializedOverrides">
+      </BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <BinaryString name="Tags"></BinaryString>
+      <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003c2</UniqueId>
+    </Properties>
+  </Item>
+  <Item class="VideoService" referent="82">
+    <Properties>
+      <string name="Name">VideoService</string>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <bool name="DefinesCapabilities">false</bool>
+      <BinaryString name="SerializedOverrides">
+      </BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <BinaryString name="Tags"></BinaryString>
+      <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003e7</UniqueId>
+    </Properties>
+  </Item>
+  <Item class="VoiceChatService" referent="83">
+    <Properties>
+      <string name="Name">VoiceChatService</string>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <token name="DefaultDistanceAttenuation">0</token>
+      <bool name="EnableDefaultVoice">true</bool>
+      <token name="EnableVoiceVolumeControls">0</token>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <bool name="DefinesCapabilities">false</bool>
+      <BinaryString name="SerializedOverrides">
+      </BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <BinaryString name="Tags"></BinaryString>
+      <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003c4</UniqueId>
+      <token name="UseAudioApi">2</token>
+    </Properties>
+  </Item>
+  <Item class="BranchService" referent="84">
+    <Properties>
+      <string name="Name">Instance</string>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <BinaryString name="MergeSessionBlob">
+      </BinaryString>
+      <bool name="DefinesCapabilities">false</bool>
+      <BinaryString name="SerializedOverrides">
+      </BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <BinaryString name="Tags"></BinaryString>
+      <UniqueId name="UniqueId">1df422e167c9ece40b3b7e7500000edd</UniqueId>
+    </Properties>
+  </Item>
+  <Item class="PermissionsService" referent="85">
+    <Properties>
+      <string name="Name">PermissionsService</string>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <bool name="DefinesCapabilities">false</bool>
+      <BinaryString name="SerializedOverrides">
+      </BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <BinaryString name="Tags"></BinaryString>
+      <UniqueId name="UniqueId">1df422e167c9ece40b3b7e7500000eee</UniqueId>
+    </Properties>
+  </Item>
+  <SharedStrings>
+    <SharedString md5="koD8ZJ3rS5Wu9spwt5QYWQ==">AQAAABUAAAACAAAAb34+AAUAAAAAAAADAAAAWFlWIAMAAAAAAAAEAAAAmJiYMAMAAAAAAAAFAAAAimFJUAMAAAAAAAAGAAAAz8unEAUAAAAAAAAHAAAArJRsEAIAAAAAAAAIAAAAY2RmgAMAAAAAAAAJAAAA3eTlEAYAAAAAAAAKAAAA6/3/MAUAAAAAAAALAAAAlHxfkAMAAAAAAAAMAAAAeXBiQAUAAAAAAAANAAAAS0pKFAMAAAAAAAAOAAAAjIJoUAUAAAAAAAAPAAAA/xhDJAMAAAAAAAAQAAAAUFRUYAUAAAAAAAARAAAAhoZ2cAMAAAAAAAASAAAAzNLfAAYAAAAAAAATAAAAaoZABAUAAAAAAAAUAAAA///+cAUAAAAAAAAVAAAA//PANAMAAAAAAAAWAAAAj5CHRAMAAAAAAAA=</SharedString>
+    <SharedString md5="rxNJufX5oaagQE3qNtzJSQ=="></SharedString>
+  </SharedStrings>
+</roblox>
