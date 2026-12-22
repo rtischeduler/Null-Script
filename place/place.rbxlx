@@ -1373,32 +1373,8 @@
         <BinaryString name="Tags"></BinaryString>
         <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003cc</UniqueId>
       </Properties>
-      <Item class="LocalScript" referent="30">
-        <Properties>
-          <string name="Name">GameAudioClient</string>
-          <BinaryString name="AttributesSerialize">AQAAAAwAAABTa2lsbExpYnJhcnkCFAAAAGdhbWUtYXVkaW8vR2FtZUF1ZGlv</BinaryString>
-          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
-          <bool name="Disabled">false</bool>
-          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
-          <ContentId name="LinkedSource">
-            <null>
-            </null>
-          </ContentId>
-          <token name="RunContext">0</token>
-          <bool name="DefinesCapabilities">false</bool>
-          <string name="ScriptGuid">{e3d77e58-0ef9-44b1-b5e7-992b10267480}</string>
-          <BinaryString name="SerializedOverrides">
-          </BinaryString>
-          <string name="Source"><![CDATA[-- Installed by Build: builds this player's audio mixer.
-require(game:GetService("ReplicatedStorage"):WaitForChild("GameAudio", 10))
-]]></string>
-          <int64 name="SourceAssetId">-1</int64>
-          <BinaryString name="Tags"></BinaryString>
-          <UniqueId name="UniqueId">022f35136637bd4b0b2e49e100000f04</UniqueId>
-        </Properties>
-      </Item>
     </Item>
-    <Item class="StarterCharacterScripts" referent="31">
+    <Item class="StarterCharacterScripts" referent="30">
       <Properties>
         <string name="Name">StarterCharacterScripts</string>
         <BinaryString name="AttributesSerialize"></BinaryString>
@@ -1413,7 +1389,7 @@ require(game:GetService("ReplicatedStorage"):WaitForChild("GameAudio", 10))
       </Properties>
     </Item>
   </Item>
-  <Item class="StarterPack" referent="32">
+  <Item class="StarterPack" referent="31">
     <Properties>
       <string name="Name">StarterPack</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -1427,7 +1403,7 @@ require(game:GetService("ReplicatedStorage"):WaitForChild("GameAudio", 10))
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e250000036d</UniqueId>
     </Properties>
   </Item>
-  <Item class="StarterGui" referent="33">
+  <Item class="StarterGui" referent="32">
     <Properties>
       <string name="Name">StarterGui</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -1450,7 +1426,7 @@ require(game:GetService("ReplicatedStorage"):WaitForChild("GameAudio", 10))
       <token name="VirtualCursorMode">0</token>
     </Properties>
   </Item>
-  <Item class="LocalizationService" referent="34">
+  <Item class="LocalizationService" referent="33">
     <Properties>
       <string name="Name">LocalizationService</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -1464,7 +1440,7 @@ require(game:GetService("ReplicatedStorage"):WaitForChild("GameAudio", 10))
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e2500000370</UniqueId>
     </Properties>
   </Item>
-  <Item class="TeleportService" referent="35">
+  <Item class="TeleportService" referent="34">
     <Properties>
       <string name="Name">Teleport Service</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -1478,7 +1454,7 @@ require(game:GetService("ReplicatedStorage"):WaitForChild("GameAudio", 10))
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e2500000374</UniqueId>
     </Properties>
   </Item>
-  <Item class="CollectionService" referent="36">
+  <Item class="CollectionService" referent="35">
     <Properties>
       <string name="Name">CollectionService</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -1492,7 +1468,7 @@ require(game:GetService("ReplicatedStorage"):WaitForChild("GameAudio", 10))
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e2500000346</UniqueId>
     </Properties>
   </Item>
-  <Item class="PhysicsService" referent="37">
+  <Item class="PhysicsService" referent="36">
     <Properties>
       <string name="Name">PhysicsService</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -1506,7 +1482,7 @@ require(game:GetService("ReplicatedStorage"):WaitForChild("GameAudio", 10))
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e2500000376</UniqueId>
     </Properties>
   </Item>
-  <Item class="InsertService" referent="38">
+  <Item class="InsertService" referent="37">
     <Properties>
       <string name="Name">InsertService</string>
       <bool name="AllowInsertFreeModels">false</bool>
@@ -1520,7 +1496,7 @@ require(game:GetService("ReplicatedStorage"):WaitForChild("GameAudio", 10))
       <BinaryString name="Tags"></BinaryString>
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e2500000379</UniqueId>
     </Properties>
-    <Item class="StringValue" referent="39">
+    <Item class="StringValue" referent="38">
       <Properties>
         <string name="Name">InsertionHash</string>
         <BinaryString name="AttributesSerialize"></BinaryString>
@@ -1536,7 +1512,7 @@ require(game:GetService("ReplicatedStorage"):WaitForChild("GameAudio", 10))
       </Properties>
     </Item>
   </Item>
-  <Item class="GamePassService" referent="40">
+  <Item class="GamePassService" referent="39">
     <Properties>
       <string name="Name">GamePassService</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -1550,7 +1526,7 @@ require(game:GetService("ReplicatedStorage"):WaitForChild("GameAudio", 10))
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e250000037a</UniqueId>
     </Properties>
   </Item>
-  <Item class="Debris" referent="41">
+  <Item class="Debris" referent="40">
     <Properties>
       <string name="Name">Debris</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -1565,7 +1541,7 @@ require(game:GetService("ReplicatedStorage"):WaitForChild("GameAudio", 10))
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e250000037b</UniqueId>
     </Properties>
   </Item>
-  <Item class="CookiesService" referent="42">
+  <Item class="CookiesService" referent="41">
     <Properties>
       <string name="Name">CookiesService</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -1579,7 +1555,7 @@ require(game:GetService("ReplicatedStorage"):WaitForChild("GameAudio", 10))
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e250000037c</UniqueId>
     </Properties>
   </Item>
-  <Item class="Selection" referent="43">
+  <Item class="Selection" referent="42">
     <Properties>
       <string name="Name">Selection</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -1593,7 +1569,7 @@ require(game:GetService("ReplicatedStorage"):WaitForChild("GameAudio", 10))
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e250000037d</UniqueId>
     </Properties>
   </Item>
-  <Item class="VRService" referent="44">
+  <Item class="VRService" referent="43">
     <Properties>
       <string name="Name">VRService</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -1612,7 +1588,7 @@ require(game:GetService("ReplicatedStorage"):WaitForChild("GameAudio", 10))
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e2500000381</UniqueId>
     </Properties>
   </Item>
-  <Item class="ContextActionService" referent="45">
+  <Item class="ContextActionService" referent="44">
     <Properties>
       <string name="Name">ContextActionService</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -1626,7 +1602,7 @@ require(game:GetService("ReplicatedStorage"):WaitForChild("GameAudio", 10))
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e2500000382</UniqueId>
     </Properties>
   </Item>
-  <Item class="ScriptService" referent="46">
+  <Item class="ScriptService" referent="45">
     <Properties>
       <string name="Name">Instance</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -1640,7 +1616,7 @@ require(game:GetService("ReplicatedStorage"):WaitForChild("GameAudio", 10))
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e2500000383</UniqueId>
     </Properties>
   </Item>
-  <Item class="AssetService" referent="47">
+  <Item class="AssetService" referent="46">
     <Properties>
       <string name="Name">AssetService</string>
       <bool name="AllowInsertFreeAssets">true</bool>
@@ -1655,7 +1631,7 @@ require(game:GetService("ReplicatedStorage"):WaitForChild("GameAudio", 10))
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e2500000384</UniqueId>
     </Properties>
   </Item>
-  <Item class="TouchInputService" referent="48">
+  <Item class="TouchInputService" referent="47">
     <Properties>
       <string name="Name">TouchInputService</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -1669,7 +1645,7 @@ require(game:GetService("ReplicatedStorage"):WaitForChild("GameAudio", 10))
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e2500000386</UniqueId>
     </Properties>
   </Item>
-  <Item class="AvatarSettings" referent="49">
+  <Item class="AvatarSettings" referent="48">
     <Properties>
       <string name="Name">AvatarSettings</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -1683,7 +1659,7 @@ require(game:GetService("ReplicatedStorage"):WaitForChild("GameAudio", 10))
       <BinaryString name="Tags"></BinaryString>
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e250000038c</UniqueId>
     </Properties>
-    <Item class="AvatarRules" referent="50">
+    <Item class="AvatarRules" referent="49">
       <Properties>
         <string name="Name">DefaultAvatarRules</string>
         <BinaryString name="AttributesSerialize"></BinaryString>
@@ -1697,7 +1673,7 @@ require(game:GetService("ReplicatedStorage"):WaitForChild("GameAudio", 10))
         <BinaryString name="Tags"></BinaryString>
         <UniqueId name="UniqueId">1df422e167c9ece40b3b7e7500000ee7</UniqueId>
       </Properties>
-      <Item class="AvatarBodyRules" referent="51">
+      <Item class="AvatarBodyRules" referent="50">
         <Properties>
           <string name="Name">AvatarBodyRules</string>
           <token name="AppearanceMode">0</token>
@@ -1756,7 +1732,7 @@ require(game:GetService("ReplicatedStorage"):WaitForChild("GameAudio", 10))
           <UniqueId name="UniqueId">1df422e167c9ece40b3b7e7500000ee8</UniqueId>
         </Properties>
       </Item>
-      <Item class="AvatarCollisionRules" referent="52">
+      <Item class="AvatarCollisionRules" referent="51">
         <Properties>
           <string name="Name">AvatarCollisionRules</string>
           <BinaryString name="AttributesSerialize"></BinaryString>
@@ -1784,7 +1760,7 @@ require(game:GetService("ReplicatedStorage"):WaitForChild("GameAudio", 10))
           <UniqueId name="UniqueId">1df422e167c9ece40b3b7e7500000ee9</UniqueId>
         </Properties>
       </Item>
-      <Item class="AvatarAbilityRules" referent="53">
+      <Item class="AvatarAbilityRules" referent="52">
         <Properties>
           <string name="Name">AvatarAbilityRules</string>
           <BinaryString name="AttributesSerialize"></BinaryString>
@@ -1812,7 +1788,7 @@ require(game:GetService("ReplicatedStorage"):WaitForChild("GameAudio", 10))
           <UniqueId name="UniqueId">1df422e167c9ece40b3b7e7500000eea</UniqueId>
         </Properties>
       </Item>
-      <Item class="AvatarAnimationRules" referent="54">
+      <Item class="AvatarAnimationRules" referent="53">
         <Properties>
           <string name="Name">AvatarAnimationRules</string>
           <token name="AnimationClipsMode">0</token>
@@ -1865,7 +1841,7 @@ require(game:GetService("ReplicatedStorage"):WaitForChild("GameAudio", 10))
           <int64 name="WaveEmoteOverride">-1</int64>
         </Properties>
       </Item>
-      <Item class="AvatarAccessoryRules" referent="55">
+      <Item class="AvatarAccessoryRules" referent="54">
         <Properties>
           <string name="Name">AvatarAccessoryRules</string>
           <token name="AccessoryMode">0</token>
@@ -1915,7 +1891,7 @@ require(game:GetService("ReplicatedStorage"):WaitForChild("GameAudio", 10))
           <int64 name="WaistAccessoryOverrideStorage">-1</int64>
         </Properties>
       </Item>
-      <Item class="AvatarClothingRules" referent="56">
+      <Item class="AvatarClothingRules" referent="55">
         <Properties>
           <string name="Name">AvatarClothingRules</string>
           <BinaryString name="AttributesSerialize"></BinaryString>
@@ -1974,7 +1950,7 @@ require(game:GetService("ReplicatedStorage"):WaitForChild("GameAudio", 10))
       </Item>
     </Item>
   </Item>
-  <Item class="LodDataService" referent="57">
+  <Item class="LodDataService" referent="56">
     <Properties>
       <string name="Name">Instance</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -1988,7 +1964,7 @@ require(game:GetService("ReplicatedStorage"):WaitForChild("GameAudio", 10))
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003be</UniqueId>
     </Properties>
   </Item>
-  <Item class="Packages" referent="58">
+  <Item class="Packages" referent="57">
     <Properties>
       <string name="Name">Packages</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -2006,7 +1982,7 @@ require(game:GetService("ReplicatedStorage"):WaitForChild("GameAudio", 10))
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e2500000390</UniqueId>
     </Properties>
   </Item>
-  <Item class="GuidRegistryService" referent="59">
+  <Item class="GuidRegistryService" referent="58">
     <Properties>
       <string name="Name">GuidRegistryService</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -2020,7 +1996,7 @@ require(game:GetService("ReplicatedStorage"):WaitForChild("GameAudio", 10))
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e2500000391</UniqueId>
     </Properties>
   </Item>
-  <Item class="ConfigureServerService" referent="60">
+  <Item class="ConfigureServerService" referent="59">
     <Properties>
       <string name="Name">ConfigureServerService</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -2034,7 +2010,7 @@ require(game:GetService("ReplicatedStorage"):WaitForChild("GameAudio", 10))
       <UniqueId name="UniqueId">5c146097571060f00a7981d000000398</UniqueId>
     </Properties>
   </Item>
-  <Item class="DataStoreService" referent="61">
+  <Item class="DataStoreService" referent="60">
     <Properties>
       <string name="Name">DataStoreService</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -2050,7 +2026,7 @@ require(game:GetService("ReplicatedStorage"):WaitForChild("GameAudio", 10))
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003bc</UniqueId>
     </Properties>
   </Item>
-  <Item class="HttpService" referent="62">
+  <Item class="HttpService" referent="61">
     <Properties>
       <string name="Name">HttpService</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -2065,7 +2041,7 @@ require(game:GetService("ReplicatedStorage"):WaitForChild("GameAudio", 10))
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003b0</UniqueId>
     </Properties>
   </Item>
-  <Item class="Lighting" referent="63">
+  <Item class="Lighting" referent="62">
     <Properties>
       <string name="Name">Lighting</string>
       <Color3 name="Ambient">
@@ -2116,11 +2092,11 @@ require(game:GetService("ReplicatedStorage"):WaitForChild("GameAudio", 10))
       <float name="ShadowSoftness">0.2</float>
       <int64 name="SourceAssetId">-1</int64>
       <BinaryString name="Tags"></BinaryString>
-      <token name="Technology">3</token>
+      <token name="Technology">4</token>
       <string name="TimeOfDay">14:30:00</string>
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003bd</UniqueId>
     </Properties>
-    <Item class="Sky" referent="64">
+    <Item class="Sky" referent="63">
       <Properties>
         <string name="Name">Sky</string>
         <BinaryString name="AttributesSerialize"></BinaryString>
@@ -2167,7 +2143,7 @@ require(game:GetService("ReplicatedStorage"):WaitForChild("GameAudio", 10))
         <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003cf</UniqueId>
       </Properties>
     </Item>
-    <Item class="SunRaysEffect" referent="65">
+    <Item class="SunRaysEffect" referent="64">
       <Properties>
         <string name="Name">SunRays</string>
         <BinaryString name="AttributesSerialize"></BinaryString>
@@ -2184,7 +2160,7 @@ require(game:GetService("ReplicatedStorage"):WaitForChild("GameAudio", 10))
         <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003d0</UniqueId>
       </Properties>
     </Item>
-    <Item class="Atmosphere" referent="66">
+    <Item class="Atmosphere" referent="65">
       <Properties>
         <string name="Name">Atmosphere</string>
         <BinaryString name="AttributesSerialize"></BinaryString>
@@ -2213,7 +2189,7 @@ require(game:GetService("ReplicatedStorage"):WaitForChild("GameAudio", 10))
         <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003d1</UniqueId>
       </Properties>
     </Item>
-    <Item class="BloomEffect" referent="67">
+    <Item class="BloomEffect" referent="66">
       <Properties>
         <string name="Name">Bloom</string>
         <BinaryString name="AttributesSerialize"></BinaryString>
@@ -2231,7 +2207,7 @@ require(game:GetService("ReplicatedStorage"):WaitForChild("GameAudio", 10))
         <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003d2</UniqueId>
       </Properties>
     </Item>
-    <Item class="DepthOfFieldEffect" referent="68">
+    <Item class="DepthOfFieldEffect" referent="67">
       <Properties>
         <string name="Name">DepthOfField</string>
         <BinaryString name="AttributesSerialize"></BinaryString>
@@ -2251,7 +2227,7 @@ require(game:GetService("ReplicatedStorage"):WaitForChild("GameAudio", 10))
       </Properties>
     </Item>
   </Item>
-  <Item class="ProximityPromptService" referent="69">
+  <Item class="ProximityPromptService" referent="68">
     <Properties>
       <string name="Name">ProximityPromptService</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -2268,7 +2244,7 @@ require(game:GetService("ReplicatedStorage"):WaitForChild("GameAudio", 10))
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003bf</UniqueId>
     </Properties>
   </Item>
-  <Item class="ReplicatedStorage" referent="70">
+  <Item class="ReplicatedStorage" referent="69">
     <Properties>
       <string name="Name">ReplicatedStorage</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -2281,735 +2257,8 @@ require(game:GetService("ReplicatedStorage"):WaitForChild("GameAudio", 10))
       <BinaryString name="Tags"></BinaryString>
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e250000039a</UniqueId>
     </Properties>
-    <Item class="ModuleScript" referent="71">
-      <Properties>
-        <string name="Name">GameAudio</string>
-        <BinaryString name="AttributesSerialize">AgAAABAAAABHYW1lQXVkaW9WZXJzaW9uBgAAAAAAABRADAAAAFNraWxsTGlicmFyeQIUAAAAZ2FtZS1hdWRpby9HYW1lQXVkaW8=</BinaryString>
-        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
-        <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
-        <ContentId name="LinkedSource">
-          <null>
-          </null>
-        </ContentId>
-        <bool name="DefinesCapabilities">false</bool>
-        <string name="ScriptGuid">{e163edef-df37-4c11-85f5-7626b6114ecf}</string>
-        <BinaryString name="SerializedOverrides">
-        </BinaryString>
-        <string name="Source"><![CDATA[-- GameAudio v2: plays a game's sound templates through a mixer on the new Audio API.
--- Installed as ReplicatedStorage.GameAudio; game code uses
--- `local GameAudio = require(ReplicatedStorage:WaitForChild("GameAudio", 10))`.
--- Reinstalling replaces this source, so call the API rather than editing it.
---
--- It keeps every promise GameAudio v1 made:
--- the same five calls, no setup call, no call yields, safe to require on a server
--- with no client, and `Sound` templates under GameAudio.Sounds keep playing.
--- What changes is the engine. Each client builds one mixer the first time the module
--- is required there:
---
---   SFX ───────┬─ highpass ─────────────┐
---   UI ────────┼─ highpass ─────────────┤
---   Character ─┼─ highpass ─────────────┤
---              └─> Sidechain (key only) ├─> Master ─> limiter ─> device output
---   Music ─ highpass ─ compressor <─────┤   (Music 5 dB under the rest)
---   Environmental ─ highpass ─ compressor   (Environmental 3 dB under the rest)
---
--- The settings are Sean Varah's, chosen by ear (2026-10-14, 2026-11-08, 2026-11-09 and 2026-11-21) and
--- asserted by scripts/test_game_audio_runtime.py, so a change is deliberate.
---
--- GameAudio and Sounds are filled in by whatever installs this file. VERSION is
--- an integer the installers compare: they write this source only over a lower one.
--- The test fails when this file changes and VERSION does not.
---
--- Source: services/creator-agents-service/lib/audio/game_audio.luau. lib/ holds the Luau
--- libraries Build installs into games, one folder per area; none is a skill or seen by
--- the model. Each installer embeds a byte-identical copy (scripts/test_game_audio_install.py
--- checks it), so change it here and copy it into each installer. Owner: Sean Varah.
-
-local Players = game:GetService("Players")
-local ReplicatedStorage = game:GetService("ReplicatedStorage")
-local RunService = game:GetService("RunService")
-local SoundService = game:GetService("SoundService")
-local TweenService = game:GetService("TweenService")
-
-local VERSION = 5
-
--- Buses and the duck (D-4, revision 5). SFX, UI and Character key the duck; Music and
--- Environmental dip. Character carries Roblox's own character sounds (jump, land, run...).
-local BUSES = { "SFX", "UI", "Character", "Music", "Environmental" }
-local KEYS = { SFX = true, UI = true, Character = true }
-local DUCKED = { Music = true, Environmental = true }
-local HIGHPASS_HZ = { SFX = 30, UI = 120, Character = 30, Music = 30, Environmental = 80 }
-local DUCK = { Threshold = -20, Ratio = 3, Attack = 0.010, Release = 0.150, MakeupGain = 0 }
-local LIMITER = { MaxLevel = -1, Release = 0.100 }
--- Music sits 5 dB under the other buses (0.5623 is -5 dB) and Environmental 3 dB (0.7079 is
--- -3 dB), so ambience stays about 2 dB over the music rather than 5; every other bus is 0 dB.
-local BUS_GAIN = { Music = 0.5623, Environmental = 0.7079 }
-
-local DEFAULT_COOLDOWN = 0.05
--- 1 s for state changes and sudden breaks; game code passes {fade = 4} to mix a playlist.
-local DEFAULT_FADE = 1
-local LATE_TEMPLATE_WAIT = 5
-local MAX_ONE_SHOT_SECONDS = 30
-
-local RIG_NAME = "GameAudioMixer"
--- Sounds the server starts live here so every client can find and route them.
-local LIVE_NAME = "GameAudioLive"
-local GROUP_PREFIX = "GameAudio:"
--- Attributes on the live folder that carry the server's setEnabled state to clients.
-local ENABLED_PREFIX = "Enabled_"
--- Roblox's character sounds (SoundService.CharacterSoundsUseNewApi, which the install
--- turns on) play through this emitter in each character. No listener hears LOCAL_GROUP.
-local CHARACTER_EMITTER = "RbxCharacterSoundsEmitter"
-local LOCAL_GROUP = GROUP_PREFIX .. "Local"
-
-local GameAudio = { VERSION = VERSION }
-
-local isClient = RunService:IsClient()
-local enabled = { SFX = true, UI = true, Character = true, Music = true, Environmental = true }
-local lastPlayed = {}
-local active = {}
-local warned = {}
-local bed = nil
--- Bumped by every music() and stop() call, so a bed whose template arrives late starts
--- only for the newest request, with that request's options.
-local musicRequest = 0
-local rig = nil
-
-local function warnOnce(key, message)
-	if warned[key] then
-		return
-	end
-	warned[key] = true
-	warn("[GameAudio] " .. message)
-end
-
--- Every node this module creates is runtime-only. A mixer saved with the place
--- would come back on every client, next to the one it builds.
-local function make(className, name, parent, props)
-	local instance = Instance.new(className)
-	instance.Name = name
-	instance.Archivable = false
-	for key, value in props or {} do
-		instance[key] = value
-	end
-	instance.Parent = parent
-	return instance
-end
-
-local function child(parent, className, name, props)
-	local existing = parent:FindFirstChild(name)
-	if existing and existing:IsA(className) then
-		for key, value in props or {} do
-			existing[key] = value
-		end
-		return existing
-	end
-	return make(className, name, parent, props)
-end
-
-local function wire(source, target, targetName, parent)
-	local name = "To" .. target.Name .. (targetName or "")
-	local host = parent or source
-	local existing = host:FindFirstChild(name)
-	if existing and existing:IsA("Wire") and existing.SourceInstance == source and existing.TargetInstance == target then
-		return existing
-	end
-	local props = { SourceInstance = source, TargetInstance = target }
-	if targetName then
-		props.TargetName = targetName
-	end
-	return make("Wire", name, host, props)
-end
-
--- Finds or builds this client's mixer and resets every setting, so a re-require
--- after an update can't leave a stale value, such as a bypassed compressor.
-local function buildRig()
-	local folder = child(SoundService, "Folder", RIG_NAME)
-	local master = child(folder, "AudioFader", "Master", { Volume = 1, Bypass = false })
-	local limiter = child(folder, "AudioLimiter", "MasterLimiter", {
-		MaxLevel = LIMITER.MaxLevel,
-		Release = LIMITER.Release,
-		Bypass = false,
-	})
-	local output = child(folder, "AudioDeviceOutput", "Output")
-	wire(master, limiter)
-	wire(limiter, output)
-	local key = child(folder, "AudioFader", "Sidechain", { Volume = 1, Bypass = false })
-
-	local faders = {}
-	local compressors = {}
-	for _, bus in BUSES do
-		local fader = child(folder, "AudioFader", bus, { Volume = if enabled[bus] then BUS_GAIN[bus] or 1 else 0, Bypass = false })
-		local highpass = child(folder, "AudioFilter", bus .. "Highpass", {
-			FilterType = Enum.AudioFilterType.Highpass12dB,
-			Frequency = HIGHPASS_HZ[bus],
-			Q = 0.707,
-			Bypass = false,
-		})
-		wire(fader, highpass)
-		local tail = highpass
-		if DUCKED[bus] then
-			local props = table.clone(DUCK)
-			props.Bypass = false
-			local compressor = child(folder, "AudioCompressor", bus .. "Duck", props)
-			wire(highpass, compressor)
-			wire(key, compressor, "Sidechain")
-			compressors[bus] = compressor
-			tail = compressor
-		end
-		if KEYS[bus] then
-			wire(highpass, key)
-		end
-		wire(tail, master)
-		faders[bus] = fader
-	end
-	return { folder = folder, faders = faders, compressors = compressors, listeners = {} }
-end
-
--- Spatial sounds reach a bus through a listener on the camera that hears only
--- this module's emitters for that bus. Other audio (FourD vehicles, the default
--- listener) uses other interaction groups, so it is never routed twice.
-local function listenerFor(bus)
-	local listener = rig.listeners[bus]
-	local camera = workspace.CurrentCamera
-	if listener and listener.Parent then
-		if camera and listener.Parent ~= camera then
-			listener.Parent = camera
-		end
-		return listener
-	end
-	listener = make("AudioListener", RIG_NAME .. bus, camera or rig.folder, {
-		AudioInteractionGroup = GROUP_PREFIX .. bus,
-	})
-	wire(listener, rig.faders[bus], nil, rig.folder)
-	rig.listeners[bus] = listener
-	return listener
-end
-
-local function templateFolder()
-	-- Found by path, not through `script`: Rebar's playtest harness runs modules
-	-- with a stand-in `script` that answers every index with another stand-in.
-	local module = ReplicatedStorage:FindFirstChild("GameAudio")
-	return module and module:FindFirstChild("Sounds")
-end
-
-local function isTemplate(instance)
-	return typeof(instance) == "Instance" and (instance:IsA("Sound") or instance:IsA("AudioPlayer"))
-end
-
-local function template(name)
-	if isTemplate(name) then
-		return name
-	end
-	if type(name) ~= "string" then
-		return nil
-	end
-	local folder = templateFolder()
-	local found = folder and folder:FindFirstChild(name)
-	return if isTemplate(found) then found else nil
-end
-
-local function kindOf(source)
-	return if source:GetAttribute("Kind") == "music" then "music" else "sfx"
-end
-
-local function busFor(source, kind, opts)
-	local named = opts.bus or source:GetAttribute("Bus")
-	if type(named) == "string" and enabled[named] ~= nil then
-		return named
-	end
-	return if kind == "music" then "Music" else "SFX"
-end
-
--- A legacy Sound has no audio pins, so it can't be wired into the mixer. A
--- Sound template plays as an AudioPlayer of the same clip, at the same level.
-local function newPlayer(source, parent)
-	local player
-	if source:IsA("AudioPlayer") then
-		player = source:Clone()
-		player.Archivable = false
-	else
-		player = make("AudioPlayer", source.Name, nil, {
-			Asset = source.SoundId,
-			Volume = source.Volume,
-			PlaybackSpeed = source.PlaybackSpeed,
-			Looping = source.Looped,
-		})
-	end
-	-- StartMs skips the clip's leading silence, measured with its level (curated cards).
-	local startMs = source:GetAttribute("StartMs")
-	if type(startMs) == "number" and startMs > 0 then
-		player.TimePosition = startMs / 1000
-		-- A looping clip wraps to its loop start, so start the loop past the silence too.
-		-- LoopRegion is a range, so it needs an end too. The clip's length isn't known yet (it loads after this), so use 3600 s, longer than any Roblox audio clip; the loop then ends where the clip does.
-		player.LoopRegion = NumberRange.new(startMs / 1000, 3600)
-	end
-	player.Parent = parent
-	return player
-end
-
-local function anchorFor(at)
-	local kind = typeof(at)
-	if kind == "Instance" then
-		if at:IsA("BasePart") or at:IsA("Attachment") then
-			return at, nil
-		end
-		if at:IsA("Model") then
-			local part = at.PrimaryPart or at:FindFirstChildWhichIsA("BasePart", true)
-			if part then
-				return part, nil
-			end
-		end
-		return nil, nil
-	end
-	local position = if kind == "Vector3" then at elseif kind == "CFrame" then at.Position else nil
-	local terrain = workspace:FindFirstChildOfClass("Terrain")
-	if not position or not terrain then
-		return nil, nil
-	end
-	local anchor = make("Attachment", "GameAudioAt", terrain)
-	anchor.WorldPosition = position
-	return anchor, anchor
-end
-
-local function liveFolder()
-	return child(workspace, "Folder", LIVE_NAME)
-end
-
--- Connects a player to its bus. On a client, straight into the bus or through an
--- emitter this client's listener hears. On the server there is no mixer and no
--- output: every client routes the sound into its own buses, so it is mixed and
--- ducked like a client sound and heard once. Every client has a mixer
--- because the install seeds a LocalScript that requires this module.
-local function route(player, bus, anchor)
-	local emitter = nil
-	if anchor then
-		-- The old Sound API's fall-off (Inverse, full volume to 10 studs). Left unset, the
-		-- engine's default curve fades from about 4 studs: 7.5 to 10 dB quieter past 10.
-		emitter = make("AudioEmitter", "GameAudioEmitter", anchor, {
-			AudioInteractionGroup = GROUP_PREFIX .. bus,
-			DistanceAttenuationMode = Enum.DistanceAttenuationMode.Inverse,
-			DistanceAttenuationBounds = NumberRange.new(10, 10000),
-		})
-		wire(player, emitter)
-		if isClient then
-			listenerFor(bus)
-		end
-	elseif isClient then
-		wire(player, rig.faders[bus])
-	end
-	return emitter
-end
-
--- A client routes a sound the server started. Its children can replicate after
--- it, in any order, so each one is handled as it arrives. Deciding once, when the
--- player appears, misses a late Wire and plays a spatial sound twice.
-local function adopt(player)
-	if not player:IsA("AudioPlayer") then
-		return
-	end
-	local function take(node)
-		if not node:IsA("Wire") then
-			return
-		end
-		-- The emitter sits under a part elsewhere in Workspace and can replicate after
-		-- the Wire (StreamingEnabled), so the Wire's target can arrive later.
-		local function check()
-			local bus = player:GetAttribute("Bus")
-			if bus and rig.faders[bus] and node.TargetInstance and node.TargetInstance:IsA("AudioEmitter") then
-				listenerFor(bus)
-			end
-		end
-		check()
-		if not node.TargetInstance then
-			node:GetPropertyChangedSignal("TargetInstance"):Connect(check)
-		end
-	end
-	local function claim()
-		local bus = player:GetAttribute("Bus")
-		if not bus or not rig.faders[bus] then
-			return
-		end
-		for _, node in player:GetChildren() do
-			take(node)
-		end
-		if player:GetAttribute("Spatial") ~= true then
-			-- A client-made Wire under a replicated player stays on this client.
-			wire(player, rig.faders[bus])
-		end
-	end
-	player.ChildAdded:Connect(take)
-	player:GetAttributeChangedSignal("Bus"):Connect(claim)
-	claim()
-end
-
--- Sets a bus on or off on this client: Music fades over 0.2 s, the rest switch at once.
-local function applyEnabled(bus, on)
-	enabled[bus] = on
-	if rig then
-		TweenService:Create(rig.faders[bus], TweenInfo.new(if bus == "Music" then 0.2 else 0), {
-			Volume = if on then BUS_GAIN[bus] or 1 else 0,
-		}):Play()
-	end
-end
-
-local function watchLive()
-	local function watch(folder)
-		for _, player in folder:GetChildren() do
-			adopt(player)
-		end
-		folder.ChildAdded:Connect(adopt)
-		-- setEnabled on the server reaches every client through these attributes,
-		-- as v1's replicated SoundGroups did.
-		for _, bus in BUSES do
-			local function follow()
-				local on = folder:GetAttribute(ENABLED_PREFIX .. bus)
-				if type(on) == "boolean" then
-					applyEnabled(bus, on)
-				end
-			end
-			follow()
-			folder:GetAttributeChangedSignal(ENABLED_PREFIX .. bus):Connect(follow)
-		end
-	end
-	local folder = workspace:FindFirstChild(LIVE_NAME)
-	if folder then
-		watch(folder)
-		return
-	end
-	local connection
-	connection = workspace.ChildAdded:Connect(function(added)
-		if added.Name == LIVE_NAME and added:IsA("Folder") then
-			connection:Disconnect()
-			watch(added)
-		end
-	end)
-end
-
--- Another character's sounds reach Character through the camera listener, from where it
--- stands. The local character's emitter goes to a group nothing hears and each of its
--- players is wired straight into Character, so it is heard once and at full level (from the
--- camera it would sit under the duck's threshold). Other clients hear it as another
--- character. Each Wire lives under its player, so a respawn takes it away.
-local function takeCharacterNode(node, own)
-	if node:IsA("AudioEmitter") and node.Name == CHARACTER_EMITTER then
-		node.AudioInteractionGroup = if own then LOCAL_GROUP else GROUP_PREFIX .. "Character"
-		if not own then
-			listenerFor("Character")
-		end
-	elseif own and node:IsA("Wire") then
-		local function flat()
-			local source, target = node.SourceInstance, node.TargetInstance
-			if source and source:IsA("AudioPlayer") and target and target:IsA("AudioEmitter")
-				and target.Name == CHARACTER_EMITTER then
-				wire(source, rig.faders.Character)
-			end
-		end
-		flat()
-		node:GetPropertyChangedSignal("TargetInstance"):Connect(flat)
-	end
-end
-
-local function watchCharacter(character, own)
-	for _, node in character:GetDescendants() do
-		takeCharacterNode(node, own)
-	end
-	character.DescendantAdded:Connect(function(node)
-		takeCharacterNode(node, own)
-	end)
-end
-
-local function watchPlayer(player)
-	local own = player == Players.LocalPlayer
-	if player.Character then
-		watchCharacter(player.Character, own)
-	end
-	player.CharacterAdded:Connect(function(character)
-		watchCharacter(character, own)
-	end)
-end
-
-local function ensureRig()
-	if rig or not isClient then
-		return
-	end
-	rig = buildRig()
-	watchLive()
-	-- Listeners live on the camera; a game that replaces it moves them along, and a
-	-- listener lost with a destroyed camera is rebuilt on the new one.
-	workspace:GetPropertyChangedSignal("CurrentCamera"):Connect(function()
-		local buses = {}
-		for bus in rig.listeners do
-			table.insert(buses, bus)
-		end
-		for _, bus in buses do
-			local listener = rig.listeners[bus]
-			if listener.Parent then
-				if workspace.CurrentCamera then
-					listener.Parent = workspace.CurrentCamera
-				end
-			else
-				rig.listeners[bus] = nil
-				listenerFor(bus)
-			end
-		end
-	end)
-	for _, player in Players:GetPlayers() do
-		watchPlayer(player)
-	end
-	Players.PlayerAdded:Connect(watchPlayer)
-end
-
-local function parentFor()
-	return if isClient then rig.folder else liveFolder()
-end
-
--- play(name, {at?, volume?, pitch?, cooldown?, bus?}) -> AudioPlayer?
-function GameAudio.play(name, opts, extra)
-	if name == GameAudio then
-		name, opts = opts, extra
-	end
-	opts = if type(opts) == "table" then opts else {}
-	ensureRig()
-	local source = template(name)
-	if not source then
-		warnOnce("missing:" .. tostring(name), `no sound named "{tostring(name)}"; add it with the game-audio install script`)
-		return nil
-	end
-	local kind = kindOf(source)
-	local bus = busFor(source, kind, opts)
-	if not enabled[bus] then
-		return nil
-	end
-	local key = if type(name) == "string" then name else source
-	local now = os.clock()
-	local cooldown = if type(opts.cooldown) == "number" then opts.cooldown else DEFAULT_COOLDOWN
-	local last = lastPlayed[key]
-	if last and now - last < cooldown then
-		return nil
-	end
-	lastPlayed[key] = now
-
-	local player = newPlayer(source, nil)
-	if type(opts.volume) == "number" then
-		-- AudioPlayer and Sound both take 0-10 and cap anything else without an error.
-		player.Volume = math.clamp(opts.volume, 0, 10)
-	end
-	if type(opts.pitch) == "number" and opts.pitch > 0 then
-		player.PlaybackSpeed = opts.pitch
-	end
-	local anchor, ownedAnchor = nil, nil
-	if opts.at ~= nil then
-		anchor, ownedAnchor = anchorFor(opts.at)
-	end
-	-- Set before parenting, so they replicate with the player.
-	player:SetAttribute("Bus", bus)
-	player:SetAttribute("Spatial", anchor ~= nil)
-	player.Parent = parentFor()
-	local emitter = route(player, bus, anchor)
-
-	local finished = false
-	local function forget()
-		if finished then
-			return
-		end
-		finished = true
-		active[player] = nil
-		if emitter then
-			emitter:Destroy()
-		end
-		if ownedAnchor then
-			ownedAnchor:Destroy()
-		end
-	end
-	local function cleanup()
-		if not finished then
-			forget()
-			player:Destroy()
-		end
-	end
-	player.Destroying:Once(forget)
-	-- A spatial sound goes with the part it plays at, as v1's Sound under its anchor did.
-	if emitter then
-		emitter.Destroying:Once(cleanup)
-	end
-	-- A looped player lives until game code destroys it. Stopping it is a pause,
-	-- and Play resumes it on the same route.
-	if not player.Looping then
-		player.Ended:Once(cleanup)
-		local length = player.TimeLength
-		local lifetime = if length > 0 then length / player.PlaybackSpeed + 1 else MAX_ONE_SHOT_SECONDS
-		task.delay(lifetime, cleanup)
-	end
-
-	active[player] = true
-	-- Starts by itself once the clip loads, without yielding.
-	player:Play()
-	return player
-end
-
-local function fadeOutBed(fade)
-	local old = bed
-	bed = nil
-	if not old then
-		return
-	end
-	local player = old.player
-	if fade <= 0 or not player.Parent then
-		player:Destroy()
-		return
-	end
-	local tween = TweenService:Create(player, TweenInfo.new(fade), { Volume = 0 })
-	tween.Completed:Once(function()
-		player:Destroy()
-	end)
-	tween:Play()
-end
-
-local function startBed(name, source, fade, loop)
-	local player = newPlayer(source, nil)
-	-- A bed loops even when its template doesn't, so a clip inserted unlooped still loops.
-	-- A playlist plays each track with {loop = false} and starts the next on Ended.
-	player.Looping = loop
-	local bus = busFor(source, "music", {})
-	player:SetAttribute("Bus", bus)
-	player:SetAttribute("Spatial", false)
-	local target = player.Volume
-	player.Volume = if fade > 0 then 0 else target
-	player.Parent = parentFor()
-	route(player, bus, nil)
-	player:Play()
-	if fade > 0 then
-		TweenService:Create(player, TweenInfo.new(fade), { Volume = target }):Play()
-	end
-	bed = { name = name, player = player }
-	return player
-end
-
--- music(name?, {fade?, loop?}) -> AudioPlayer?; one bed at a time, crossfaded, looping
--- unless loop is false. music(nil) fades it out.
-function GameAudio.music(name, opts, extra)
-	if name == GameAudio then
-		name, opts = opts, extra
-	end
-	opts = if type(opts) == "table" then opts else {}
-	ensureRig()
-	local fade = if type(opts.fade) == "number" and opts.fade >= 0 then opts.fade else DEFAULT_FADE
-	local loop = opts.loop ~= false
-	if bed and bed.name == name and bed.player.Parent and (bed.player.Looping or bed.player.IsPlaying) then
-		-- Same bed: keep it playing, but take this call's loop setting.
-		bed.player.Looping = loop
-		return bed.player
-	end
-	musicRequest += 1
-	local request = musicRequest
-	fadeOutBed(fade)
-	if name == nil then
-		return nil
-	end
-	local source = template(name)
-	if source then
-		return startBed(name, source, fade, loop)
-	end
-	-- A client can start before the templates replicate; pick the bed up when
-	-- it arrives, in the background and for a bounded time.
-	task.spawn(function()
-		local deadline = os.clock() + LATE_TEMPLATE_WAIT
-		while os.clock() < deadline and musicRequest == request and bed == nil do
-			task.wait(0.25)
-			local late = template(name)
-			if late and musicRequest == request and bed == nil then
-				startBed(name, late, fade, loop)
-				return
-			end
-		end
-		if musicRequest == request and bed == nil then
-			warnOnce("missing:" .. tostring(name), `no sound named "{tostring(name)}"; add it with the game-audio install script`)
-		end
-	end)
-	return nil
-end
-
--- stop({fade?}): the bed and every playing sound from play().
-function GameAudio.stop(opts, extra)
-	if opts == GameAudio then
-		opts = extra
-	end
-	opts = if type(opts) == "table" then opts else {}
-	musicRequest += 1
-	fadeOutBed(if type(opts.fade) == "number" then opts.fade else 0)
-	local playing = {}
-	for player in active do
-		table.insert(playing, player)
-	end
-	for _, player in playing do
-		player:Destroy()
-	end
-end
-
--- setEnabled("music" | "sfx" | bus name, on). "sfx" covers every bus but Music, as
--- v1's SFX group covered every sound that wasn't music; that now includes Roblox's
--- character sounds.
-function GameAudio.setEnabled(kind, on, extra)
-	if kind == GameAudio then
-		kind, on = on, extra
-	end
-	local buses = if kind == "music"
-		then { "Music" }
-		elseif kind == "sfx" then { "SFX", "UI", "Character", "Environmental" }
-		elseif type(kind) == "string" and enabled[kind] ~= nil then { kind }
-		else nil
-	if not buses then
-		warnOnce("kind:" .. tostring(kind), `setEnabled expects "music", "sfx" or a bus name, got {tostring(kind)}`)
-		return
-	end
-	ensureRig()
-	for _, bus in buses do
-		applyEnabled(bus, on ~= false)
-		if not isClient then
-			liveFolder():SetAttribute(ENABLED_PREFIX .. bus, on ~= false)
-		end
-	end
-end
-
--- The client's mixer is built here, on first require, so game code that only plays
--- from the server still has a client to route its sounds.
-if isClient and RunService:IsRunning() and Players.LocalPlayer then
-	ensureRig()
-end
-
-return GameAudio
-]]></string>
-        <int64 name="SourceAssetId">-1</int64>
-        <BinaryString name="Tags"></BinaryString>
-        <UniqueId name="UniqueId">022f35136637bd4b0b2e49e100000f02</UniqueId>
-      </Properties>
-      <Item class="Folder" referent="72">
-        <Properties>
-          <string name="Name">Sounds</string>
-          <BinaryString name="AttributesSerialize">AQAAAAwAAABTa2lsbExpYnJhcnkCFAAAAGdhbWUtYXVkaW8vR2FtZUF1ZGlv</BinaryString>
-          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
-          <Content name="ExplorerIconContent">
-            <null>
-            </null>
-          </Content>
-          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
-          <Color3 name="IconTint">
-            <R>0</R>
-            <G>0</G>
-            <B>0</B>
-          </Color3>
-          <bool name="DefinesCapabilities">false</bool>
-          <BinaryString name="SerializedOverrides">
-          </BinaryString>
-          <int64 name="SourceAssetId">-1</int64>
-          <BinaryString name="Tags"></BinaryString>
-          <UniqueId name="UniqueId">022f35136637bd4b0b2e49e100000f03</UniqueId>
-        </Properties>
-      </Item>
-    </Item>
   </Item>
-  <Item class="ServerScriptService" referent="73">
+  <Item class="ServerScriptService" referent="70">
     <Properties>
       <string name="Name">ServerScriptService</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -3023,8 +2272,1811 @@ return GameAudio
       <BinaryString name="Tags"></BinaryString>
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e250000039b</UniqueId>
     </Properties>
+    <Item class="Script" referent="71">
+      <Properties>
+        <string name="Name">Framework</string>
+        <token name="RunContext">0</token>
+        <string name="Source"><![CDATA[-- The only entry point. Builds the world, voxelises the map and unpacks the client.
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+
+local Voxel = require(script.Server.Voxel)
+
+require(script.Server.Graphics).apply()
+local map = require(script.Server.World).build()
+
+local remote = Instance.new("RemoteEvent")
+remote.Name = "SledgeHit"
+remote.Parent = ReplicatedStorage
+
+local lastHit = setmetatable({}, { __mode = "k" })
+remote.OnServerEvent:Connect(function(player, position, seed)
+	-- never trust the client: check type, rate and reach, then re-cast on the server
+	if typeof(position) ~= "Vector3" or type(seed) ~= "number" or seed % 1 ~= 0 or math.abs(seed) > 1e6 or os.clock() - (lastHit[player] or 0) < 0.45 then
+		return
+	end
+	local head = player.Character and player.Character:FindFirstChild("Head")
+	if not head then
+		return
+	end
+	local offset = position - head.Position
+	if not (offset.Magnitude > 0.1 and offset.Magnitude < 10) then
+		return
+	end
+	lastHit[player] = os.clock()
+
+	local function apply(point)
+		-- others get the event before the chunks change, so they can throw their own debris
+		for _, other in game:GetService("Players"):GetPlayers() do
+			if other ~= player then
+				remote:FireClient(other, point, offset.Unit, seed)
+			end
+		end
+		Voxel.hit(point, offset.Unit, seed)
+	end
+	local params = RaycastParams.new()
+	params.FilterType = Enum.RaycastFilterType.Include
+	params.FilterDescendantsInstances = Voxel.targets()
+	local result = workspace:Raycast(head.Position, offset + offset.Unit * 1.5, params)
+	if result then
+		-- use the client's exact point when it agrees, so its predicted hole matches
+		apply((result.Position - position).Magnitude < 1 and position or result.Position)
+		return
+	end
+	-- a ray starting inside something misses it, so point-blank hits use an overlap test
+	if offset.Magnitude < 4 then
+		local overlap = OverlapParams.new()
+		overlap.FilterType = Enum.RaycastFilterType.Include
+		overlap.FilterDescendantsInstances = Voxel.targets()
+		if #workspace:GetPartBoundsInRadius(position, 2, overlap) > 0 then
+			apply(position)
+		end
+	end
+end)
+
+Voxel.convert(map)
+
+local client = script.Client:Clone()
+client.Name = "FrameworkClient"
+client.Parent = ReplicatedStorage
+]]></string>
+      </Properties>
+      <Item class="Script" referent="72">
+        <Properties>
+          <string name="Name">Client</string>
+          <token name="RunContext">2</token>
+          <string name="Source"><![CDATA[local Players = game:GetService("Players")
+
+local player = Players.LocalPlayer
+local remote = game:GetService("ReplicatedStorage"):WaitForChild("SledgeHit")
+player.CameraMode = Enum.CameraMode.LockFirstPerson
+
+local Config = require(script.Config)
+local Predict = require(script.Predict)
+local Sounds = require(script.Sounds)
+remote.OnClientEvent:Connect(function(position, direction, seed)
+	Sounds.impact(position)
+	Predict.hit(position, direction, seed)
+end)
+local viewmodel = require(script.Viewmodel).new(function(position)
+	Sounds.impact(position)
+	local seed = math.random(1, 100000)
+	Predict.hit(position, (position - workspace.CurrentCamera.CFrame.Position).Unit, seed)
+	remote:FireServer(position, seed)
+end)
+local controls = require(script.Controls).new(Config)
+require(script.Hud).new(Config, controls, viewmodel)
+require(script.Focus).new(Config)
+]]></string>
+        </Properties>
+        <Item class="ModuleScript" referent="73">
+          <Properties>
+            <string name="Name">Config</string>
+            <string name="Source"><![CDATA[return {
+	Title = "WRECKYARD",
+	WalkSpeed = 14,
+	SprintSpeed = 22,
+	Accent = Color3.fromRGB(232, 184, 74),
+	Panel = Color3.fromRGB(16, 16, 18),
+}
+]]></string>
+          </Properties>
+        </Item>
+        <Item class="ModuleScript" referent="74">
+          <Properties>
+            <string name="Name">Controls</string>
+            <string name="Source"><![CDATA[-- Movement input. Camera look and keyboard controls stay with Roblox's defaults.
+local Players = game:GetService("Players")
+local RunService = game:GetService("RunService")
+local GuiService = game:GetService("GuiService")
+
+local Controls = {}
+
+function Controls.new(config)
+	local self = { move = Vector2.zero, jump = false, sprint = false }
+	local player = Players.LocalPlayer
+	local wasMoving = false
+	GuiService.TouchControlsEnabled = false
+
+	-- runs after the default control module, so the touch input wins
+	RunService:BindToRenderStep("FrameworkMove", Enum.RenderPriority.Input.Value + 1, function()
+		local humanoid = player.Character and player.Character:FindFirstChildOfClass("Humanoid")
+		if not humanoid then
+			return
+		end
+		humanoid.WalkSpeed = self.sprint and config.SprintSpeed or config.WalkSpeed
+		if self.move.Magnitude > 0 then
+			player:Move(Vector3.new(self.move.X, 0, self.move.Y), true)
+			wasMoving = true
+		elseif wasMoving then
+			-- Move() stays in effect until replaced, so send an explicit stop
+			player:Move(Vector3.zero, true)
+			wasMoving = false
+		end
+		if self.jump then
+			humanoid.Jump = true
+		end
+	end)
+
+	return self
+end
+
+return Controls
+]]></string>
+          </Properties>
+        </Item>
+        <Item class="ModuleScript" referent="75">
+          <Properties>
+            <string name="Name">Hud</string>
+            <string name="Source"><![CDATA[local Players = game:GetService("Players")
+local UserInputService = game:GetService("UserInputService")
+
+local Tools = require(script.Parent.ToolData)
+
+local Hud = {}
+
+local function make(className, parent, props)
+	local object = Instance.new(className)
+	for key, value in props do
+		object[key] = value
+	end
+	object.Parent = parent
+	return object
+end
+
+local function corner(parent, radius)
+	make("UICorner", parent, { CornerRadius = radius or UDim.new(1, 0) })
+end
+
+function Hud.new(config, controls, viewmodel)
+	local gui = make("ScreenGui", Players.LocalPlayer:WaitForChild("PlayerGui"), { Name = "Hud", ResetOnSpawn = false })
+	local center = Vector2.new(0.5, 0.5)
+
+	local function button(parent, text, position, size)
+		local b = make("TextButton", parent, {
+			AnchorPoint = center, Position = position, Size = UDim2.fromOffset(size, size),
+			BackgroundColor3 = config.Panel, BackgroundTransparency = 0.4, AutoButtonColor = false,
+			Text = text, TextColor3 = Color3.new(1, 1, 1), TextSize = 14, Font = Enum.Font.GothamBold,
+		})
+		corner(b)
+		make("UIStroke", b, {
+			Color = Color3.new(1, 1, 1), Transparency = 0.7, Thickness = 1.5,
+			ApplyStrokeMode = Enum.ApplyStrokeMode.Border,
+		})
+		return b
+	end
+
+	local dot = make("Frame", gui, {
+		AnchorPoint = center, Position = UDim2.fromScale(0.5, 0.5), Size = UDim2.fromOffset(5, 5),
+		BackgroundColor3 = Color3.new(1, 1, 1), BorderSizePixel = 0,
+	})
+	corner(dot)
+
+	local title = make("TextLabel", gui, {
+		Position = UDim2.fromOffset(12, 12), Size = UDim2.fromOffset(150, 30),
+		BackgroundColor3 = config.Panel, BackgroundTransparency = 0.35, BorderSizePixel = 0,
+		Text = config.Title, TextColor3 = config.Accent, TextSize = 18, Font = Enum.Font.Oswald,
+	})
+	corner(title, UDim.new(0, 4))
+
+	-- tool bar
+	local slots = {}
+	local function select(index)
+		for i, slot in slots do
+			slot.TextColor3 = i == index and config.Accent or Color3.new(1, 1, 1)
+			slot.BackgroundTransparency = i == index and 0.15 or 0.55
+		end
+		viewmodel.setVisible(Tools[index].name == "SLEDGE")
+	end
+	for i, tool in Tools do
+		local x = (i - (#Tools + 1) / 2) * 92
+		local slot = make("TextButton", gui, {
+			AnchorPoint = Vector2.new(0.5, 1), Position = UDim2.new(0.5, x, 1, -10), Size = UDim2.fromOffset(86, 40),
+			BackgroundColor3 = config.Panel, BorderSizePixel = 0,
+			Text = tool.name, TextSize = 14, Font = Enum.Font.GothamBold,
+		})
+		corner(slot, UDim.new(0, 5))
+		slot.Activated:Connect(function()
+			select(i)
+		end)
+		slots[i] = slot
+	end
+	select(1)
+
+	UserInputService.InputBegan:Connect(function(input, processed)
+		if not processed and input.UserInputType == Enum.UserInputType.MouseButton1 then
+			viewmodel.swing()
+		elseif input.KeyCode == Enum.KeyCode.LeftShift then
+			controls.sprint = true
+		end
+	end)
+	UserInputService.InputEnded:Connect(function(input)
+		if input.KeyCode == Enum.KeyCode.LeftShift then
+			controls.sprint = false
+		end
+	end)
+
+	if not UserInputService.TouchEnabled then
+		return
+	end
+
+	-- floating joystick in the lower left
+	local zone = make("TextButton", gui, {
+		AnchorPoint = Vector2.new(0, 1), Position = UDim2.fromScale(0, 1), Size = UDim2.fromScale(0.38, 0.6),
+		BackgroundTransparency = 1, Text = "",
+	})
+	local ring = make("Frame", gui, {
+		AnchorPoint = center, Size = UDim2.fromOffset(120, 120), Visible = false,
+		BackgroundColor3 = config.Panel, BackgroundTransparency = 0.6,
+	})
+	corner(ring)
+	local knob = make("Frame", ring, {
+		AnchorPoint = center, Position = UDim2.fromScale(0.5, 0.5), Size = UDim2.fromOffset(52, 52),
+		BackgroundColor3 = Color3.new(1, 1, 1), BackgroundTransparency = 0.3,
+	})
+	corner(knob)
+
+	local finger, origin
+	zone.InputBegan:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.Touch and not finger then
+			finger, origin = input, Vector2.new(input.Position.X, input.Position.Y)
+			local offset = origin - gui.AbsolutePosition
+			ring.Position = UDim2.fromOffset(offset.X, offset.Y)
+			ring.Visible = true
+		end
+	end)
+	UserInputService.InputChanged:Connect(function(input)
+		if input == finger then
+			local delta = Vector2.new(input.Position.X, input.Position.Y) - origin
+			local clamped = delta.Magnitude > 46 and delta.Unit * 46 or delta
+			controls.move = clamped / 46
+			knob.Position = UDim2.new(0.5, clamped.X, 0.5, clamped.Y)
+		end
+	end)
+	UserInputService.InputEnded:Connect(function(input)
+		if input == finger then
+			finger, controls.move, ring.Visible = nil, Vector2.zero, false
+			knob.Position = UDim2.fromScale(0.5, 0.5)
+		end
+	end)
+
+	local swing = button(gui, "SWING", UDim2.new(1, -150, 1, -80), 84)
+	swing.Activated:Connect(viewmodel.swing)
+
+	local jump = button(gui, "JUMP", UDim2.new(1, -60, 1, -120), 68)
+	jump.InputBegan:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.Touch then
+			controls.jump = true
+		end
+	end)
+	jump.InputEnded:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.Touch then
+			controls.jump = false
+		end
+	end)
+
+	local run = button(gui, "RUN", UDim2.new(1, -60, 1, -205), 60)
+	run.Activated:Connect(function()
+		controls.sprint = not controls.sprint
+		run.TextColor3 = controls.sprint and config.Accent or Color3.new(1, 1, 1)
+	end)
+end
+
+return Hud
+]]></string>
+          </Properties>
+        </Item>
+        <Item class="ModuleScript" referent="76">
+          <Properties>
+            <string name="Name">Viewmodel</string>
+            <string name="Source"><![CDATA[-- First-person sledgehammer. One spring drives float, camera sway and the swing.
+local Players = game:GetService("Players")
+local RunService = game:GetService("RunService")
+
+local Viewmodel = {}
+
+-- poses are relative to the camera, pivoting at the grip
+local REST_POS, REST_ROT = Vector3.new(0.85, -1.6, -1.45), Vector3.new(-0.12, 0, 0)
+local WIND_POS, WIND_ROT = Vector3.new(1, -1.25, -1.1), Vector3.new(0.6, -0.15, -0.2)
+local HIT_POS, HIT_ROT = Vector3.new(0.3, -0.85, -2), Vector3.new(-1.45, 0.1, 0.1)
+local WINDUP, STRIKE_END = 0.16, 0.42
+local tool = require(script.Parent.ToolData)[1]
+local HEAD = CFrame.new(tool.tip)
+
+local function toCFrame(position, rotation)
+	return CFrame.new(position) * CFrame.fromOrientation(rotation.X, rotation.Y, rotation.Z)
+end
+
+function Viewmodel.new(onHit)
+	local model = Instance.new("Model")
+	local parts = {}
+	local function add(size, offset, material, color)
+		local p = Instance.new("Part")
+		p.Anchored, p.CanCollide, p.CanQuery, p.CanTouch, p.CastShadow = true, false, false, false, false
+		p.Size, p.Material, p.Color = size, material, color
+		p.Parent = model
+		parts[p] = offset
+	end
+	-- generate the tool voxel by voxel from its data
+	local size = tool.voxelSize
+	local shades = Random.new(3)
+	for _, block in tool.blocks do
+		local lo, hi = block.min, block.max
+		for x = lo.X, hi.X do
+			for y = lo.Y, hi.Y do
+				for z = lo.Z, hi.Z do
+					local sideX, sideY = x == lo.X or x == hi.X, y == lo.Y or y == hi.Y
+					local atEnd = z == lo.Z or z == hi.Z
+					if (block.hollow and not (sideX or sideY or atEnd)) or (block.rounded and sideX and sideY) then
+						continue
+					end
+					local color = atEnd and block.ends or block.color
+					local shade = shades:NextNumber(0.9, 1.08)
+					local position = (block.origin or Vector3.zero) + Vector3.new(x, y, z) * size
+					add(Vector3.one * size, CFrame.new(position), Enum.Material.SmoothPlastic,
+						Color3.new(color.R * shade, color.G * shade, color.B * shade))
+				end
+			end
+		end
+	end
+
+	local list, offsets, frames = {}, {}, {}
+	for p, offset in parts do
+		table.insert(list, p)
+		table.insert(offsets, offset)
+	end
+
+	local params = RaycastParams.new()
+	params.FilterType = Enum.RaycastFilterType.Exclude
+	params.RespectCanCollide = true
+
+	local position, velocity = REST_POS, Vector3.zero
+	local rotation, spin = REST_ROT, Vector3.zero
+	local swingStart, struck = nil, false
+	local lastCamera
+	local visible = true
+
+	-- does the hammer head, seen from the eye, reach into something solid?
+	local function blocked(camera, atPosition, atRotation)
+		local head = camera.CFrame * toCFrame(atPosition, atRotation) * HEAD
+		local direction = head.Position - camera.CFrame.Position
+		return workspace:Raycast(camera.CFrame.Position, direction + direction.Unit * 0.4, params)
+	end
+
+	RunService:BindToRenderStep("FrameworkViewmodel", Enum.RenderPriority.Camera.Value + 1, function(dt)
+		local camera = workspace.CurrentCamera
+		model.Parent = visible and camera or nil
+		if not visible then
+			lastCamera, swingStart = nil, nil
+			position, rotation, velocity, spin = REST_POS, REST_ROT, Vector3.zero, Vector3.zero
+			return
+		end
+		dt = math.min(dt, 1 / 20)
+		local character = Players.LocalPlayer.Character
+		params.FilterDescendantsInstances = { character }
+
+		-- how fast the camera is turning
+		local turnX, turnY = 0, 0
+		if lastCamera then
+			local x, y = lastCamera:ToObjectSpace(camera.CFrame):ToOrientation()
+			turnX, turnY = x / dt, y / dt
+		end
+		lastCamera = camera.CFrame
+
+		local now = os.clock()
+		local root = character and character:FindFirstChild("HumanoidRootPart")
+		local speed = root and Vector3.new(root.AssemblyLinearVelocity.X, 0, root.AssemblyLinearVelocity.Z).Magnitude or 0
+		local walk = math.clamp(speed / 16, 0, 1.3)
+
+		local goalPosition, goalRotation = REST_POS, REST_ROT
+		local stiffness, damping = 110, 15
+		local age = swingStart and now - swingStart
+		if age and age >= 0.6 then
+			swingStart, age = nil, nil
+		end
+		-- the strike met nothing: it may still be pressed against or inside something
+		if age and not struck and age >= STRIKE_END then
+			struck = true
+			local point = camera.CFrame.Position + camera.CFrame.LookVector * 1.5
+			local overlap = OverlapParams.new()
+			overlap.FilterType = Enum.RaycastFilterType.Exclude
+			overlap.FilterDescendantsInstances = { character }
+			overlap.RespectCanCollide = true
+			if #workspace:GetPartBoundsInRadius(point, 2, overlap) > 0 then
+				onHit(point)
+			end
+		end
+		local striking = age ~= nil and not struck and age >= WINDUP and age < STRIKE_END
+		if striking then
+			goalPosition, goalRotation = HIT_POS, HIT_ROT
+			stiffness, damping = 320, 24
+		elseif age and not struck and age < WINDUP then
+			goalPosition, goalRotation = WIND_POS, WIND_ROT
+			stiffness, damping = 260, 28
+		end
+
+		-- float, walk bob and sway are layered onto whatever the current goal is
+		goalPosition += Vector3.new(
+			math.cos(now * 0.9) * 0.025 + math.sin(now * 7) * 0.05 * walk + math.clamp(turnY * 0.06, -0.3, 0.3),
+			math.sin(now * 1.6) * 0.045 - math.abs(math.cos(now * 7)) * 0.07 * walk + math.clamp(-turnX * 0.05, -0.25, 0.25),
+			0
+		)
+		goalRotation += Vector3.new(
+			math.sin(now * 1.3) * 0.015 + math.clamp(-turnX * 0.05, -0.25, 0.25),
+			math.clamp(-turnY * 0.06, -0.3, 0.3),
+			math.sin(now * 1.1) * 0.02 + math.clamp(turnY * 0.05, -0.25, 0.25)
+		)
+
+		local steps = math.ceil(dt * 120)
+		local h = dt / steps
+		for _ = 1, steps do
+			velocity += ((goalPosition - position) * stiffness - velocity * damping) * h
+			spin += ((goalRotation - rotation) * stiffness - spin * damping) * h
+			local nextPosition, nextRotation = position + velocity * h, rotation + spin * h
+			local contact = striking and blocked(camera, nextPosition, nextRotation)
+			if contact then
+				-- damage lands where the crosshair points, if that is in reach
+				local aim = workspace:Raycast(camera.CFrame.Position, camera.CFrame.LookVector * 6, params)
+				onHit((aim or contact).Position)
+				-- stop short of the surface and rebound
+				struck, striking = true, false
+				velocity, spin = velocity * -0.35, spin * -0.35
+				goalPosition, goalRotation = REST_POS, REST_ROT
+				stiffness, damping = 110, 11
+			else
+				position, rotation = nextPosition, nextRotation
+			end
+		end
+
+		-- outside a swing, pull the hammer back rather than poke it through walls
+		local retract = 0
+		if not swingStart then
+			local result = blocked(camera, position, rotation)
+			if result then
+				local head = (toCFrame(position, rotation) * HEAD).Position
+				retract = math.clamp(head.Magnitude + 0.4 - result.Distance, 0, 1.2)
+			end
+		end
+
+		local base = camera.CFrame * toCFrame(position + Vector3.new(0, 0, retract), rotation)
+		for i, offset in offsets do
+			frames[i] = base * offset
+		end
+		workspace:BulkMoveTo(list, frames, Enum.BulkMoveMode.FireCFrameChanged)
+	end)
+
+	return {
+		swing = function()
+			if visible and not swingStart then
+				swingStart, struck = os.clock(), false
+			end
+		end,
+		setVisible = function(value)
+			visible = value
+		end,
+	}
+end
+
+return Viewmodel
+]]></string>
+          </Properties>
+        </Item>
+        <Item class="ModuleScript" referent="77">
+          <Properties>
+            <string name="Name">Focus</string>
+            <string name="Source"><![CDATA[-- Autofocus depth of field that behaves like a thin lens: the wider the aperture
+-- and the closer the subject, the blurrier everything else gets.
+local Players = game:GetService("Players")
+local RunService = game:GetService("RunService")
+local UserInputService = game:GetService("UserInputService")
+
+local LENSES = {
+	{ name = "f/2.8", aperture = 6 },
+	{ name = "f/1.4", aperture = 14 },
+	{ name = "DOF OFF", aperture = 0 },
+	{ name = "f/5.6", aperture = 3 },
+}
+local MAX_DISTANCE = 200
+
+local Focus = {}
+
+function Focus.new(config)
+	local player = Players.LocalPlayer
+	local effect = Instance.new("DepthOfFieldEffect")
+	local lens, distance = 1, 40
+
+	local params = RaycastParams.new()
+	params.FilterType = Enum.RaycastFilterType.Exclude
+
+	local gui = Instance.new("ScreenGui")
+	gui.Name = "Lens"
+	gui.ResetOnSpawn = false
+	local button = Instance.new("TextButton")
+	button.AnchorPoint = Vector2.new(1, 0)
+	button.Position = UDim2.new(1, -12, 0, 12)
+	button.Size = UDim2.fromOffset(92, 34)
+	button.BackgroundColor3 = config.Panel
+	button.BackgroundTransparency = 0.35
+	button.TextColor3 = config.Accent
+	button.Font = Enum.Font.GothamBold
+	button.TextSize = 14
+	button.Text = LENSES[lens].name
+	Instance.new("UICorner").Parent = button
+	button.Parent = gui
+	gui.Parent = player:WaitForChild("PlayerGui")
+
+	local function cycle()
+		lens = lens % #LENSES + 1
+		button.Text = LENSES[lens].name
+	end
+	button.Activated:Connect(cycle)
+	UserInputService.InputBegan:Connect(function(input, processed)
+		if not processed and input.KeyCode == Enum.KeyCode.F then
+			cycle()
+		end
+	end)
+
+	RunService:BindToRenderStep("FrameworkFocus", Enum.RenderPriority.Camera.Value + 2, function(dt)
+		local camera = workspace.CurrentCamera
+		local aperture = LENSES[lens].aperture
+		effect.Parent = camera
+		effect.Enabled = aperture > 0
+
+		params.FilterDescendantsInstances = { player.Character }
+		local hit = workspace:Raycast(camera.CFrame.Position, camera.CFrame.LookVector * MAX_DISTANCE, params)
+		local target = hit and math.max(hit.Distance, 3) or MAX_DISTANCE
+		-- ease in log space so near and far refocus at the same pace
+		distance *= (target / distance) ^ (1 - math.exp(-7 * dt))
+
+		effect.FocusDistance = distance
+		effect.InFocusRadius = math.clamp(distance * 3 / math.max(aperture, 1), 2, 50)
+		effect.FarIntensity = math.clamp(aperture / distance, 0.04, 0.75)
+		-- kept low so the hammer stays readable
+		effect.NearIntensity = math.clamp(aperture * 0.012, 0, 0.18)
+	end)
+end
+
+return Focus
+]]></string>
+          </Properties>
+        </Item>
+        <Item class="ModuleScript" referent="78">
+          <Properties>
+            <string name="Name">Mesh</string>
+            <string name="Source"><![CDATA[-- Voxel maths shared by the server and the client's prediction, so both carve the same hole.
+local Mesh = {}
+
+Mesh.RADIUS = 2.3
+Mesh.TOUGHNESS = {
+	[Enum.Material.Glass] = 2,
+	[Enum.Material.Wood] = 1.2,
+	[Enum.Material.Grass] = 1.2,
+	[Enum.Material.Concrete] = 0.8,
+	[Enum.Material.Metal] = 0.55,
+	[Enum.Material.CorrodedMetal] = 0.6,
+}
+
+local function index(c, x, y, z)
+	return x + c.nx * (y + c.ny * z) + 1
+end
+Mesh.index = index
+
+-- position of a point, given in voxel units from the chunk's minimum corner
+function Mesh.localPoint(c, x, y, z)
+	return Vector3.new(x, y, z) * c.cell - c.size / 2
+end
+
+function Mesh.style(part, c)
+	part.Anchored = true
+	part.Material = c.material
+	part.Color = c.color
+	part.Transparency = c.transparency
+	part.Reflectance = c.reflectance
+	part.TopSurface = Enum.SurfaceType.Smooth
+	part.BottomSurface = Enum.SurfaceType.Smooth
+end
+
+function Mesh.makeBox(c, box)
+	local x, y, z, w, h, d = table.unpack(box)
+	local part = Instance.new("Part")
+	Mesh.style(part, c)
+	part.Size = Vector3.new(w, h, d) * c.cell
+	part.CFrame = c.cframe * CFrame.new(Mesh.localPoint(c, x + w / 2, y + h / 2, z + d / 2))
+	return part
+end
+
+-- merge filled cells into as few boxes as possible: {x, y, z, width, height, depth}
+function Mesh.greedy(c)
+	local used, boxes = {}, {}
+	local function free(x, y, z)
+		local i = index(c, x, y, z)
+		return c.cells[i] and not used[i]
+	end
+	local function rowFree(x, y, z, w)
+		for i = x, x + w - 1 do
+			if not free(i, y, z) then
+				return false
+			end
+		end
+		return true
+	end
+	for z = 0, c.nz - 1 do
+		for y = 0, c.ny - 1 do
+			for x = 0, c.nx - 1 do
+				if free(x, y, z) then
+					local w, h, d = 1, 1, 1
+					while x + w < c.nx and free(x + w, y, z) do
+						w += 1
+					end
+					while y + h < c.ny and rowFree(x, y + h, z, w) do
+						h += 1
+					end
+					while z + d < c.nz do
+						local fits = true
+						for j = y, y + h - 1 do
+							fits = fits and rowFree(x, j, z + d, w)
+						end
+						if not fits then
+							break
+						end
+						d += 1
+					end
+					for k = z, z + d - 1 do
+						for j = y, y + h - 1 do
+							for i = x, x + w - 1 do
+								used[index(c, i, j, k)] = true
+							end
+						end
+					end
+					table.insert(boxes, { x, y, z, w, h, d })
+				end
+			end
+		end
+	end
+	return boxes
+end
+
+function Mesh.reach(c)
+	return Mesh.RADIUS * (Mesh.TOUGHNESS[c.material] or 1)
+end
+
+function Mesh.near(c, hit)
+	local p = c.cframe:PointToObjectSpace(hit)
+	local half = c.size / 2
+	return (p - p:Max(-half):Min(half)).Magnitude <= Mesh.reach(c)
+end
+
+-- removes voxels around the hit and returns their local centres. Same seed, same hole.
+function Mesh.carve(c, hit, seed)
+	local removed = {}
+	if not Mesh.near(c, hit) then
+		return removed
+	end
+	local random = Random.new(seed + c.id * 7919)
+	local reach, p = Mesh.reach(c), c.cframe:PointToObjectSpace(hit)
+	for z = 0, c.nz - 1 do
+		for y = 0, c.ny - 1 do
+			for x = 0, c.nx - 1 do
+				local limit = reach * random:NextNumber(0.75, 1.15) -- ragged edge
+				local i = index(c, x, y, z)
+				if not c.cells or c.cells[i] then
+					local centre = Mesh.localPoint(c, x + 0.5, y + 0.5, z + 0.5)
+					if (centre - p).Magnitude <= limit then
+						c.cells = c.cells or table.create(c.nx * c.ny * c.nz, true)
+						c.cells[i] = false
+						table.insert(removed, centre)
+					end
+				end
+			end
+		end
+	end
+	return removed
+end
+
+Mesh.BIG = 8 -- clumps this large become real rubble on the server
+
+-- splits removed voxels into single bits and larger lumps. Same seed, same split.
+function Mesh.clumps(c, removed, seed)
+	local random = Random.new(seed + c.id * 31)
+	local left, order = {}, {}
+	for _, centre in removed do
+		local at = (centre + c.size / 2) / c.cell
+		local x, y, z = math.floor(at.X), math.floor(at.Y), math.floor(at.Z)
+		left[index(c, x, y, z)] = true
+		table.insert(order, { x, y, z })
+	end
+	for i = #order, 2, -1 do
+		local j = random:NextInteger(1, i)
+		order[i], order[j] = order[j], order[i]
+	end
+	local clumps = {}
+	for _, start in order do
+		if not left[index(c, start[1], start[2], start[3])] then
+			continue
+		end
+		local roll = random:NextNumber()
+		local span = roll < 0.5 and 1 or roll < 0.72 and 2 or roll < 0.9 and 3 or 5
+		local mask, count, sum = {}, 0, Vector3.zero
+		for z = start[3], math.min(c.nz, start[3] + span) - 1 do
+			for y = start[2], math.min(c.ny, start[2] + span) - 1 do
+				for x = start[1], math.min(c.nx, start[1] + span) - 1 do
+					local i = index(c, x, y, z)
+					if left[i] then
+						left[i] = nil
+						mask[i] = true
+						count += 1
+						sum += Mesh.localPoint(c, x + 0.5, y + 0.5, z + 0.5)
+					end
+				end
+			end
+		end
+		table.insert(clumps, { mask = mask, count = count, span = span, centre = sum / count })
+	end
+	return clumps
+end
+
+return Mesh
+]]></string>
+          </Properties>
+        </Item>
+        <Item class="ModuleScript" referent="79">
+          <Properties>
+            <string name="Name">Predict</string>
+            <string name="Source"><![CDATA[-- Draws the hammer's damage straight away, then steps aside when the server's version arrives.
+local CollectionService = game:GetService("CollectionService")
+local DebrisService = game:GetService("Debris")
+
+local Mesh = require(script.Parent.Mesh)
+
+local PIECES, SHARE, TIMEOUT = 24, 0.4, 1.5
+
+local Predict = {}
+local debris
+
+local function read(instance, position)
+	local look = instance:IsA("BasePart") and instance or instance:FindFirstChildWhichIsA("BasePart")
+	local count = instance:GetAttribute("Count")
+	if not look or not count then
+		return nil
+	end
+	local c = {
+		id = instance:GetAttribute("Id"), nx = count.X, ny = count.Y, nz = count.Z,
+		cell = instance:GetAttribute("Cell"), cframe = instance:GetAttribute("Frame"),
+		material = look.Material, color = look.Color,
+		transparency = look.Transparency, reflectance = look.Reflectance,
+	}
+	c.size = count * c.cell
+	-- skip distant chunks before decoding their voxels
+	if not Mesh.near(c, position) then
+		return nil
+	end
+	local bits = instance:GetAttribute("Cells")
+	if bits ~= "" then
+		c.cells = {}
+		for i = 1, #bits do
+			c.cells[i] = string.byte(bits, i) == 49
+		end
+	end
+	return c
+end
+
+local function setHidden(instance, hidden)
+	local list = instance:GetDescendants()
+	table.insert(list, instance)
+	for _, part in list do
+		if part:IsA("BasePart") then
+			part.LocalTransparencyModifier = hidden and 1 or 0
+			part.CanCollide = not hidden
+			part.CanQuery = not hidden
+		end
+	end
+end
+
+local function throw(c, centre, hit, direction, random, span)
+	local part = Instance.new("Part")
+	Mesh.style(part, c)
+	part.Anchored = false
+	part.CanQuery, part.CanTouch = false, false
+	part.Size = c.cell * math.min(span, 2) * random:NextNumber(0.6, 1)
+	part.CFrame = c.cframe * CFrame.new(centre)
+	local away = part.Position - hit
+	away = away.Magnitude > 0.05 and away.Unit or -direction
+	part.AssemblyLinearVelocity = away * random:NextNumber(8, 18) - direction * 6 + Vector3.new(0, random:NextNumber(4, 12), 0)
+	part.AssemblyAngularVelocity = random:NextUnitVector() * 8
+	part.Parent = debris
+	DebrisService:AddItem(part, random:NextNumber(6, 8))
+end
+
+local function preview(instance, c)
+	local model = Instance.new("Model")
+	model.Name = "Predicted"
+	for _, box in Mesh.greedy(c) do
+		Mesh.makeBox(c, box).Parent = model
+	end
+	setHidden(instance, true)
+	model.Parent = workspace
+
+	local connection
+	local function finish()
+		if connection then
+			connection:Disconnect()
+			connection = nil
+			model:Destroy()
+		end
+	end
+	connection = instance.AncestryChanged:Connect(function()
+		task.defer(finish)
+	end)
+	-- the server never confirmed it: put the original back
+	task.delay(TIMEOUT, function()
+		if connection then
+			setHidden(instance, false)
+			finish()
+		end
+	end)
+end
+
+function Predict.hit(position, direction, seed)
+	if not debris then
+		debris = Instance.new("Folder")
+		debris.Name = "LocalDebris"
+		debris.Parent = workspace
+	end
+	local random = Random.new(seed)
+	local budget = PIECES
+	for _, instance in CollectionService:GetTagged("VoxelChunk") do
+		local c = read(instance, position)
+		if not c then
+			continue
+		end
+		local removed = Mesh.carve(c, position, seed)
+		if #removed == 0 then
+			continue
+		end
+		for _, clump in Mesh.clumps(c, removed, seed) do
+			-- big lumps come from the server so they stay and can be broken
+			if clump.count < Mesh.BIG and budget > 0 and random:NextNumber() < SHARE then
+				budget -= 1
+				throw(c, clump.centre, position, direction, random, clump.span)
+			end
+		end
+		preview(instance, c)
+	end
+end
+
+return Predict
+]]></string>
+          </Properties>
+        </Item>
+        <Item class="ModuleScript" referent="80">
+          <Properties>
+            <string name="Name">Sounds</string>
+            <string name="Source"><![CDATA[-- Impact sounds, chosen by the material that was struck.
+local ContentProvider = game:GetService("ContentProvider")
+local DebrisService = game:GetService("Debris")
+local Players = game:GetService("Players")
+
+local GRASS = "rbxassetid://138157417086550"
+local STONE = "rbxassetid://129958081424108"
+
+local BY_MATERIAL = {}
+for _, material in { Enum.Material.Grass, Enum.Material.LeafyGrass } do
+	BY_MATERIAL[material] = GRASS
+end
+for _, material in {
+	Enum.Material.Brick, Enum.Material.Concrete, Enum.Material.Cobblestone, Enum.Material.Slate,
+	Enum.Material.Rock, Enum.Material.Granite, Enum.Material.Marble, Enum.Material.Pavement,
+	Enum.Material.Limestone, Enum.Material.Sandstone, Enum.Material.Basalt, Enum.Material.Pebble,
+	Enum.Material.Asphalt,
+} do
+	BY_MATERIAL[material] = STONE
+end
+
+task.spawn(function()
+	ContentProvider:PreloadAsync({ GRASS, STONE })
+end)
+
+local Sounds = {}
+
+-- call before the damage is predicted, while the struck part is still there
+function Sounds.impact(position)
+	local params = OverlapParams.new()
+	params.FilterType = Enum.RaycastFilterType.Exclude
+	params.FilterDescendantsInstances = { Players.LocalPlayer.Character }
+	params.RespectCanCollide = true
+
+	for _, part in workspace:GetPartBoundsInRadius(position, 0.5, params) do
+		local id = BY_MATERIAL[part.Material]
+		if id then
+			local point = Instance.new("Attachment")
+			point.Parent = workspace.Terrain
+			point.WorldPosition = position
+
+			local sound = Instance.new("Sound")
+			sound.SoundId = id
+			sound.PlaybackSpeed = 0.92 + math.random() * 0.16
+			sound.RollOffMinDistance = 10
+			sound.RollOffMaxDistance = 120
+			sound.Parent = point
+			sound:Play()
+			DebrisService:AddItem(point, 5)
+			return
+		end
+	end
+end
+
+return Sounds
+]]></string>
+          </Properties>
+        </Item>
+        <Item class="ModuleScript" referent="81">
+          <Properties>
+            <string name="Name">ToolData</string>
+            <string name="Source"><![CDATA[-- Voxel data for every tool. Positions are in voxel units relative to the grip.
+--   min, max  corners of a block of voxels
+--   origin    stud offset of the block from the grip
+--   ends      colour of the two end layers along Z
+--   hollow    only the outer shell is generated
+--   rounded   trims the long edges
+local wood, grip = Color3.fromRGB(156, 104, 56), Color3.fromRGB(58, 44, 36)
+local steel, face = Color3.fromRGB(66, 68, 72), Color3.fromRGB(128, 130, 132)
+
+return {
+	{
+		name = "SLEDGE",
+		voxelSize = 0.09,
+		tip = Vector3.new(0, 1.55, 0), -- striking head, used for wall contact
+		blocks = {
+			{ min = Vector3.new(-0.5, -3, -0.5), max = Vector3.new(0.5, 2, 0.5), color = grip },
+			{ min = Vector3.new(-0.5, 3, -0.5), max = Vector3.new(0.5, 16, 0.5), color = wood },
+			{
+				min = Vector3.new(-2, -2, -4), max = Vector3.new(2, 2, 4), origin = Vector3.new(0, 1.55, 0),
+				color = steel, ends = face, hollow = true, rounded = true,
+			},
+		},
+	},
+}
+]]></string>
+          </Properties>
+        </Item>
+      </Item>
+      <Item class="Folder" referent="82">
+        <Properties>
+          <string name="Name">Server</string>
+        </Properties>
+        <Item class="ModuleScript" referent="83">
+          <Properties>
+            <string name="Name">Graphics</string>
+            <string name="Source"><![CDATA[-- Warm low sun, cool shadows, soft haze and slightly muted colour.
+local Lighting = game:GetService("Lighting")
+
+local function make(className, props)
+	local object = Instance.new(className)
+	for key, value in props do
+		object[key] = value
+	end
+	object.Parent = Lighting
+end
+
+local Graphics = {}
+
+function Graphics.apply()
+	Lighting:ClearAllChildren()
+	Lighting.ClockTime = 15.6
+	Lighting.GeographicLatitude = 30
+	Lighting.Brightness = 2.6
+	Lighting.ExposureCompensation = 0.05
+	Lighting.Ambient = Color3.fromRGB(58, 62, 72)
+	Lighting.OutdoorAmbient = Color3.fromRGB(112, 122, 140)
+	Lighting.ColorShift_Top = Color3.fromRGB(255, 222, 180)
+	Lighting.EnvironmentDiffuseScale = 1
+	Lighting.EnvironmentSpecularScale = 0.6
+	Lighting.GlobalShadows = true
+	Lighting.ShadowSoftness = 0.08
+
+	make("Sky", { SunAngularSize = 9 })
+	make("Atmosphere", {
+		Density = 0.32, Offset = 0.15, Haze = 1.8, Glare = 0.6,
+		Color = Color3.fromRGB(203, 204, 200), Decay = Color3.fromRGB(150, 130, 112),
+	})
+	make("BloomEffect", { Intensity = 0.45, Size = 32, Threshold = 1.45 })
+	make("SunRaysEffect", { Intensity = 0.06, Spread = 0.6 })
+	make("ColorCorrectionEffect", {
+		Contrast = 0.15, Saturation = -0.08, TintColor = Color3.fromRGB(255, 243, 225),
+	})
+end
+
+return Graphics
+]]></string>
+          </Properties>
+        </Item>
+        <Item class="ModuleScript" referent="84">
+          <Properties>
+            <string name="Name">World</string>
+            <string name="Source"><![CDATA[-- Test yard, used only when the place has no Map model.
+local World = {}
+
+local folder
+
+local function part(size, cframe, material, color, shape)
+	local p = Instance.new(shape or "Part")
+	p.Anchored = true
+	p.Size = size
+	p.CFrame = cframe
+	p.Material = material
+	p.Color = color
+	p.TopSurface = Enum.SurfaceType.Smooth
+	p.BottomSurface = Enum.SurfaceType.Smooth
+	p.Parent = folder
+	return p
+end
+
+local function box(x, y, z, sx, sy, sz, material, color)
+	-- y is the height of the bottom face
+	return part(Vector3.new(sx, sy, sz), CFrame.new(x, y + sy / 2, z), material, color)
+end
+
+-- hollow shell, so breaking a wall reveals the inside
+local function building(x, z, width, height, depth, color)
+	local brick = Enum.Material.Brick
+	box(x, 0, z + depth / 2 - 0.5, width, height, 1, brick, color)
+	box(x, 0, z - depth / 2 + 0.5, width, height, 1, brick, color)
+	box(x - width / 2 + 0.5, 0, z, 1, height, depth - 2, brick, color)
+	box(x + width / 2 - 0.5, 0, z, 1, height, depth - 2, brick, color)
+	for level = 12, height - 6, 12 do
+		box(x, level, z, width - 2, 1, depth - 2, Enum.Material.Wood, Color3.fromRGB(132, 96, 64))
+	end
+	box(x, height, z, width + 2, 1, depth + 2, Enum.Material.Concrete, Color3.fromRGB(92, 90, 88))
+	for row = 5, height - 6, 9 do
+		for column = -width / 2 + 5, width / 2 - 5, 8 do
+			box(x + column, row, z + depth / 2 + 0.15, 4, 5, 0.3, Enum.Material.Glass, Color3.fromRGB(48, 62, 72))
+		end
+	end
+end
+
+local function conifer(x, z, scale)
+	box(x, 0, z, 1.4 * scale, 4 * scale, 1.4 * scale, Enum.Material.Wood, Color3.fromRGB(82, 60, 44))
+	for i = 0, 4 do
+		local w = (8 - i * 1.5) * scale
+		box(x, (3 + i * 2) * scale, z, w, 2.1 * scale, w, Enum.Material.Grass, Color3.fromRGB(52, 74, 48))
+	end
+end
+
+function World.build()
+	-- a Model named "Map" built in Studio replaces the test yard
+	local custom = workspace:FindFirstChild("Map")
+	if custom then
+		return custom
+	end
+
+	local baseplate = workspace:FindFirstChild("Baseplate")
+	if baseplate then
+		baseplate:Destroy()
+	end
+	for _, child in workspace:GetChildren() do
+		if child:IsA("SpawnLocation") then
+			child:Destroy()
+		end
+	end
+
+	local ground = Instance.new("Folder")
+	ground.Name = "Yard"
+	ground.Parent = workspace
+	local map = Instance.new("Model")
+	map.Name = "Map"
+	map.Parent = workspace
+
+	-- ground stays solid
+	folder = ground
+	box(0, -4, 0, 320, 4, 320, Enum.Material.Ground, Color3.fromRGB(122, 104, 80))
+	box(0, 0, 0, 30, 0.1, 320, Enum.Material.Asphalt, Color3.fromRGB(86, 84, 82))
+	box(-62, 0, -20, 80, 0.15, 90, Enum.Material.Concrete, Color3.fromRGB(150, 146, 138))
+
+	folder = map
+	building(-62, -40, 48, 34, 28, Color3.fromRGB(150, 78, 58))
+	building(58, -18, 36, 25, 30, Color3.fromRGB(176, 150, 112))
+
+	local containers = { Color3.fromRGB(168, 62, 44), Color3.fromRGB(48, 92, 118), Color3.fromRGB(190, 146, 52) }
+	for i, color in containers do
+		box(30 + (i % 2) * 2, (i == 3) and 8 or 0, 34 + (i % 2) * 11, 20, 8, 8, Enum.Material.CorrodedMetal, color)
+	end
+
+	local random = Random.new(7)
+	for z = -150, 150, 17 do
+		for _, side in { -1, 1 } do
+			conifer(side * random:NextNumber(105, 148), z + random:NextNumber(-5, 5), random:NextNumber(0.9, 1.8))
+		end
+	end
+
+	folder = ground
+	local spawnPoint = Instance.new("SpawnLocation")
+	spawnPoint.Anchored = true
+	spawnPoint.Size = Vector3.new(8, 1, 8)
+	spawnPoint.CFrame = CFrame.new(0, -0.5, 60)
+	spawnPoint.Transparency = 1
+	spawnPoint.CanCollide = false
+	spawnPoint.Parent = folder
+
+	return map
+end
+
+return World
+]]></string>
+          </Properties>
+        </Item>
+        <Item class="ModuleScript" referent="85">
+          <Properties>
+            <string name="Name">Voxel</string>
+            <string name="Source"><![CDATA[-- Turns the Block parts of a map into destructible voxel chunks.
+-- An untouched chunk is one Part. A damaged chunk is greedy-meshed and unioned.
+local GeometryService = game:GetService("GeometryService")
+local DebrisService = game:GetService("Debris")
+local Players = game:GetService("Players")
+local CollectionService = game:GetService("CollectionService")
+
+local Mesh = require(script.Parent.Parent.Client.Mesh)
+local RADIUS, TOUGHNESS, greedy, index = Mesh.RADIUS, Mesh.TOUGHNESS, Mesh.greedy, Mesh.index
+local localPoint, style, makeBox = Mesh.localPoint, Mesh.style, Mesh.makeBox
+
+local VOXEL = 0.75 -- target voxel edge in studs
+local CHUNK = 10 -- voxels per chunk edge
+local DEBRIS_SHARE = 0.4 -- the rest of the broken voxels simply vanish
+local DEBRIS_PER_HIT, DEBRIS_LIMIT, DEBRIS_LIFE = 24, 160, 9
+local RUBBLE_LIMIT = 1200 -- rubble parts kept before the oldest scraps are cleared
+local LUMPS_PER_HIT = 5
+local CRUMB = 6 -- loose pieces smaller than this just vanish
+
+local Voxel = {}
+local chunks = {}
+local random = Random.new()
+local debrisFolder
+local liveDebris = 0
+local rubbleCell = setmetatable({}, { __mode = "k" }) -- voxel size of fallen parts
+local voxelFolder
+local mapFloor = math.huge
+
+local function loose(c, boxes)
+	local model = Instance.new("Model")
+	for _, box in boxes do
+		makeBox(c, box).Parent = model
+	end
+	return model
+end
+
+-- what a client needs to predict the next hit on this chunk
+local function publish(c)
+	local instance = c.instance
+	local bits = ""
+	if c.cells then
+		local list = table.create(c.nx * c.ny * c.nz)
+		for i = 1, c.nx * c.ny * c.nz do
+			list[i] = c.cells[i] and "1" or "0"
+		end
+		bits = table.concat(list)
+	end
+	instance:SetAttribute("Id", c.id)
+	instance:SetAttribute("Count", Vector3.new(c.nx, c.ny, c.nz))
+	instance:SetAttribute("Cell", c.cell)
+	instance:SetAttribute("Frame", c.cframe)
+	instance:SetAttribute("Cells", bits)
+	CollectionService:AddTag(instance, "VoxelChunk")
+end
+
+local function show(c, instance)
+	c.instance:Destroy()
+	instance.Name = "Chunk"
+	c.instance = instance
+	publish(c)
+	instance.Parent = c.folder
+end
+
+local function build(c, boxes)
+	if #boxes == 0 then
+		return nil
+	end
+	local made = {}
+	for _, box in boxes do
+		table.insert(made, makeBox(c, box))
+	end
+	if #made == 1 then
+		return made[1]
+	end
+	local main = table.remove(made, 1)
+	local ok, result = pcall(function()
+		return GeometryService:UnionAsync(main, made, {
+			CollisionFidelity = Enum.CollisionFidelity.PreciseConvexDecomposition,
+			SplitApart = false,
+		})
+	end)
+	if ok and result[1] then
+		local union = result[1]
+		style(union, c)
+		union.UsePartColor = true
+		main:Destroy()
+		for _, part in made do
+			part:Destroy()
+		end
+		return union
+	end
+	-- union failed: keep loose boxes
+	main:Destroy()
+	for _, part in made do
+		part:Destroy()
+	end
+	return loose(c, boxes)
+end
+
+-- Removed voxels disappear immediately so nothing lingers in mid-air or blocks
+-- falling pieces. The union (which yields) replaces the loose boxes when ready.
+local function refresh(c)
+	c.version += 1
+	c.comps = nil
+	local boxes = greedy(c)
+	if #boxes == 0 then
+		c.dead = true
+		c.instance:Destroy()
+		return
+	end
+	show(c, loose(c, boxes))
+	if c.busy or #boxes == 1 then
+		return
+	end
+	c.busy = true
+	task.spawn(function()
+		while not c.dead do
+			local version = c.version
+			local new = build(c, greedy(c))
+			if version == c.version then
+				show(c, new)
+				break
+			end
+			new:Destroy()
+		end
+		c.busy = false
+	end)
+end
+
+local function spawnDebris(c, position, size, hit, direction)
+	if liveDebris >= DEBRIS_LIMIT then
+		return
+	end
+	local part = Instance.new("Part")
+	style(part, c)
+	part.Anchored = false
+	part.CanTouch = false
+	part.Size = size
+	part.CFrame = c.cframe.Rotation + position
+	part.Parent = debrisFolder
+	local away = position - hit
+	away = away.Magnitude > 0.05 and away.Unit or -direction
+	part.AssemblyLinearVelocity = away * random:NextNumber(8, 18) - direction * 6 + Vector3.new(0, random:NextNumber(4, 12), 0)
+	part.AssemblyAngularVelocity = random:NextUnitVector() * 8
+	part:SetNetworkOwner(nil)
+	liveDebris += 1
+	part.Destroying:Once(function()
+		liveDebris -= 1
+	end)
+	DebrisService:AddItem(part, DEBRIS_LIFE + random:NextNumber(0, 2))
+end
+
+local rubble = {} -- oldest first
+
+-- rubble stays in the world; only a very large pile is trimmed, smallest pieces first
+local function track(model)
+	table.insert(rubble, model)
+	local total = 0
+	for i = #rubble, 1, -1 do
+		if rubble[i].Parent then
+			total += #rubble[i]:GetChildren()
+		else
+			table.remove(rubble, i)
+		end
+	end
+	for _, limit in { 4, math.huge } do
+		local i = 1
+		while total > RUBBLE_LIMIT and i < #rubble do
+			local size = #rubble[i]:GetChildren()
+			if size <= limit then
+				total -= size
+				table.remove(rubble, i):Destroy()
+			else
+				i += 1
+			end
+		end
+	end
+end
+
+local function weldTogether(parts)
+	for i = 2, #parts do
+		local weld = Instance.new("WeldConstraint")
+		weld.Part0, weld.Part1 = parts[1], parts[i]
+		weld.Parent = parts[i]
+	end
+end
+
+-- a lump keeps the exact shape of the voxels that broke out
+local function makeLump(c, mask, hit, direction)
+	local model = Instance.new("Model")
+	model.Name = "Rubble"
+	local parts = {}
+	for _, box in greedy({ nx = c.nx, ny = c.ny, nz = c.nz, cells = mask }) do
+		local part = makeBox(c, box)
+		part.Anchored = false
+		part.CanTouch = false
+		part.Parent = model
+		rubbleCell[part] = c.cell
+		table.insert(parts, part)
+	end
+	weldTogether(parts)
+	model.Parent = debrisFolder
+	local away = parts[1].CFrame.Position - hit
+	away = away.Magnitude > 0.05 and away.Unit or -direction
+	parts[1].AssemblyLinearVelocity = away * 10 - direction * 5 + Vector3.new(0, 6, 0)
+	parts[1]:SetNetworkOwner(nil)
+	track(model)
+end
+
+-- axis-aligned bounds of a box in world space
+local function bounds(cframe, size)
+	local r, u, l, h = cframe.RightVector, cframe.UpVector, cframe.LookVector, size / 2
+	local e = Vector3.new(
+		math.abs(r.X) * h.X + math.abs(u.X) * h.Y + math.abs(l.X) * h.Z,
+		math.abs(r.Y) * h.X + math.abs(u.Y) * h.Y + math.abs(l.Y) * h.Z,
+		math.abs(r.Z) * h.X + math.abs(u.Z) * h.Y + math.abs(l.Z) * h.Z
+	)
+	return { min = cframe.Position - e, max = cframe.Position + e }
+end
+
+-- touching across a face counts, touching only along an edge or corner does not
+local function touching(a, b)
+	local x = math.min(a.max.X, b.max.X) - math.max(a.min.X, b.min.X)
+	local y = math.min(a.max.Y, b.max.Y) - math.max(a.min.Y, b.min.Y)
+	local z = math.min(a.max.Z, b.max.Z) - math.max(a.min.Z, b.min.Z)
+	if x < -0.05 or y < -0.05 or z < -0.05 then
+		return false
+	end
+	return (x > 0.05 and 1 or 0) + (y > 0.05 and 1 or 0) + (z > 0.05 and 1 or 0) >= 2
+end
+
+local STEPS = { { 1, 0, 0 }, { -1, 0, 0 }, { 0, 1, 0 }, { 0, -1, 0 }, { 0, 0, 1 }, { 0, 0, -1 } }
+
+-- connected pieces inside one chunk, cached until the chunk changes
+local function components(c)
+	if c.comps then
+		return c.comps
+	end
+	local masks = {}
+	if not c.cells then
+		masks[1] = { count = c.nx * c.ny * c.nz }
+	else
+		local seen = {}
+		for start = 1, c.nx * c.ny * c.nz do
+			if c.cells[start] and not seen[start] then
+				seen[start] = true
+				local mask, queue = { count = 0, cells = {} }, { start }
+				while #queue > 0 do
+					local i = table.remove(queue)
+					mask.cells[i] = true
+					mask.count += 1
+					local n = i - 1
+					local x, y, z = n % c.nx, n // c.nx % c.ny, n // (c.nx * c.ny)
+					for _, d in STEPS do
+						local a, b, e = x + d[1], y + d[2], z + d[3]
+						if a >= 0 and b >= 0 and e >= 0 and a < c.nx and b < c.ny and e < c.nz then
+							local j = index(c, a, b, e)
+							if c.cells[j] and not seen[j] then
+								seen[j] = true
+								table.insert(queue, j)
+							end
+						end
+					end
+				end
+				table.insert(masks, mask)
+			end
+		end
+	end
+	for _, comp in masks do
+		comp.chunk = c
+		comp.boxes = c.cells and greedy({ nx = c.nx, ny = c.ny, nz = c.nz, cells = comp.cells })
+			or { { 0, 0, 0, c.nx, c.ny, c.nz } }
+		comp.bounds = {}
+		for _, box in comp.boxes do
+			local x, y, z, w, h, d = table.unpack(box)
+			local centre = c.cframe * CFrame.new(localPoint(c, x + w / 2, y + h / 2, z + d / 2))
+			table.insert(comp.bounds, bounds(centre, Vector3.new(w, h, d) * c.cell))
+		end
+	end
+	c.comps = masks
+	return masks
+end
+
+local function joined(a, b)
+	for _, p in a.bounds do
+		for _, q in b.bounds do
+			if touching(p, q) then
+				return true
+			end
+		end
+	end
+	return false
+end
+
+-- held up by the ground or any other anchored scenery that is not a voxel chunk
+local function grounded(comp, params)
+	if comp.grounded == nil then
+		comp.grounded = false
+		for _, b in comp.bounds do
+			if b.min.Y <= mapFloor + 0.3 then
+				comp.grounded = true
+				break
+			end
+			local size = b.max - b.min + Vector3.one * 0.2
+			for _, part in workspace:GetPartBoundsInBox(CFrame.new((b.min + b.max) / 2), size, params) do
+				if part.Anchored then
+					comp.grounded = true
+				end
+			end
+			if comp.grounded then
+				break
+			end
+		end
+	end
+	return comp.grounded
+end
+
+-- turn an unsupported set of pieces into one falling assembly
+local function fall(pieces)
+	local total = 0
+	for _, comp in pieces do
+		total += comp.count
+	end
+	local model = Instance.new("Model")
+	model.Name = "Collapsed"
+	local root
+	local changed = {}
+	for _, comp in pieces do
+		local c = comp.chunk
+		if total >= CRUMB then
+			for _, box in comp.boxes do
+				local part = makeBox(c, box)
+				part.Anchored = false
+				part.CanTouch = false
+				part.Parent = model
+				rubbleCell[part] = c.cell
+				if root then
+					local weld = Instance.new("WeldConstraint")
+					weld.Part0, weld.Part1 = root, part
+					weld.Parent = part
+				else
+					root = part
+				end
+			end
+		end
+		if not c.cells then
+			c.cells = table.create(c.nx * c.ny * c.nz, true)
+		end
+		for i = 1, c.nx * c.ny * c.nz do
+			if not comp.cells or comp.cells[i] then
+				c.cells[i] = false
+			end
+		end
+		changed[c] = true
+	end
+	for c in changed do
+		refresh(c)
+	end
+	if root then
+		model.Parent = debrisFolder
+		track(model)
+	end
+end
+
+-- walk outwards from every piece near the damage; no route to the ground means it falls
+local function collapse(near)
+	local exclude = { voxelFolder, debrisFolder }
+	for _, player in Players:GetPlayers() do
+		table.insert(exclude, player.Character)
+	end
+	local params = OverlapParams.new()
+	params.FilterType = Enum.RaycastFilterType.Exclude
+	params.FilterDescendantsInstances = exclude
+	params.RespectCanCollide = true
+
+	local stable, falling = {}, {}
+	for c in near do
+		if c.dead then
+			continue
+		end
+		for _, seed in components(c) do
+			if stable[seed] or falling[seed] then
+				continue
+			end
+			local seen, stack, found, held = { [seed] = true }, { seed }, {}, false
+			while #stack > 0 and not held do
+				local comp = table.remove(stack)
+				table.insert(found, comp)
+				if stable[comp] or grounded(comp, params) then
+					held = true
+					break
+				end
+				-- links are sorted high to low, so the lowest is explored first
+				for _, other in comp.chunk.links do
+					if not other.dead then
+						for _, nextComp in components(other) do
+							if not seen[nextComp] and joined(comp, nextComp) then
+								seen[nextComp] = true
+								table.insert(stack, nextComp)
+							end
+						end
+					end
+				end
+			end
+			if held then
+				for comp in seen do
+					stable[comp] = true
+				end
+			else
+				for _, comp in found do
+					falling[comp] = true
+				end
+				-- collect first, drop after the search so the graph stays unchanged
+				table.insert(falling, found)
+			end
+		end
+	end
+	for _, pieces in ipairs(falling) do
+		fall(pieces)
+	end
+end
+
+-- which chunks touch which, found once after conversion
+local function link()
+	local grid = {}
+	for _, c in chunks do
+		c.links = {}
+		c.bounds = bounds(c.cframe, c.size)
+		mapFloor = math.min(mapFloor, c.bounds.min.Y)
+		local lo, hi = (c.bounds.min - Vector3.one * 0.1) // 8, (c.bounds.max + Vector3.one * 0.1) // 8
+		local tried = {}
+		for x = lo.X, hi.X do
+			for y = lo.Y, hi.Y do
+				for z = lo.Z, hi.Z do
+					local key = x .. "," .. y .. "," .. z
+					grid[key] = grid[key] or {}
+					for _, other in grid[key] do
+						if not tried[other] and touching(c.bounds, other.bounds) then
+							table.insert(c.links, other)
+							table.insert(other.links, c)
+						end
+						tried[other] = true
+					end
+					table.insert(grid[key], c)
+				end
+			end
+		end
+	end
+	for _, c in chunks do
+		table.sort(c.links, function(a, b)
+			return a.cframe.Position.Y > b.cframe.Position.Y
+		end)
+	end
+end
+
+local function damage(c, hit, direction, seed, near, lumps)
+	local removed = Mesh.carve(c, hit, seed)
+	if #removed == 0 then
+		return lumps
+	end
+	refresh(c)
+	for _, clump in Mesh.clumps(c, removed, seed) do
+		if clump.count >= Mesh.BIG and lumps > 0 then
+			lumps -= 1
+			makeLump(c, clump.mask, hit, direction)
+		end
+	end
+	near[c] = true
+	for _, other in c.links do
+		near[other] = true
+	end
+	return lumps
+end
+
+-- fallen sections can be broken too, so nobody stays pinned under one
+local function smash(position, direction, budget)
+	local params = OverlapParams.new()
+	params.FilterType = Enum.RaycastFilterType.Include
+	params.FilterDescendantsInstances = { debrisFolder }
+	local models = {}
+	for _, part in workspace:GetPartBoundsInRadius(position, RADIUS * 2, params) do
+		local cell = rubbleCell[part]
+		if not cell then
+			continue
+		end
+		local count = part.Size / cell
+		local c = {
+			nx = math.round(count.X), ny = math.round(count.Y), nz = math.round(count.Z),
+			cell = cell, size = part.Size, cframe = part.CFrame, material = part.Material,
+			color = part.Color, transparency = part.Transparency, reflectance = part.Reflectance,
+		}
+		c.cells = table.create(c.nx * c.ny * c.nz, true)
+		local reach = RADIUS * (TOUGHNESS[c.material] or 1)
+		local p = c.cframe:PointToObjectSpace(position)
+		local removed = false
+		for z = 0, c.nz - 1 do
+			for y = 0, c.ny - 1 do
+				for x = 0, c.nx - 1 do
+					local centre = localPoint(c, x + 0.5, y + 0.5, z + 0.5)
+					if (centre - p).Magnitude <= reach then
+						c.cells[index(c, x, y, z)] = false
+						removed = true
+						if budget > 0 and random:NextNumber() < DEBRIS_SHARE then
+							budget -= 1
+							spawnDebris(c, c.cframe * centre, c.cell * 0.8, position, direction)
+						end
+					end
+				end
+			end
+		end
+		if removed then
+			local model = part.Parent
+			for _, box in greedy(c) do
+				local piece = makeBox(c, box)
+				piece.Anchored = false
+				piece.CanTouch = false
+				piece.Parent = model
+				rubbleCell[piece] = cell
+			end
+			models[model] = true
+			part:Destroy()
+		end
+	end
+	-- reweld by what still touches, so a severed section comes away on its own
+	for model in models do
+		local loose = model:GetChildren()
+		local frame = loose[1] and loose[1].CFrame
+		local boxes = {}
+		for _, part in loose do
+			part:ClearAllChildren()
+			boxes[part] = bounds(frame:ToObjectSpace(part.CFrame), part.Size)
+		end
+		local first = true
+		while #loose > 0 do
+			local group = { table.remove(loose) }
+			local i = 1
+			while i <= #group do
+				for j = #loose, 1, -1 do
+					if touching(boxes[group[i]], boxes[loose[j]]) then
+						table.insert(group, table.remove(loose, j))
+					end
+				end
+				i += 1
+			end
+			if not first then
+				local separate = Instance.new("Model")
+				separate.Name = "Rubble"
+				for _, part in group do
+					part.Parent = separate
+				end
+				separate.Parent = debrisFolder
+				track(separate)
+			end
+			first = false
+			weldTogether(group)
+		end
+	end
+	return budget
+end
+
+function Voxel.hit(position, direction, seed)
+	smash(position, direction, DEBRIS_PER_HIT)
+	local lumps, near = LUMPS_PER_HIT, {}
+	for i = #chunks, 1, -1 do
+		local c = chunks[i]
+		if c.dead then
+			table.remove(chunks, i)
+		else
+			lumps = damage(c, position, direction, seed, near, lumps)
+		end
+	end
+	collapse(near)
+end
+
+local function convertPart(source, folder)
+	local size = source.Size
+	local count = Vector3.new(
+		math.max(1, math.ceil(size.X / VOXEL - 0.05)),
+		math.max(1, math.ceil(size.Y / VOXEL - 0.05)),
+		math.max(1, math.ceil(size.Z / VOXEL - 0.05))
+	)
+	local cell = size / count
+	for x = 0, count.X - 1, CHUNK do
+		for y = 0, count.Y - 1, CHUNK do
+			for z = 0, count.Z - 1, CHUNK do
+				local nx = math.min(CHUNK, count.X - x)
+				local ny = math.min(CHUNK, count.Y - y)
+				local nz = math.min(CHUNK, count.Z - z)
+				local chunkSize = Vector3.new(nx, ny, nz) * cell
+				local c = {
+					nx = nx, ny = ny, nz = nz, cell = cell, size = chunkSize, folder = folder,
+					cframe = source.CFrame * CFrame.new(Vector3.new(x, y, z) * cell + chunkSize / 2 - size / 2),
+					version = 0, material = source.Material, color = source.Color,
+					transparency = source.Transparency, reflectance = source.Reflectance,
+				}
+				c.id = #chunks + 1
+				c.instance = makeBox(c, { 0, 0, 0, nx, ny, nz })
+				c.instance.Name = "Chunk"
+				publish(c)
+				c.instance.Parent = folder
+				table.insert(chunks, c)
+			end
+		end
+	end
+	source:Destroy()
+end
+
+-- everything the hammer can break
+function Voxel.targets()
+	return { voxelFolder, debrisFolder }
+end
+
+function Voxel.convert(map)
+	debrisFolder = Instance.new("Folder")
+	debrisFolder.Name = "VoxelDebris"
+	debrisFolder.Parent = workspace
+
+	local sources = {}
+	for _, object in map:GetDescendants() do
+		if
+			object.ClassName == "Part"
+			and object.Shape == Enum.PartType.Block
+			and object.Anchored
+			and object.Transparency < 1
+			and #object:GetChildren() == 0
+			and not object:GetAttribute("Indestructible")
+		then
+			table.insert(sources, object)
+		end
+	end
+	local folder = Instance.new("Folder")
+	voxelFolder = folder
+	folder.Name = "Voxels"
+	folder.Parent = map
+	for i, source in sources do
+		convertPart(source, folder)
+		if i % 40 == 0 then
+			task.wait()
+		end
+	end
+	link()
+end
+
+return Voxel
+]]></string>
+          </Properties>
+        </Item>
+      </Item>
+    </Item>
   </Item>
-  <Item class="ServerStorage" referent="74">
+  <Item class="ServerStorage" referent="86">
     <Properties>
       <string name="Name">ServerStorage</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -3037,81 +4089,8 @@ return GameAudio
       <BinaryString name="Tags"></BinaryString>
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e250000039c</UniqueId>
     </Properties>
-    <Item class="Folder" referent="75">
-      <Properties>
-        <string name="Name">.build</string>
-        <BinaryString name="AttributesSerialize"></BinaryString>
-        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
-        <Content name="ExplorerIconContent">
-          <null>
-          </null>
-        </Content>
-        <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
-        <Color3 name="IconTint">
-          <R>0</R>
-          <G>0</G>
-          <B>0</B>
-        </Color3>
-        <bool name="DefinesCapabilities">false</bool>
-        <BinaryString name="SerializedOverrides">
-        </BinaryString>
-        <int64 name="SourceAssetId">-1</int64>
-        <BinaryString name="Tags"></BinaryString>
-        <UniqueId name="UniqueId">022f35136637bd4b0b2e49e100000eff</UniqueId>
-      </Properties>
-      <Item class="Script" referent="76">
-        <Properties>
-          <string name="Name">notes</string>
-          <BinaryString name="AttributesSerialize"></BinaryString>
-          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
-          <bool name="Disabled">false</bool>
-          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
-          <ContentId name="LinkedSource">
-            <null>
-            </null>
-          </ContentId>
-          <token name="RunContext">0</token>
-          <bool name="DefinesCapabilities">false</bool>
-          <string name="ScriptGuid">{a1b96d7b-8fca-45b0-bbf0-b804ef31720d}</string>
-          <BinaryString name="SerializedOverrides">
-          </BinaryString>
-          <string name="Source">A simple Roblox baseplate place with a red grid pattern and a hidden, functional spawn point.
-
-## Backlog</string>
-          <int64 name="SourceAssetId">-1</int64>
-          <BinaryString name="Tags"></BinaryString>
-          <UniqueId name="UniqueId">022f35136637bd4b0b2e49e100000f00</UniqueId>
-        </Properties>
-      </Item>
-      <Item class="Script" referent="77">
-        <Properties>
-          <string name="Name">task</string>
-          <BinaryString name="AttributesSerialize"></BinaryString>
-          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
-          <bool name="Disabled">false</bool>
-          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
-          <ContentId name="LinkedSource">
-            <null>
-            </null>
-          </ContentId>
-          <token name="RunContext">0</token>
-          <bool name="DefinesCapabilities">false</bool>
-          <string name="ScriptGuid">{d4bd3713-2e63-46b6-8afb-2da1e3eeb4ab}</string>
-          <BinaryString name="SerializedOverrides">
-          </BinaryString>
-          <string name="Source">Dimension: 3D. A plain Roblox baseplate template with a red grid pattern; players have an empty place to stand and start from.
-
-The user asks: “remove the spawn point just make it invisible and recolor the baeplate grid”. They chose to keep the spawn point functional but invisible, and chose red for the grid. Keep the plain baseplate and the rest of its simplicity unchanged.
-
-**Scene:** Change only the baseplate grid color to red and hide the visible spawn point while keeping players able to spawn there. Acceptance: start the game and see a red grid baseplate with no visible spawn pad, while still spawning normally.</string>
-          <int64 name="SourceAssetId">-1</int64>
-          <BinaryString name="Tags"></BinaryString>
-          <UniqueId name="UniqueId">022f35136637bd4b0b2e49e100000f01</UniqueId>
-        </Properties>
-      </Item>
-    </Item>
   </Item>
-  <Item class="ServiceVisibilityService" referent="78">
+  <Item class="ServiceVisibilityService" referent="87">
     <Properties>
       <string name="Name">ServiceVisibilityService</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -3127,7 +4106,7 @@ The user asks: “remove the spawn point just make it invisible and recolor the 
       <BinaryString name="VisibleServices"><![CDATA[AQAAAAIQAAAAVm9pY2VDaGF0U2VydmljZQ==]]></BinaryString>
     </Properties>
   </Item>
-  <Item class="Teams" referent="79">
+  <Item class="Teams" referent="88">
     <Properties>
       <string name="Name">Teams</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -3141,7 +4120,7 @@ The user asks: “remove the spawn point just make it invisible and recolor the 
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003c0</UniqueId>
     </Properties>
   </Item>
-  <Item class="TestService" referent="80">
+  <Item class="TestService" referent="89">
     <Properties>
       <string name="Name">TestService</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -3164,7 +4143,7 @@ The user asks: “remove the spawn point just make it invisible and recolor the 
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003c1</UniqueId>
     </Properties>
   </Item>
-  <Item class="UGCAvatarService" referent="81">
+  <Item class="UGCAvatarService" referent="90">
     <Properties>
       <string name="Name">UGCAvatarService</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -3178,7 +4157,7 @@ The user asks: “remove the spawn point just make it invisible and recolor the 
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003c2</UniqueId>
     </Properties>
   </Item>
-  <Item class="VideoService" referent="82">
+  <Item class="VideoService" referent="91">
     <Properties>
       <string name="Name">VideoService</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -3192,7 +4171,7 @@ The user asks: “remove the spawn point just make it invisible and recolor the 
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003e7</UniqueId>
     </Properties>
   </Item>
-  <Item class="VoiceChatService" referent="83">
+  <Item class="VoiceChatService" referent="92">
     <Properties>
       <string name="Name">VoiceChatService</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -3210,7 +4189,7 @@ The user asks: “remove the spawn point just make it invisible and recolor the 
       <token name="UseAudioApi">2</token>
     </Properties>
   </Item>
-  <Item class="BranchService" referent="84">
+  <Item class="BranchService" referent="93">
     <Properties>
       <string name="Name">Instance</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -3226,7 +4205,7 @@ The user asks: “remove the spawn point just make it invisible and recolor the 
       <UniqueId name="UniqueId">1df422e167c9ece40b3b7e7500000edd</UniqueId>
     </Properties>
   </Item>
-  <Item class="PermissionsService" referent="85">
+  <Item class="PermissionsService" referent="94">
     <Properties>
       <string name="Name">PermissionsService</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
