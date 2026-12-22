@@ -1,0 +1,22 @@
+# Teardown Game map
+
+- 001.jpg: GamePlay, license unknown, <https://www.youtube.com/watch?v=sAB2hU8fyDM>
+- 002.jpg: unknown, license unknown, <https://www.gamemaps.com/teardown/>, image <https://www.gamemaps.com/img/game_images/teardown__328_5.jpg?1661938395>
+- 003.jpg: Murdoc, license unknown, <https://www.youtube.com/watch?v=xgvzix-mDlY>
+- 004.jpg: unknown, license unknown, <https://www.youtube.com/watch?v=fw38FeNwigY>, image <https://i.ytimg.com/vi/fw38FeNwigY/maxresdefault.jpg>
+- 005.jpg: youthfulavenger, license unknown, <https://www.youtube.com/watch?v=RnURD__mwFM>
+- 006.png: unknown, license unknown, <https://www.reddit.com/r/TeardownGame/comments/zpptwo/adding_a_little_festive_decoration_on_this_new_map/>, image <https://i.redd.it/0n4zvmg4iu6a1.png>
+- 007.jpg: TreeBurgers, license unknown, <https://www.youtube.com/watch?v=-kw2ow_xQV4>
+- 008.jpg: unknown, license unknown, <https://www.thegamer.com/teardown-best-steam-workshop-maps/>, image <https://static1.thegamerimages.com/wordpress/wp-content/uploads/2023/11/teardown_-voxel-plaza-map.jpg>
+- 009.jpg: Loafz, license unknown, <https://www.youtube.com/watch?v=aDRXmO0c4R8>
+- 010.jpg: unknown, license unknown, <https://gamerant.com/teardown-best-maps/>, image <https://static0.gamerantimages.com/wordpress/wp-content/uploads/2023/11/isla-entry-image.jpg>
+- 011.jpg: Teardown, license unknown, <https://www.youtube.com/watch?v=F6c6w8zukWQ>
+- 012.jpg: unknown, license unknown, <https://gamerant.com/teardown-best-maps/>, image <https://static0.gamerantimages.com/wordpress/wp-content/uploads/2023/11/quilez-security-entry-image.jpg>
+- 013.jpg: sushibelts, license unknown, <https://www.youtube.com/watch?v=DuNoyaYsmQk>
+- 014.png: unknown, license unknown, <https://www.reddit.com/r/TeardownGame/comments/u67396/update_on_the_los_santos_map_in_teardown/>, image <https://preview.redd.it/kafv8089j8u81.png?width=640&crop=smart&auto=webp&s=4a425e36187dbcaf82054a32ca69d3b4c51a4ac1>
+- 015.jpg: SpyCakes, license unknown, <https://www.youtube.com/watch?v=HYoW7euTSnY>
+- 016.jpg: unknown, license unknown, <https://www.thegamer.com/teardown-best-steam-workshop-maps/>, image <https://static1.thegamerimages.com/wordpress/wp-content/uploads/2023/11/teardown_-minecraft-desert-village-map.jpg>
+- 017.jpg: burgerbudy, license unknown, <https://www.youtube.com/watch?v=eOJPGJTz65s>
+- 018.jpg: unknown, license unknown, <https://ortenauerschutzengel.de/teardown-erstellen-teardown-how-to-create-custom-maps/>, image <https://www.slythergames.com/wp-content/uploads/2020/11/Teardown-Sandbox-Mode-Maps.jpg>
+- 019.jpg: Torick, license unknown, <https://www.youtube.com/watch?v=_fFRmGrC02c>
+- 020.jpg: unknown, license unknown, <https://progameguides.com/teardown/how-to-play-custom-maps-in-teardown/>, image <https://progameguides.com/wp-content/uploads/2022/04/Featured-How-to-play-custom-maps-in-Teardown.jpg?w=1024>
