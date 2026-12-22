@@ -7,6 +7,7 @@ local Source = ReplicatedStorage:WaitForChild("Source")
 local cvars = require(Source:WaitForChild("ConVars"))
 local GameMovement = require(Source:WaitForChild("GameMovement"))
 local Trace = require(Source:WaitForChild("Trace"))
+local touch = require(Source:WaitForChild("MobileControls"))
 
 local player = Players.LocalPlayer
 local connection
@@ -32,11 +33,11 @@ local function createMove()
 	return {
 		forward = forward,
 		right = camera.RightVector,
-		forwardmove = axis(Enum.KeyCode.W, Enum.KeyCode.S) * cvars.cl_forwardspeed,
-		sidemove = axis(Enum.KeyCode.D, Enum.KeyCode.A) * cvars.cl_sidespeed,
-		jump = down(Enum.KeyCode.Space),
-		duck = down(Enum.KeyCode.LeftControl, Enum.KeyCode.C),
-		sprint = down(Enum.KeyCode.LeftShift),
+		forwardmove = axis(Enum.KeyCode.W, Enum.KeyCode.S) * cvars.cl_forwardspeed + touch.y * cvars.cl_forwardspeed,
+		sidemove = axis(Enum.KeyCode.D, Enum.KeyCode.A) * cvars.cl_sidespeed + touch.x * cvars.cl_sidespeed,
+		jump = down(Enum.KeyCode.Space) or touch.jump,
+		duck = down(Enum.KeyCode.LeftControl, Enum.KeyCode.C) or touch.duck,
+		sprint = down(Enum.KeyCode.LeftShift) or touch.sprint,
 		walk = down(Enum.KeyCode.LeftAlt),
 	}
 end
